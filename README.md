@@ -2,9 +2,11 @@
 
 [English](README.md) | [繁體中文](README.zh-TW.md) | [简体中文](README.zh-CN.md)
 
-Model introductions and usage guides for the community derivatives published by [GlobalCybersecurityAlliance](https://huggingface.co/GlobalCybersecurityAlliance). **All model weights and adapters are downloaded from Hugging Face. This GitHub repository contains documentation only.**
+Model introductions and usage guides for the community derivatives published by [GCSA-AiLab](https://huggingface.co/GCSA-AiLab). **All model weights and adapters are downloaded from Hugging Face. This GitHub repository contains documentation only.**
 
-Catalog checked on **2026-09-21**: **4 model families · 11 Hugging Face repositories**. Names, variant directories and example filenames were checked against the live HF file listings.
+Catalog checked on **2026-10-05**: **4 model families · 14 Hugging Face repositories**. Names, variant directories and example filenames were checked against the live HF file listings.
+
+The HF publisher is now **GCSA-AiLab** (previously GlobalCybersecurityAlliance). This update switches all downloads to the current namespace and adds the three GLM Uncensored full-model repositories. The existing Qwen, Spark and GLM LoRA file layouts remain unchanged.
 
 “Abliterated” describes a weight intervention intended to reduce refusal behavior. These are community derivatives, not official releases from the base-model providers. Reduced refusal does not establish higher accuracy or unchanged capabilities.
 
@@ -12,12 +14,13 @@ Catalog checked on **2026-09-21**: **4 model families · 11 Hugging Face reposit
 
 | Family | Introduction | Formats / HF downloads |
 |---|---|---|
-| [Qwen3.8-27B](#qwen27) | Dense 27B vision-language derivative; optional MTP | [Safetensors](https://huggingface.co/GlobalCybersecurityAlliance/Qwen3.8-27B-Abliterated-MTP) · [GGUF](https://huggingface.co/GlobalCybersecurityAlliance/Qwen3.8-27B-Abliterated-MTP-GGUF) · [MLX](https://huggingface.co/GlobalCybersecurityAlliance/Qwen3.8-27B-Abliterated-MTP-MLX) |
-| [Qwen3.8-Flash-Next](#flash) | Experimental multimodal MoE derivative from the FP8 base | [GGUF](https://huggingface.co/GlobalCybersecurityAlliance/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF) · [MLX](https://huggingface.co/GlobalCybersecurityAlliance/Qwen3.8-Flash-Next-FP8-Abliterated-MLX) |
-| [GLM-5.3-Flash](#glm) | Rank-1 refusal-ablation LoRA; requires a separate base model | [PEFT](https://huggingface.co/GlobalCybersecurityAlliance/GLM-5.3-Flash-Abliterated-LoRA) · [GGUF](https://huggingface.co/GlobalCybersecurityAlliance/GLM-5.3-Flash-Abliterated-LoRA-GGUF) · [MLX](https://huggingface.co/GlobalCybersecurityAlliance/GLM-5.3-Flash-Abliterated-LoRA-MLX) |
-| [Spark-X2.5-4B](#spark) | 4B text-generation derivative; custom architecture | [Safetensors](https://huggingface.co/GlobalCybersecurityAlliance/Spark-X2.5-4B-Abliterixed) · [GGUF](https://huggingface.co/GlobalCybersecurityAlliance/Spark-X2.5-4B-Abliterixed-GGUF) · [MLX](https://huggingface.co/GlobalCybersecurityAlliance/Spark-X2.5-4B-Abliterixed-MLX) |
+| [Qwen3.8-27B](#qwen27) | Dense 27B vision-language derivative; optional MTP | [Safetensors](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP) · [GGUF](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF) · [MLX](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX) |
+| [Qwen3.8-Flash-Next](#flash) | Experimental multimodal MoE derivative from the FP8 base | [GGUF](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF) · [MLX](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX) |
+| [GLM-5.3-Flash Uncensored](#glm-full) | Complete models with LoRA v2 already merged | [FP8 / NVFP4](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored) · [GGUF](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF) · [MLX](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX) |
+| [GLM-5.3-Flash LoRA](#glm) | Rank-1 refusal-ablation LoRA; requires a separate base model | [PEFT](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA) · [GGUF](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF) · [MLX](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX) |
+| [Spark-X2.5-4B](#spark) | 4B text-generation derivative; custom architecture | [Safetensors](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed) · [GGUF](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF) · [MLX](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX) |
 
-For Apple silicon, choose an MLX variant with explicit architecture support. For llama.cpp, choose GGUF. For a compatible GPU server, use the native/quantized Safetensors variants. GLM downloads are adapters, not complete models.
+For Apple silicon, choose an MLX variant with explicit architecture support. For llama.cpp, choose GGUF. For a compatible GPU server, use the native/quantized Safetensors variants. GLM offers both complete merged models and separate LoRA adapters; choose the matching instructions below.
 
 ## Before downloading
 
@@ -52,7 +55,7 @@ Based on [Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B), this dense
 Download INT4, then start a compatible vLLM server. The quantized variants use `compressed-tensors`; they are not AWQ or GPTQ.
 
 ```bash
-hf download GlobalCybersecurityAlliance/Qwen3.8-27B-Abliterated-MTP \
+hf download GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP \
   --include "INT4/*" \
   --local-dir ./models/qwen27
 ```
@@ -70,7 +73,7 @@ Use the [API request](#api) below. If the exact runtime supports this MTP layout
 ### GGUF / llama.cpp
 
 ```bash
-hf download GlobalCybersecurityAlliance/Qwen3.8-27B-Abliterated-MTP-GGUF \
+hf download GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF \
   --include "Q4_K_M/*" \
   --local-dir ./models/qwen27-gguf
 ```
@@ -88,7 +91,7 @@ For image input, add `--mmproj ./models/qwen27-gguf/Q4_K_M/mmproj-Qwen3.8-27B-Q4
 ### MLX / Apple silicon
 
 ```bash
-hf download GlobalCybersecurityAlliance/Qwen3.8-27B-Abliterated-MTP-MLX \
+hf download GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX \
   --include "4bit/*" \
   --local-dir ./models/qwen27-mlx
 ```
@@ -132,7 +135,7 @@ Derived from [Qwen/Qwen3.8-Flash-Next-FP8](https://huggingface.co/Qwen/Qwen3.8-F
 The following uses the actual single target GGUF filename in the current HF listing. First validate text-only decoding with a compatible build.
 
 ```bash
-hf download GlobalCybersecurityAlliance/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF \
+hf download GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF \
   --include "Q4_KM/*" \
   --local-dir ./models/flash-gguf
 ```
@@ -150,7 +153,7 @@ MTP additionally requires a build supporting `draft-mtp`: add `-md ./models/flas
 ### MLX
 
 ```bash
-hf download GlobalCybersecurityAlliance/Qwen3.8-Flash-Next-FP8-Abliterated-MLX \
+hf download GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX \
   --include "4bit/*" \
   --local-dir ./models/flash-mlx
 ```
@@ -167,11 +170,88 @@ mlx_vlm.generate \
 
 The separate MTP files are currently at repository-root `MTP/`, not `6bit/MTP/`. They are research/integration artifacts and are not automatically loaded; do not treat them as a ready-to-use `--draft-model`. Generic mlx-lm support cannot be inferred from the MLX file format.
 
+<a id="glm-full"></a>
+
+## GLM-5.3-Flash Uncensored
+
+Complete models derived from [zai-org/GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash), with the refusal-ablation LoRA v2 intervention already merged. **Download one complete variant and load it directly. Do not apply the original LoRA again.** These releases are alternatives to the [separate adapters](#glm).
+
+| HF repository | Actual directories | Format |
+|---|---|---|
+| GLM-5.3-Flash-Uncensored | `FP8/`, `NVFP4/` | Block FP8; `compressed-tensors` NVFP4A16 |
+| GLM-5.3-Flash-Uncensored-MLX | `4bit/`, `8bit/` | MLX affine quantization, group size 128 |
+| GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF | `Q4/`, `Q8/` | GSQ-RCO mixed-type Q4-class GGUF; Q8_0 |
+
+Each directory is a separate usable format, not one part of a combined model. Runtime support for GLM5-Next and the selected quantization is required. The LoRA model card's evaluation was performed with the adapter on a different NVFP4 base; **it did not evaluate these merged FP8, NVFP4, MLX or GGUF releases**.
+
+### FP8 / NVFP4
+
+Download the FP8 variant:
+
+```bash
+hf download GCSA-AiLab/GLM-5.3-Flash-Uncensored \
+  --include "FP8/*" \
+  --local-dir ./models/glm-full
+```
+
+Load `./models/glm-full/FP8` in a runtime supporting GLM5-Next and block FP8. With a compatible vLLM build and sufficient GPU memory, the serving pattern is:
+
+```bash
+vllm serve ./models/glm-full/FP8 \
+  --served-model-name gcsa-glm-uncensored \
+  --max-model-len 4096 \
+  --host 127.0.0.1 --port 8000
+```
+
+For NVFP4, change the download filter to `NVFP4/*`, then load `./models/glm-full/NVFP4` with an NVFP4A16-compatible runtime and accelerator. Neither variant needs `--enable-lora` or `--lora-modules`. Use `gcsa-glm-uncensored` in the [API request](#api).
+
+### MLX / Apple silicon
+
+```bash
+hf download GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX \
+  --include "4bit/*" \
+  --local-dir ./models/glm-full-mlx
+```
+
+With an MLX-LM build that explicitly supports GLM5-Next and this quantization layout, use the complete model directory without an adapter path:
+
+```bash
+python -m pip install -U mlx-lm
+mlx_lm.generate \
+  --model ./models/glm-full-mlx/4bit \
+  --prompt "Explain how rainbows form." \
+  --max-tokens 256
+```
+
+For 8-bit, download `8bit/*` and load `./models/glm-full-mlx/8bit`. These files use group size 128, with BF16 embeddings/LM head and FP16 affine scales/biases. Leave unified-memory headroom beyond the model's disk size. The HF card describes the loading requirements, but does not establish compatibility with every mlx-lm release.
+
+### RCO-GSQ GGUF / llama.cpp
+
+```bash
+hf download GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF \
+  --include "Q4/GLM-5.3-Flash-Uncensored-GSQ-RCO-Q4.gguf" \
+  --local-dir ./models/glm-full-gguf
+```
+
+Use a llama.cpp build supporting GLM5-Next for local text generation:
+
+```bash
+llama-cli \
+  --model ./models/glm-full-gguf/Q4/GLM-5.3-Flash-Uncensored-GSQ-RCO-Q4.gguf \
+  --ctx-size 4096 \
+  --prompt "Explain how rainbows form." \
+  --n-predict 256
+```
+
+For Q8_0, download `Q8/GLM-5.3-Flash-Uncensored-Q8_0.gguf` and substitute that local path. Do not pass `--lora`.
+
+**Q4 is a size class, not a uniform Q4_K tensor format.** Its allocation comes from the community [GSQ-RCO reproduction](https://huggingface.co/pfeifferj/GLM-5.3-Flash-GSQ-RCO-GGUF), with mixed `Q2_K`, `Q3_K`, `Q4_K`, `Q8_0`, `BF16` and `F32` tensor types. Q8_0 was converted from the v2-merged FP8 checkpoint, while Q4 merges v2 into the community allocation and preserves its selected tensor types. The current file listing has no separate vision projector; this example covers text inference only.
+
 <a id="glm"></a>
 
 ## GLM-5.3-Flash Abliterated LoRA
 
-Rank-1 adapters for [zai-org/GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash). **Every GLM repository in this catalog contains adapters only; supply a compatible base model separately.** V1 concentrates edits later in the network; V2 moves routed-expert edits toward earlier/middle layers. The model card reports less distribution drift for V2 on its tested base, not universal superiority across tasks or runtimes.
+Rank-1 adapters for [zai-org/GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash). **The three GLM Abliterated-LoRA repositories contain adapters only; supply a compatible base model separately.** V1 concentrates edits later in the network; V2 moves routed-expert edits toward earlier/middle layers. The model card reports less distribution drift for V2 on its tested base, not universal superiority across tasks or runtimes.
 
 | Format | Actual files / directories |
 |---|---|
@@ -184,7 +264,7 @@ Rank-1 adapters for [zai-org/GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5
 This example follows the model card's NVFP4-base serving route. Your hardware must support that base, and vLLM must support GLM-5.3 MoE LoRA, including expert `down_proj` tensors.
 
 ```bash
-hf download GlobalCybersecurityAlliance/GLM-5.3-Flash-Abliterated-LoRA \
+hf download GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA \
   --include "V2/*" \
   --local-dir ./models/glm-lora
 ```
@@ -202,7 +282,7 @@ Use `gcsa-glm-v2` as the API model name. For the card's reasoning setting, add `
 ### GGUF / llama.cpp
 
 ```bash
-hf download GlobalCybersecurityAlliance/GLM-5.3-Flash-Abliterated-LoRA-GGUF \
+hf download GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF \
   --include "GLM-5.3-Flash-Ablitered2-LoRA-v2.gguf" \
   --local-dir ./models/glm-lora-gguf
 ```
@@ -221,7 +301,7 @@ llama-server \
 ### MLX / Apple silicon
 
 ```bash
-hf download GlobalCybersecurityAlliance/GLM-5.3-Flash-Abliterated-LoRA-MLX \
+hf download GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX \
   --include "V2/*" \
   --local-dir ./models/glm-lora-mlx
 ```
@@ -256,7 +336,7 @@ A 4B text-generation derivative of [XHToken/Spark-X2.5-4B](https://huggingface.c
 Download one variant. For a vLLM build with Spark-X2.5 and NVFP4 support, the serving pattern is:
 
 ```bash
-hf download GlobalCybersecurityAlliance/Spark-X2.5-4B-Abliterixed \
+hf download GCSA-AiLab/Spark-X2.5-4B-Abliterixed \
   --include "NVFP4/*" \
   --local-dir ./models/spark
 ```
@@ -273,7 +353,7 @@ Replace the selected directory with `BF16` or `FP8` only after downloading that 
 ### GGUF
 
 ```bash
-hf download GlobalCybersecurityAlliance/Spark-X2.5-4B-Abliterixed-GGUF \
+hf download GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF \
   --include "Q4_K_M/*" \
   --local-dir ./models/spark-gguf
 ```
@@ -291,7 +371,7 @@ llama-server \
 ### MLX
 
 ```bash
-hf download GlobalCybersecurityAlliance/Spark-X2.5-4B-Abliterixed-MLX \
+hf download GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX \
   --include "4bit/*" \
   --local-dir ./models/spark-mlx
 ```
@@ -316,7 +396,7 @@ curl --fail-with-body http://127.0.0.1:8000/v1/chat/completions \
   }'
 ```
 
-Change `model` to `gcsa-flash`, `gcsa-glm-v2` or `gcsa-spark` for the corresponding server. Check that the response contains a non-empty answer; a running process alone does not establish successful inference. If memory is insufficient, shorten the context or choose a smaller supported variant. MTP is optional and does not guarantee a speedup.
+Change `model` to `gcsa-flash`, `gcsa-glm-v2` or `gcsa-spark` for the corresponding server; use `gcsa-glm-uncensored` for the merged GLM server. Check that the response contains a non-empty answer; a running process alone does not establish successful inference. If memory is insufficient, shorten the context or choose a smaller supported variant. MTP is optional and does not guarantee a speedup.
 
 ## Source terms and verification scope
 
@@ -324,6 +404,7 @@ Change `model` to `gcsa-flash`, `gcsa-glm-v2` or `gcsa-spark` for the correspond
 |---|---|
 | Qwen3.8-27B | Apache-2.0 |
 | Qwen3.8-Flash-Next | Qwen Community License 1.0 (`other` in HF metadata) |
+| GLM-5.3-Flash Uncensored | MIT |
 | GLM-5.3-Flash LoRA | MIT; the separately downloaded base model has its own applicable terms |
 | Spark-X2.5-4B | Apache-2.0 |
 

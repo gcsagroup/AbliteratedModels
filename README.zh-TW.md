@@ -2,9 +2,11 @@
 
 [English](README.md) | [繁體中文](README.zh-TW.md) | [简体中文](README.zh-CN.md)
 
-這裡整理 [GlobalCybersecurityAlliance](https://huggingface.co/GlobalCybersecurityAlliance) 釋出的社群破甲模型，提供模型介紹和使用方法。**所有模型權重及適配器均從 Hugging Face 下載，本 GitHub 倉庫只存放文件。**
+這裡整理 [GCSA-AiLab](https://huggingface.co/GCSA-AiLab) 釋出的社群破甲模型，提供模型介紹和使用方法。**所有模型權重及適配器均從 Hugging Face 下載，本 GitHub 倉庫只存放文件。**
 
-目錄核對日期：**2026-09-21**，共 **4 個模型系列、11 個 Hugging Face 倉庫**。倉庫名稱、版本目錄和範例檔名已按 HF 實時檔案清單核對。
+目錄核對日期：**2026-10-05**，共 **4 個模型系列、14 個 Hugging Face 倉庫**。倉庫名稱、版本目錄和範例檔名已按 HF 實時檔案清單核對。
+
+HF 釋出賬號現為 **GCSA-AiLab**（原 GlobalCybersecurityAlliance）。本次更新將全部下載地址切換到新賬號，並補充三個 GLM Uncensored 完整模型倉庫。原有 Qwen、Spark 和 GLM LoRA 的檔案佈局未變。
 
 “破甲”（Abliterated）指透過權重干預減少模型拒答行為。這些是社群衍生版本，並非基礎模型廠商的官方釋出；拒答減少不代表準確性提高，也不代表原有能力完全保留。
 
@@ -12,12 +14,13 @@
 
 | 系列 | 介紹 | 格式 / HF 下載 |
 |---|---|---|
-| [Qwen3.8-27B](#qwen27) | 27B 稠密視覺語言模型，可選 MTP | [Safetensors](https://huggingface.co/GlobalCybersecurityAlliance/Qwen3.8-27B-Abliterated-MTP) · [GGUF](https://huggingface.co/GlobalCybersecurityAlliance/Qwen3.8-27B-Abliterated-MTP-GGUF) · [MLX](https://huggingface.co/GlobalCybersecurityAlliance/Qwen3.8-27B-Abliterated-MTP-MLX) |
-| [Qwen3.8-Flash-Next](#flash) | 基於 FP8 基礎模型的實驗性多模態 MoE 衍生版本 | [GGUF](https://huggingface.co/GlobalCybersecurityAlliance/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF) · [MLX](https://huggingface.co/GlobalCybersecurityAlliance/Qwen3.8-Flash-Next-FP8-Abliterated-MLX) |
-| [GLM-5.3-Flash](#glm) | 秩 1 拒答消融 LoRA，需要另備基礎模型 | [PEFT](https://huggingface.co/GlobalCybersecurityAlliance/GLM-5.3-Flash-Abliterated-LoRA) · [GGUF](https://huggingface.co/GlobalCybersecurityAlliance/GLM-5.3-Flash-Abliterated-LoRA-GGUF) · [MLX](https://huggingface.co/GlobalCybersecurityAlliance/GLM-5.3-Flash-Abliterated-LoRA-MLX) |
-| [Spark-X2.5-4B](#spark) | 4B 文字生成模型，使用自訂架構 | [Safetensors](https://huggingface.co/GlobalCybersecurityAlliance/Spark-X2.5-4B-Abliterixed) · [GGUF](https://huggingface.co/GlobalCybersecurityAlliance/Spark-X2.5-4B-Abliterixed-GGUF) · [MLX](https://huggingface.co/GlobalCybersecurityAlliance/Spark-X2.5-4B-Abliterixed-MLX) |
+| [Qwen3.8-27B](#qwen27) | 27B 稠密視覺語言模型，可選 MTP | [Safetensors](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP) · [GGUF](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF) · [MLX](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX) |
+| [Qwen3.8-Flash-Next](#flash) | 基於 FP8 基礎模型的實驗性多模態 MoE 衍生版本 | [GGUF](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF) · [MLX](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX) |
+| [GLM-5.3-Flash Uncensored](#glm-full) | 已合併 LoRA v2 的完整模型 | [FP8 / NVFP4](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored) · [GGUF](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF) · [MLX](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX) |
+| [GLM-5.3-Flash LoRA](#glm) | 秩 1 拒答消融 LoRA，需要另備基礎模型 | [PEFT](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA) · [GGUF](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF) · [MLX](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX) |
+| [Spark-X2.5-4B](#spark) | 4B 文字生成模型，使用自訂架構 | [Safetensors](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed) · [GGUF](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF) · [MLX](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX) |
 
-Apple 晶片裝置可選擇明確支援對應架構的 MLX 版本；llama.cpp 使用 GGUF；相容的 GPU 伺服器可使用原生或量化 Safetensors。GLM 下載內容是適配器，並非完整模型。
+Apple 晶片裝置可選擇明確支援對應架構的 MLX 版本；llama.cpp 使用 GGUF；相容的 GPU 伺服器可使用原生或量化 Safetensors。GLM 同時提供已合併的完整模型和獨立 LoRA 適配器，請按對應章節使用。
 
 ## 下載前準備
 
@@ -52,7 +55,7 @@ python -m pip install -U huggingface_hub
 下載 INT4 後，用相容的 vLLM 啟動服務。量化版本使用 `compressed-tensors`，並非 AWQ 或 GPTQ。
 
 ```bash
-hf download GlobalCybersecurityAlliance/Qwen3.8-27B-Abliterated-MTP \
+hf download GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP \
   --include "INT4/*" \
   --local-dir ./models/qwen27
 ```
@@ -70,7 +73,7 @@ vllm serve ./models/qwen27/INT4 \
 ### GGUF / llama.cpp
 
 ```bash
-hf download GlobalCybersecurityAlliance/Qwen3.8-27B-Abliterated-MTP-GGUF \
+hf download GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF \
   --include "Q4_K_M/*" \
   --local-dir ./models/qwen27-gguf
 ```
@@ -88,7 +91,7 @@ llama-server \
 ### MLX / Apple silicon
 
 ```bash
-hf download GlobalCybersecurityAlliance/Qwen3.8-27B-Abliterated-MTP-MLX \
+hf download GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX \
   --include "4bit/*" \
   --local-dir ./models/qwen27-mlx
 ```
@@ -132,7 +135,7 @@ mlx_vlm.generate \
 以下使用當前 HF 檔案清單中的單個主模型 GGUF 檔名。請先用相容構建驗證純文字解碼。
 
 ```bash
-hf download GlobalCybersecurityAlliance/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF \
+hf download GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF \
   --include "Q4_KM/*" \
   --local-dir ./models/flash-gguf
 ```
@@ -150,7 +153,7 @@ MTP 還要求構建支援 `draft-mtp`：新增 `-md ./models/flash-gguf/Q4_KM/mt
 ### MLX
 
 ```bash
-hf download GlobalCybersecurityAlliance/Qwen3.8-Flash-Next-FP8-Abliterated-MLX \
+hf download GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX \
   --include "4bit/*" \
   --local-dir ./models/flash-mlx
 ```
@@ -167,11 +170,88 @@ mlx_vlm.generate \
 
 獨立 MTP 檔案當前位於倉庫根目錄 `MTP/`，不是 `6bit/MTP/`。這些檔案用於研究和執行環境整合，不會自動載入，不能直接當作可用的 `--draft-model`。採用 MLX 檔案格式也不表示通用 mlx-lm 已支援該架構。
 
+<a id="glm-full"></a>
+
+## GLM-5.3-Flash Uncensored
+
+基於 [zai-org/GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash)，已將拒答消融 LoRA v2 的修改合併進完整模型。**選擇一個完整版本，下載後直接載入，不要再次疊加原始 LoRA。** 這些版本與下方的[獨立適配器](#glm)是兩種使用方式。
+
+| HF 倉庫 | 實際目錄 | 格式 |
+|---|---|---|
+| GLM-5.3-Flash-Uncensored | `FP8/`、`NVFP4/` | 分塊 FP8；`compressed-tensors` NVFP4A16 |
+| GLM-5.3-Flash-Uncensored-MLX | `4bit/`、`8bit/` | MLX affine 量化，group size 128 |
+| GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF | `Q4/`、`Q8/` | GSQ-RCO 混合張量型別 Q4 類 GGUF；Q8_0 |
+
+各目錄是可以分別使用的格式，不需要拼接載入。執行環境必須支援 GLM5-Next 及所選量化格式。LoRA 模型卡的評測是在另一個 NVFP4 基礎模型上載入適配器後進行的，**沒有測試這裡的 FP8、NVFP4、MLX 或 GGUF 合併版本**。
+
+### FP8 / NVFP4
+
+下載 FP8 版本：
+
+```bash
+hf download GCSA-AiLab/GLM-5.3-Flash-Uncensored \
+  --include "FP8/*" \
+  --local-dir ./models/glm-full
+```
+
+透過支援 GLM5-Next 和分塊 FP8 的執行環境載入 `./models/glm-full/FP8`。安裝相容的 vLLM 構建且 GPU 記憶體充足時，可參考以下服務啟動方式：
+
+```bash
+vllm serve ./models/glm-full/FP8 \
+  --served-model-name gcsa-glm-uncensored \
+  --max-model-len 4096 \
+  --host 127.0.0.1 --port 8000
+```
+
+使用 NVFP4 時，將下載過濾條件改為 `NVFP4/*`，再用相容 NVFP4A16 的執行環境及加速器載入 `./models/glm-full/NVFP4`。兩個版本均不需要 `--enable-lora` 或 `--lora-modules`。[API 請求](#api)中的模型名稱使用 `gcsa-glm-uncensored`。
+
+### MLX / Apple silicon
+
+```bash
+hf download GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX \
+  --include "4bit/*" \
+  --local-dir ./models/glm-full-mlx
+```
+
+MLX-LM 構建明確支援 GLM5-Next 及此量化佈局時，直接指定完整模型目錄，不傳入適配器路徑：
+
+```bash
+python -m pip install -U mlx-lm
+mlx_lm.generate \
+  --model ./models/glm-full-mlx/4bit \
+  --prompt "Explain how rainbows form." \
+  --max-tokens 256
+```
+
+使用 8-bit 時，下載 `8bit/*` 並載入 `./models/glm-full-mlx/8bit`。這些檔案採用 group size 128，詞嵌入和 LM head 保留 BF16，affine scale/bias 使用 FP16。統一記憶體需在模型檔案體積之外預留執行空間。HF 模型卡說明了載入要求，並未證明所有 mlx-lm 版本都相容。
+
+### RCO-GSQ GGUF / llama.cpp
+
+```bash
+hf download GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF \
+  --include "Q4/GLM-5.3-Flash-Uncensored-GSQ-RCO-Q4.gguf" \
+  --local-dir ./models/glm-full-gguf
+```
+
+使用支援 GLM5-Next 的 llama.cpp 構建進行本地文字生成：
+
+```bash
+llama-cli \
+  --model ./models/glm-full-gguf/Q4/GLM-5.3-Flash-Uncensored-GSQ-RCO-Q4.gguf \
+  --ctx-size 4096 \
+  --prompt "Explain how rainbows form." \
+  --n-predict 256
+```
+
+使用 Q8_0 時，下載 `Q8/GLM-5.3-Flash-Uncensored-Q8_0.gguf` 並替換為對應本地路徑。不要傳入 `--lora`。
+
+**Q4 表示體積類別，並非所有張量都是統一 Q4_K 格式。** 其量化分配來自社群的 [GSQ-RCO 復現](https://huggingface.co/pfeifferj/GLM-5.3-Flash-GSQ-RCO-GGUF)，混合使用 `Q2_K`、`Q3_K`、`Q4_K`、`Q8_0`、`BF16` 和 `F32` 張量型別。Q8_0 從合併 v2 後的 FP8 轉換；Q4 則把 v2 合併進社群量化分配，並保留各張量選定的型別。當前檔案清單沒有獨立視覺投影器，本範例僅涵蓋文字推理。
+
 <a id="glm"></a>
 
 ## GLM-5.3-Flash Abliterated LoRA
 
-面向 [zai-org/GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash) 的秩 1 適配器。**本目錄中的所有 GLM 倉庫都只有適配器，需要另備相容的基礎模型。** V1 的修改更集中於後層；V2 將路由專家修改前移至前中層。模型卡報告 V2 在其測試基礎模型上的分佈偏移較小，並不代表所有任務或執行環境都更好。
+面向 [zai-org/GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash) 的秩 1 適配器。**三個 GLM Abliterated-LoRA 倉庫都只有適配器，需要另備相容的基礎模型。** V1 的修改更集中於後層；V2 將路由專家修改前移至前中層。模型卡報告 V2 在其測試基礎模型上的分佈偏移較小，並不代表所有任務或執行環境都更好。
 
 | 格式 | 實際檔案 / 目錄 |
 |---|---|
@@ -184,7 +264,7 @@ mlx_vlm.generate \
 範例沿用模型卡的 NVFP4 基礎模型服務方式。硬體必須支援該基礎模型，vLLM 必須支援 GLM-5.3 MoE LoRA，包括專家 `down_proj` 張量。
 
 ```bash
-hf download GlobalCybersecurityAlliance/GLM-5.3-Flash-Abliterated-LoRA \
+hf download GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA \
   --include "V2/*" \
   --local-dir ./models/glm-lora
 ```
@@ -202,7 +282,7 @@ API 的模型名稱使用 `gcsa-glm-v2`。需要採用模型卡的推理設定�
 ### GGUF / llama.cpp
 
 ```bash
-hf download GlobalCybersecurityAlliance/GLM-5.3-Flash-Abliterated-LoRA-GGUF \
+hf download GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF \
   --include "GLM-5.3-Flash-Ablitered2-LoRA-v2.gguf" \
   --local-dir ./models/glm-lora-gguf
 ```
@@ -221,7 +301,7 @@ llama-server \
 ### MLX / Apple silicon
 
 ```bash
-hf download GlobalCybersecurityAlliance/GLM-5.3-Flash-Abliterated-LoRA-MLX \
+hf download GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX \
   --include "V2/*" \
   --local-dir ./models/glm-lora-mlx
 ```
@@ -256,7 +336,7 @@ mlx_lm.generate \
 下載一個版本。支援 Spark-X2.5 和 NVFP4 的 vLLM 構建可參考以下服務啟動方式：
 
 ```bash
-hf download GlobalCybersecurityAlliance/Spark-X2.5-4B-Abliterixed \
+hf download GCSA-AiLab/Spark-X2.5-4B-Abliterixed \
   --include "NVFP4/*" \
   --local-dir ./models/spark
 ```
@@ -273,7 +353,7 @@ vllm serve ./models/spark/NVFP4 \
 ### GGUF
 
 ```bash
-hf download GlobalCybersecurityAlliance/Spark-X2.5-4B-Abliterixed-GGUF \
+hf download GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF \
   --include "Q4_K_M/*" \
   --local-dir ./models/spark-gguf
 ```
@@ -291,7 +371,7 @@ llama-server \
 ### MLX
 
 ```bash
-hf download GlobalCybersecurityAlliance/Spark-X2.5-4B-Abliterixed-MLX \
+hf download GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX \
   --include "4bit/*" \
   --local-dir ./models/spark-mlx
 ```
@@ -316,7 +396,7 @@ curl --fail-with-body http://127.0.0.1:8000/v1/chat/completions \
   }'
 ```
 
-使用其他系列時，將 `model` 改為對應的 `gcsa-flash`、`gcsa-glm-v2` 或 `gcsa-spark`。應檢查響應是否包含非空回答，僅有服務程序執行並不代表推理成功。記憶體不足時可縮短上下文或選擇更小的受支援版本。MTP 是可選最佳化，不保證一定加速。
+使用其他系列時，將 `model` 改為對應的 `gcsa-flash`、`gcsa-glm-v2` 或 `gcsa-spark`；GLM 合併模型服務使用 `gcsa-glm-uncensored`。應檢查響應是否包含非空回答，僅有服務程序執行並不代表推理成功。記憶體不足時可縮短上下文或選擇更小的受支援版本。MTP 是可選最佳化，不保證一定加速。
 
 ## 來源條款與驗證範圍
 
@@ -324,6 +404,7 @@ curl --fail-with-body http://127.0.0.1:8000/v1/chat/completions \
 |---|---|
 | Qwen3.8-27B | Apache-2.0 |
 | Qwen3.8-Flash-Next | Qwen Community License 1.0（HF 後設資料標為 `other`） |
+| GLM-5.3-Flash Uncensored | MIT |
 | GLM-5.3-Flash LoRA | MIT；另行下載的基礎模型還需遵守其適用條款 |
 | Spark-X2.5-4B | Apache-2.0 |
 
