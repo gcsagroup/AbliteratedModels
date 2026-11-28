@@ -2,12 +2,15 @@
 
 [Documentation home](README.md) · [English](README.en.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Português](README.pt.md)
 
-17 public models on Hugging Face. Choose a format to open its English model card and download instructions.
+24 public model repositories on Hugging Face. Choose a format for its English model card and download instructions.
 
 ## Choose a model
 
 | Model | Overview | Hugging Face guides |
 | --- | --- | --- |
+| [Inkling 2 Mini](#inkling) | Text and images, sparse mixture of experts | [Safetensors](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/README.en.md) · [GGUF](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF/blob/main/README.en.md) · [MLX](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX/blob/main/README.en.md) |
+| [LFM3-1.7B](#lfm3-text) | 1.7B text generation | [BF16 / FP8 / Int8 / Int4 / NVFP4](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/docs/en.md) · [GGUF](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF/blob/main/docs/en.md) · [MLX](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX/blob/main/docs/en.md) |
+| [Cua-S1 4B 0.2](#cua-s1) | Qwen3.5-4B with the Cua-S1 multimodal adapter merged | [BF16 / GGUF / MLX](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX/blob/main/docs/en.md) |
 | [LFM3-VL-2B](#lfm3-vl) | Image and text inputs | [BF16 / FP8 / Int8 / Int4 / NVFP4](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/docs/en.md) · [GGUF](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF/blob/main/docs/en.md) · [MLX](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX/blob/main/docs/en.md) |
 | [Qwen3.8-27B](#qwen27) | 27B vision-language model with optional MTP | [Safetensors](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/en.md) · [GGUF](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF/blob/main/docs/en.md) · [MLX](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX/blob/main/docs/en.md) |
 | [Qwen3.8-Flash-Next](#flash) | Experimental derivative of the FP8 multimodal MoE model | [GGUF](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF/blob/main/docs/en.md) · [MLX](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX/blob/main/docs/en.md) |
@@ -30,6 +33,44 @@ python -m pip install -U huggingface_hub
 Download only the selected variant with `--include`; downloading a whole repository can fetch several large copies. Add `--dry-run` to any `hf download` command below to inspect the files and estimated size first. Use `hf auth login` if authentication is required. Folder sizes are not memory requirements: leave room for KV cache, runtime buffers and any vision/MTP components.
 
 Install only the runtime you need: [vLLM](https://docs.vllm.ai/en/latest/getting_started/installation/) for a supported GPU environment, [llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md) for GGUF, [MLX-VLM](https://github.com/Blaizzy/mlx-vlm) for the Qwen MLX models, or [MLX-LM](https://github.com/ml-explore/mlx-lm) for a compatible GLM MLX base. A recent release alone does not guarantee support for these exact architectures. Verify architecture, quantization and adapter support before downloading large weights.
+
+<a id="inkling"></a>
+
+## Inkling 2 Mini
+
+Inkling accepts text and images and generates text. For images in llama.cpp, use a build supporting `inkling2_loop` and `inkling2v`, and download the Q4_K_M model together with its BF16 vision projector. The MLX repository offers complete models under `4bit/`, `6bit/` and `fp8-mxfp8/`. Each retains the source expert weights at their original mixed precisions.
+
+```bash
+hf download GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF \
+  Inkling-2-Mini-Uncensored-Q4_K_M.gguf \
+  mmproj-Inkling-2-Mini-BF16.gguf \
+  --local-dir ./models/inkling-gguf
+```
+
+<a id="lfm3-text"></a>
+
+## LFM3-1.7B
+
+This text model runs with a single GGUF file in a llama.cpp build with LFM3 support. The example selects Q4_K_M. The Safetensors repository also provides BF16 and compressed variants, and the MLX repository has 4-bit weights at its root.
+
+```bash
+hf download GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF \
+  LFM3-Q4_K_M.gguf \
+  --local-dir ./models/lfm3-text-gguf
+```
+
+<a id="cua-s1"></a>
+
+## Cua-S1 4B 0.2
+
+GCSA-AiLab merged the Cua-S1 multimodal LoRA into Qwen3.5-4B and converted the resulting model. The repository contains the merged Transformers model in `HF/merged-bf16/` and MLX variants in `MLX/4bit/`, `MLX/6bit/` and `MLX/8bit/`. For a screenshot in llama.cpp, download a language GGUF and the projector built from the same merged vision weights.
+
+```bash
+hf download GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX \
+  GGUF/cua-s1-4b-0.2-multimodal-Q4_K_M.gguf \
+  GGUF/mmproj-cua-s1-4b-0.2-multimodal-F16.gguf \
+  --local-dir ./models/cua-s1
+```
 
 <a id="lfm3-vl"></a>
 
@@ -416,7 +457,9 @@ Change `model` to `gcsa-flash`, `gcsa-glm-v2` or `gcsa-spark` for the correspond
 | GLM-5.3-Flash Uncensored | MIT |
 | GLM-5.3-Flash LoRA | MIT; the separately downloaded base model has its own applicable terms |
 | Spark-X2.5-4B | Apache-2.0 |
-| LFM3-VL-2B | LFM Open License v1.0 |
+| Inkling 2 Mini | Apache-2.0 |
+| Cua-S1 4B 0.2 | Apache-2.0 |
+| LFM3-1.7B / LFM3-VL-2B | LFM Open License v1.0 |
 
 The HF links in the catalog are the sources for model descriptions, format details and usage prerequisites. Review each model card and the [Flash-Next base license](https://huggingface.co/Qwen/Qwen3.8-Flash-Next/blob/main/LICENSE) before use; this documentation does not relicense any weights. Use a runtime that explicitly supports the architecture and selected format. Review each model card’s license and validate output quality and safeguards for your task. Weight changes can affect refusal behavior. Model files are hosted on Hugging Face.
 

@@ -2,12 +2,15 @@
 
 [文档首页](README.md) · [English](README.en.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Português](README.pt.md)
 
-Hugging Face 共有 17 个公开模型。选择格式即可打开简体中文模型卡和下载说明。
+目录收录了 Hugging Face 上的 24 个公开模型仓库。选择格式即可查看简体中文模型卡和下载说明。
 
 ## 模型选择
 
 | 模型 | 简介 | Hugging Face 使用说明 |
 | --- | --- | --- |
+| [Inkling 2 Mini](#inkling) | 稀疏混合专家模型，支持文本和图像输入 | [Safetensors](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/README.zh-CN.md) · [GGUF](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF/blob/main/README.zh-CN.md) · [MLX](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX/blob/main/README.zh-CN.md) |
+| [LFM3-1.7B](#lfm3-text) | 1.7B 文本生成模型 | [BF16 / FP8 / Int8 / Int4 / NVFP4](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/README_zh-CN.md) · [GGUF](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF/blob/main/README_zh-CN.md) · [MLX](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX/blob/main/README_zh-CN.md) |
+| [Cua-S1 4B 0.2](#cua-s1) | 已合并 Cua-S1 多模态适配器的 Qwen3.5-4B | [BF16 / GGUF / MLX](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX/blob/main/docs/zh-CN.md) |
 | [LFM3-VL-2B](#lfm3-vl) | 支持图像和文本输入 | [BF16 / FP8 / Int8 / Int4 / NVFP4](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/README_zh-CN.md) · [GGUF](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF/blob/main/README_zh-CN.md) · [MLX](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX/blob/main/README_zh-CN.md) |
 | [Qwen3.8-27B](#qwen27) | 27B 视觉语言模型，可选 MTP | [Safetensors](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/zh-CN.md) · [GGUF](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF/blob/main/docs/zh-CN.md) · [MLX](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX/blob/main/docs/zh-CN.md) |
 | [Qwen3.8-Flash-Next](#flash) | 基于 FP8 多模态 MoE 的实验版本 | [GGUF](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF/blob/main/docs/zh-CN.md) · [MLX](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX/blob/main/docs/zh-CN.md) |
@@ -30,6 +33,44 @@ python -m pip install -U huggingface_hub
 使用 `--include` 只下载选中的版本，整仓下载可能包含多份大型权重。可在下方任意 `hf download` 命令末尾添加 `--dry-run`，先查看文件与预计下载量。需要认证时执行 `hf auth login`。文件体积不等于推理内存需求，还需为 KV cache、运行时缓冲区及视觉/MTP 组件预留空间。
 
 只安装需要的运行时：[vLLM](https://docs.vllm.ai/en/latest/getting_started/installation/) 用于受支持的 GPU 环境；[llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md) 用于 GGUF；[MLX-VLM](https://github.com/Blaizzy/mlx-vlm) 用于 Qwen MLX；[MLX-LM](https://github.com/ml-explore/mlx-lm) 用于兼容的 GLM MLX 基础模型。版本较新并不保证支持这些具体架构，下载大型权重前应确认架构、量化及适配器支持。
+
+<a id="inkling"></a>
+
+## Inkling 2 Mini
+
+Inkling 接受文本和图像输入，生成文本。使用 llama.cpp 处理图像时，需要支持 `inkling2_loop` 和 `inkling2v` 的版本。下例下载 Q4_K_M 模型和配套的 BF16 视觉投影文件。MLX 仓库的 `4bit/`、`6bit/`、`fp8-mxfp8/` 各有一个完整版本，专家权重保留源模型的混合精度。
+
+```bash
+hf download GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF \
+  Inkling-2-Mini-Uncensored-Q4_K_M.gguf \
+  mmproj-Inkling-2-Mini-BF16.gguf \
+  --local-dir ./models/inkling-gguf
+```
+
+<a id="lfm3-text"></a>
+
+## LFM3-1.7B
+
+这是文本生成模型。在支持 LFM3 的 llama.cpp 中加载一个 GGUF 文件即可，下例选择 Q4_K_M。Safetensors 仓库提供 BF16 和多种压缩格式，MLX 仓库根目录提供 4 位权重。
+
+```bash
+hf download GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF \
+  LFM3-Q4_K_M.gguf \
+  --local-dir ./models/lfm3-text-gguf
+```
+
+<a id="cua-s1"></a>
+
+## Cua-S1 4B 0.2
+
+GCSA-AiLab 将 Cua-S1 的多模态 LoRA 合并到 Qwen3.5-4B，再导出各个格式。Transformers 完整模型位于 `HF/merged-bf16/`，MLX 版本位于 `MLX/4bit/`、`MLX/6bit/` 和 `MLX/8bit/`。用 llama.cpp 读取截图时，请同时下载一个语言 GGUF 和由同一组合并视觉权重导出的投影文件。
+
+```bash
+hf download GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX \
+  GGUF/cua-s1-4b-0.2-multimodal-Q4_K_M.gguf \
+  GGUF/mmproj-cua-s1-4b-0.2-multimodal-F16.gguf \
+  --local-dir ./models/cua-s1
+```
 
 <a id="lfm3-vl"></a>
 
@@ -416,7 +457,9 @@ curl --fail-with-body http://127.0.0.1:8000/v1/chat/completions \
 | GLM-5.3-Flash Uncensored | MIT |
 | GLM-5.3-Flash LoRA | MIT；另行下载的基础模型还需遵守其适用条款 |
 | Spark-X2.5-4B | Apache-2.0 |
-| LFM3-VL-2B | LFM Open License v1.0 |
+| Inkling 2 Mini | Apache-2.0 |
+| Cua-S1 4B 0.2 | Apache-2.0 |
+| LFM3-1.7B / LFM3-VL-2B | LFM Open License v1.0 |
 
 目录中的 HF 链接是模型介绍、格式详情和使用前提的来源。使用前请阅读各模型卡及 [Flash-Next 基础模型许可证](https://huggingface.co/Qwen/Qwen3.8-Flash-Next/blob/main/LICENSE)；本文档不改变任何权重的授权条款。请选择明确支持该架构和格式的运行时，查看对应模型卡的许可证，并按实际任务验证输出质量与安全保护。权重改动可能影响拒答行为。模型文件从 Hugging Face 下载。
 
