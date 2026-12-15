@@ -1,0 +1,332 @@
+# バージョン別ダウンロード
+
+[English](DOWNLOADS.en.md) · [简体中文](DOWNLOADS.zh-CN.md) · [繁體中文](DOWNLOADS.zh-TW.md) · [日本語](DOWNLOADS.ja.md) · [한국어](DOWNLOADS.ko.md) · [Français](DOWNLOADS.fr.md) · [Português](DOWNLOADS.pt.md)
+
+[← ガイド](README.ja.md)
+
+MLX は精度別のリポジトリを、GGUF は精度を一つ選んでください。分割ファイルと対応する画像プロジェクターはまとめて保存します。独立した MTP、アダプター、ネイティブ形式、Hy4 MLX は元のガイドを参照してください。容量は掲載した依存ファイルを含み、任意の独立 MTP を除きます。ダウンロードの確認は推論の動作保証ではありません。
+
+## Qwen4-35B-A3B-Uncensored
+
+[元のリポジトリ](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored) · [ガイド](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/blob/main/docs/ja.md)
+
+| バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
+|---|---:|---:|---|
+| INT4 | 60 | 42.285 | [ガイド](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/blob/main/docs/ja.md) |
+| INT8 | 60 | 56.867 | [ガイド](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/blob/main/docs/ja.md) |
+| NVFP4 | 60 | 43.692 | [ガイド](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/blob/main/docs/ja.md) |
+| FP8 | 60 | 56.067 | [ガイド](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/blob/main/docs/ja.md) |
+
+## Qwen4-35B-A3B-Uncensored-MLX
+
+[元のリポジトリ](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX) · [ガイド](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX/blob/main/docs/ja.md)
+
+| バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
+|---|---:|---:|---|
+| 4bit | 93 | 30.414 | [Qwen4-35B-A3B-Uncensored-MLX-4bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit/blob/main/docs/ja.md) |
+| 6bit | 120 | 43.255 | [Qwen4-35B-A3B-Uncensored-MLX-6bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-6bit/blob/main/docs/ja.md) |
+| 8bit | 190 | 56.097 | [Qwen4-35B-A3B-Uncensored-MLX-8bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-8bit/blob/main/docs/ja.md) |
+
+## Qwen4-35B-A3B-Uncensored-GGUF
+
+[元のリポジトリ](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF) · [ガイド](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF/blob/main/docs/ja.md)
+
+| バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
+|---|---:|---:|---|
+| Q4_K_M | 22 | 32.644 | [Qwen4-35B-A3B-Uncensored-GGUF-oMLX](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-oMLX/blob/main/docs/ja.md) |
+| Q6_K | 22 | 39.089 | [Qwen4-35B-A3B-Uncensored-GGUF-oMLX](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-oMLX/blob/main/docs/ja.md) |
+| Q8_0 | 22 | 46.355 | [Qwen4-35B-A3B-Uncensored-GGUF-oMLX](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-oMLX/blob/main/docs/ja.md) |
+
+## Hy4-Flash-Uncensored-MLX
+
+[元のリポジトリ](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX) · [ガイド](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX/blob/main/docs/ja.md)
+
+| バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
+|---|---:|---:|---|
+| 4bit | 81 | 147.627 | [ガイド](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX/blob/main/docs/ja.md) |
+| 8bit | 109 | 219.562 | [ガイド](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX/blob/main/docs/ja.md) |
+
+## Hy4-Flash-Uncensored-GGUF
+
+[元のリポジトリ](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF) · [ガイド](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF/blob/main/docs/ja.md)
+
+| バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
+|---|---:|---:|---|
+| Q4_K_M | 10 | 151.336 | [Hy4-Flash-Uncensored-GGUF-oMLX](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-oMLX/blob/main/docs/ja.md) |
+| Q8_0 | 10 | 217.803 | [Hy4-Flash-Uncensored-GGUF-oMLX](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-oMLX/blob/main/docs/ja.md) |
+
+## Hy4-Flash-Uncensored
+
+[元のリポジトリ](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored) · [ガイド](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored/blob/main/docs/ja.md)
+
+| バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
+|---|---:|---:|---|
+| NVFP4 | 118 | 153.633 | [ガイド](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored/blob/main/docs/ja.md) |
+| FP8 + BF16 | 160 | 268.679 | [ガイド](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored/blob/main/docs/ja.md) |
+
+## Hy4-Flash-Uncensored-LoRA
+
+[元のリポジトリ](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA) · [ガイド](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/docs/ja.md)
+
+| バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
+|---|---:|---:|---|
+| LoRA | 5 | 0.102 | [ガイド](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/docs/ja.md) |
+
+## Inkling-2-Mini-Uncensored-MLX
+
+[元のリポジトリ](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX) · [ガイド](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX/blob/main/docs/ja.md)
+
+| バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
+|---|---:|---:|---|
+| 4bit | 13 | 16.105 | [Inkling-2-Mini-Uncensored-MLX-4bit](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-4bit/blob/main/docs/ja.md) |
+| 6bit | 13 | 16.471 | [Inkling-2-Mini-Uncensored-MLX-6bit](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-6bit/blob/main/docs/ja.md) |
+| fp8-mxfp8 | 13 | 16.791 | [Inkling-2-Mini-Uncensored-MLX-fp8-mxfp8](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-fp8-mxfp8/blob/main/docs/ja.md) |
+
+## Inkling-2-Mini-Uncensored-GGUF
+
+[元のリポジトリ](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF) · [ガイド](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF/blob/main/docs/ja.md)
+
+| バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
+|---|---:|---:|---|
+| Q4_K_M | 2 | 16.875 | [ガイド](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF/blob/main/docs/ja.md) |
+| Q6_K | 2 | 22.474 | [ガイド](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF/blob/main/docs/ja.md) |
+| Q8_0 | 2 | 26.507 | [ガイド](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF/blob/main/docs/ja.md) |
+
+## Inkling-2-Mini-Uncensored
+
+[元のリポジトリ](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored) · [ガイド](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/docs/ja.md)
+
+| バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
+|---|---:|---:|---|
+| NVFP4 | 23 | 18.802 | [ガイド](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/docs/ja.md) |
+
+## cua-s1-4b-0.2-GGUF-MLX
+
+[元のリポジトリ](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX) · [ガイド](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX/blob/main/docs/ja.md)
+
+| バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
+|---|---:|---:|---|
+| HF/merged-bf16 | 17 | 8.483 | [ガイド](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX/blob/main/docs/ja.md) |
+| MLX/4bit | 12 | 2.851 | [cua-s1-4b-0.2-MLX-4bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-4bit/blob/main/docs/ja.md) |
+| MLX/6bit | 12 | 3.830 | [cua-s1-4b-0.2-MLX-6bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-6bit/blob/main/docs/ja.md) |
+| MLX/8bit | 12 | 4.809 | [cua-s1-4b-0.2-MLX-8bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-8bit/blob/main/docs/ja.md) |
+| BF16 | 2 | 8.472 | [cua-s1-4b-0.2-GGUF](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF/blob/main/docs/ja.md) |
+| Q4_K_M | 2 | 3.179 | [cua-s1-4b-0.2-GGUF](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF/blob/main/docs/ja.md) |
+| Q6_K | 2 | 3.852 | [cua-s1-4b-0.2-GGUF](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF/blob/main/docs/ja.md) |
+| Q8_0 | 2 | 4.801 | [cua-s1-4b-0.2-GGUF](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF/blob/main/docs/ja.md) |
+
+## Qwen3.8-27B-CyberSecurity-LoRA
+
+[元のリポジトリ](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA) · [ガイド](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.ja.md)
+
+| バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
+|---|---:|---:|---|
+| LoRA | 11 | 0.297 | [ガイド](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.ja.md) |
+
+## LFM3-1.7B-Uncensored-MLX
+
+[元のリポジトリ](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX) · [ガイド](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX/blob/main/docs/ja.md)
+
+| バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
+|---|---:|---:|---|
+| 6bit | 8 | 1.325 | [LFM3-1.7B-Uncensored-MLX-6bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-6bit/blob/main/docs/ja.md) |
+| 8bit | 8 | 1.728 | [LFM3-1.7B-Uncensored-MLX-8bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-8bit/blob/main/docs/ja.md) |
+| BF16 | 8 | 3.237 | [LFM3-1.7B-Uncensored-MLX-BF16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-BF16/blob/main/docs/ja.md) |
+| 4bit | 19 | 0.923 | [LFM3-1.7B-Uncensored-MLX-4bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-4bit/blob/main/docs/ja.md) |
+
+## LFM3-1.7B-Uncensored
+
+[元のリポジトリ](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored) · [ガイド](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/docs/ja.md)
+
+| バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
+|---|---:|---:|---|
+| FP8 | 7 | 1.872 | [ガイド](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/docs/ja.md) |
+| Int4 | 7 | 1.210 | [ガイド](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/docs/ja.md) |
+| Int8 | 7 | 2.093 | [ガイド](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/docs/ja.md) |
+| NVFP4 | 7 | 1.566 | [ガイド](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/docs/ja.md) |
+| BF16 | 19 | 3.237 | [ガイド](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/docs/ja.md) |
+
+## LFM3-1.7B-Uncensored-GGUF
+
+[元のリポジトリ](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF) · [ガイド](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF/blob/main/docs/ja.md)
+
+| バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
+|---|---:|---:|---|
+| BF16 | 1 | 3.229 | [ガイド](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF/blob/main/docs/ja.md) |
+| F16 | 1 | 3.229 | [ガイド](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF/blob/main/docs/ja.md) |
+| Q4_K_M | 1 | 1.024 | [ガイド](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF/blob/main/docs/ja.md) |
+| Q6_K | 1 | 1.330 | [ガイド](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF/blob/main/docs/ja.md) |
+| Q8_0 | 1 | 1.719 | [ガイド](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF/blob/main/docs/ja.md) |
+
+## GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF
+
+[元のリポジトリ](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF) · [ガイド](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF/blob/main/docs/ja.md)
+
+| バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
+|---|---:|---:|---|
+| Q4 | 1 | 127.659 | [GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-oMLX](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-oMLX/blob/main/docs/ja.md) |
+| Q6 | 1 | 218.759 | [GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-oMLX](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-oMLX/blob/main/docs/ja.md) |
+| Q8_0 | 1 | 310.318 | [GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-oMLX](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-oMLX/blob/main/docs/ja.md) |
+
+## LFM3-VL-2B-Uncensored-MLX
+
+[元のリポジトリ](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX) · [ガイド](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX/blob/main/docs/ja.md)
+
+| バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
+|---|---:|---:|---|
+| 6bit | 8 | 1.678 | [LFM3-VL-2B-Uncensored-MLX-6bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-6bit/blob/main/docs/ja.md) |
+| 8bit | 8 | 2.081 | [LFM3-VL-2B-Uncensored-MLX-8bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-8bit/blob/main/docs/ja.md) |
+| BF16 | 8 | 3.590 | [LFM3-VL-2B-Uncensored-MLX-BF16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-BF16/blob/main/docs/ja.md) |
+| 4bit | 19 | 1.276 | [LFM3-VL-2B-Uncensored-MLX-4bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-4bit/blob/main/docs/ja.md) |
+
+## LFM3-VL-2B-Uncensored
+
+[元のリポジトリ](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored) · [ガイド](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/docs/ja.md)
+
+| バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
+|---|---:|---:|---|
+| FP8 | 8 | 2.428 | [ガイド](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/docs/ja.md) |
+| Int4 | 8 | 1.865 | [ガイド](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/docs/ja.md) |
+| Int8 | 8 | 2.446 | [ガイド](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/docs/ja.md) |
+| NVFP4 | 8 | 1.919 | [ガイド](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/docs/ja.md) |
+| BF16 | 19 | 3.590 | [ガイド](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/docs/ja.md) |
+
+## LFM3-VL-2B-Uncensored-GGUF
+
+[元のリポジトリ](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF) · [ガイド](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF/blob/main/docs/ja.md)
+
+| バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
+|---|---:|---:|---|
+| BF16 | 2 | 3.582 | [ガイド](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF/blob/main/docs/ja.md) |
+| F16 | 2 | 3.582 | [ガイド](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF/blob/main/docs/ja.md) |
+| Q4_K_M | 2 | 1.377 | [ガイド](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF/blob/main/docs/ja.md) |
+| Q6_K | 2 | 1.683 | [ガイド](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF/blob/main/docs/ja.md) |
+| Q8_0 | 2 | 2.072 | [ガイド](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF/blob/main/docs/ja.md) |
+
+## Spark-X2.5-4B-Abliterixed-MLX
+
+[元のリポジトリ](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX) · [ガイド](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX/blob/main/docs/ja.md)
+
+| バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
+|---|---:|---:|---|
+| 4bit | 16 | 2.613 | [Spark-X2.5-4B-Abliterixed-MLX-4bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-4bit/blob/main/docs/ja.md) |
+| 6bit | 16 | 3.493 | [Spark-X2.5-4B-Abliterixed-MLX-6bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-6bit/blob/main/docs/ja.md) |
+| 8bit | 16 | 4.372 | [Spark-X2.5-4B-Abliterixed-MLX-8bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-8bit/blob/main/docs/ja.md) |
+
+## Spark-X2.5-4B-Abliterixed
+
+[元のリポジトリ](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed) · [ガイド](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/ja.md)
+
+| バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
+|---|---:|---:|---|
+| BF16 | 14 | 7.669 | [ガイド](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/ja.md) |
+| FP8 | 16 | 4.154 | [ガイド](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/ja.md) |
+| NVFP4 | 16 | 2.613 | [ガイド](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/ja.md) |
+
+## Qwen3.8-Flash-Next-FP8-Abliterated-MLX
+
+[元のリポジトリ](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX) · [ガイド](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX/blob/main/docs/ja.md)
+
+| バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
+|---|---:|---:|---|
+| 4bit | 286 | 162.139 | [Qwen3.8-Flash-Next-FP8-Abliterated-MLX-4bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-4bit/blob/main/docs/ja.md) |
+| 6bit | 285 | 191.401 | [Qwen3.8-Flash-Next-FP8-Abliterated-MLX-6bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-6bit/blob/main/docs/ja.md) |
+| 8bit | 286 | 220.662 | [Qwen3.8-Flash-Next-FP8-Abliterated-MLX-8bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-8bit/blob/main/docs/ja.md) |
+
+## Qwen3.8-Flash-Next-FP8-Abliterated-GGUF
+
+[元のリポジトリ](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF) · [ガイド](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF/blob/main/docs/ja.md)
+
+| バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
+|---|---:|---:|---|
+| Q4_K_M | 1 | 110.946 | [Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-oMLX](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-oMLX/blob/main/docs/ja.md) |
+| Q6_K | 1 | 156.105 | [Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-oMLX](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-oMLX/blob/main/docs/ja.md) |
+| Q8_0 | 1 | 175.281 | [Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-oMLX](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-oMLX/blob/main/docs/ja.md) |
+
+## Qwen3.8-27B-Abliterated-MTP-MLX
+
+[元のリポジトリ](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX) · [ガイド](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX/blob/main/docs/ja.md)
+
+| バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
+|---|---:|---:|---|
+| 4bit | 14 | 15.193 | [Qwen3.8-27B-Abliterated-MTP-MLX-4bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-4bit/blob/main/docs/ja.md) |
+| 6bit | 16 | 21.554 | [Qwen3.8-27B-Abliterated-MTP-MLX-6bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-6bit/blob/main/docs/ja.md) |
+| 8bit | 17 | 27.914 | [Qwen3.8-27B-Abliterated-MTP-MLX-8bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-8bit/blob/main/docs/ja.md) |
+
+## Qwen3.8-27B-Abliterated-MTP-GGUF
+
+[元のリポジトリ](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF) · [ガイド](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF/blob/main/docs/ja.md)
+
+| バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
+|---|---:|---:|---|
+| Q4_K_M | 2 | 15.897 | [Qwen3.8-27B-Abliterated-MTP-GGUF-Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q4_K_M/blob/main/docs/ja.md) |
+| Q4_K_S | 2 | 14.985 | [Qwen3.8-27B-Abliterated-MTP-GGUF-Q4_K_S](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q4_K_S/blob/main/docs/ja.md) |
+| Q6_K | 2 | 21.142 | [Qwen3.8-27B-Abliterated-MTP-GGUF-Q6_K](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q6_K/blob/main/docs/ja.md) |
+| Q8_0 | 2 | 27.218 | [Qwen3.8-27B-Abliterated-MTP-GGUF-Q8_0](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q8_0/blob/main/docs/ja.md) |
+
+## Qwen3.8-27B-Abliterated-MTP
+
+[元のリポジトリ](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP) · [ガイド](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/ja.md)
+
+| バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
+|---|---:|---:|---|
+| BF16 | 63 | 50.975 | [ガイド](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/ja.md) |
+| FP4 | 64 | 19.166 | [ガイド](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/ja.md) |
+| FP8 | 64 | 29.095 | [ガイド](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/ja.md) |
+| INT4 | 64 | 18.103 | [ガイド](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/ja.md) |
+| INT8 | 64 | 29.095 | [ガイド](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/ja.md) |
+
+## GLM-5.3-Flash-Uncensored-MLX
+
+[元のリポジトリ](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX) · [ガイド](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX/blob/main/docs/ja.md)
+
+| バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
+|---|---:|---:|---|
+| 4bit | 77 | 160.848 | [GLM-5.3-Flash-Uncensored-MLX-4bit](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-4bit/blob/main/docs/ja.md) |
+| 8bit | 77 | 309.855 | [GLM-5.3-Flash-Uncensored-MLX-8bit](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-8bit/blob/main/docs/ja.md) |
+
+## GLM-5.3-Flash-Uncensored
+
+[元のリポジトリ](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored) · [ガイド](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored/blob/main/docs/ja.md)
+
+| バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
+|---|---:|---:|---|
+| FP8 | 76 | 305.815 | [ガイド](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored/blob/main/docs/ja.md) |
+| NVFP4 | 76 | 170.162 | [ガイド](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored/blob/main/docs/ja.md) |
+
+## GLM-5.3-Flash-Abliterated-LoRA-MLX
+
+[元のリポジトリ](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX) · [ガイド](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX/blob/main/docs/ja.md)
+
+| バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
+|---|---:|---:|---|
+| V1 | 2 | 0.274 | [ガイド](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX/blob/main/docs/ja.md) |
+| V2 | 2 | 0.264 | [ガイド](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX/blob/main/docs/ja.md) |
+
+## GLM-5.3-Flash-Abliterated-LoRA-GGUF
+
+[元のリポジトリ](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF) · [ガイド](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF/blob/main/docs/ja.md)
+
+| バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
+|---|---:|---:|---|
+| v1 | 1 | 0.268 | [ガイド](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF/blob/main/docs/ja.md) |
+| v2 | 1 | 0.258 | [ガイド](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF/blob/main/docs/ja.md) |
+
+## GLM-5.3-Flash-Abliterated-LoRA
+
+[元のリポジトリ](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA) · [ガイド](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/ja.md)
+
+| バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
+|---|---:|---:|---|
+| V1 | 2 | 0.275 | [ガイド](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/ja.md) |
+| V2 | 3 | 0.265 | [ガイド](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/ja.md) |
+
+## Spark-X2.5-4B-Abliterixed-GGUF
+
+[元のリポジトリ](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF) · [ガイド](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF/blob/main/docs/ja.md)
+
+| バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
+|---|---:|---:|---|
+| Q4_K_M | 1 | 2.422 | [Spark-X2.5-4B-Abliterixed-GGUF-oMLX](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-oMLX/blob/main/docs/ja.md) |
+| Q6_K | 1 | 3.147 | [Spark-X2.5-4B-Abliterixed-GGUF-oMLX](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-oMLX/blob/main/docs/ja.md) |
+| Q8_0 | 1 | 4.075 | [Spark-X2.5-4B-Abliterixed-GGUF-oMLX](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-oMLX/blob/main/docs/ja.md) |

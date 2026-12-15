@@ -2,21 +2,35 @@
 
 [Documentation home](README.md) · [English](README.en.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Português](README.pt.md)
 
-24 public model repositories on Hugging Face. Choose a format for its English model card and download instructions.
+<!-- gcsa-index -->
+**[Download by variant · 101](DOWNLOADS.en.md)**
+
+The main catalog lists 32 original public repositories. Three dedicated pilot downloads follow the catalog.
 
 ## Choose a model
 
 | Model | Overview | Hugging Face guides |
 | --- | --- | --- |
+| [Qwen4-35B-A3B](#qwen4) | Merged Qwen4-35B-A3B-FP8 checkpoint | [Safetensors](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/blob/main/README_EN.md) · [GGUF](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF/blob/main/README.md) · [MLX](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX/blob/main/README.md) |
+| [Hy4 Flash](#hy4) | Merged Tencent Hy4 Flash model | [Safetensors](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored/blob/main/README_EN.md) · [GGUF](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF/blob/main/README.md) · [MLX](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX/blob/main/README.md) · [PEFT LoRA](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/README_EN.md) |
 | [Inkling 2 Mini](#inkling) | Text and images, sparse mixture of experts | [Safetensors](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/README.en.md) · [GGUF](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF/blob/main/README.en.md) · [MLX](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX/blob/main/README.en.md) |
 | [LFM3-1.7B](#lfm3-text) | 1.7B text generation | [BF16 / FP8 / Int8 / Int4 / NVFP4](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/docs/en.md) · [GGUF](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF/blob/main/docs/en.md) · [MLX](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX/blob/main/docs/en.md) |
 | [Cua-S1 4B 0.2](#cua-s1) | Qwen3.5-4B with the Cua-S1 multimodal adapter merged | [BF16 / GGUF / MLX](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX/blob/main/docs/en.md) |
 | [LFM3-VL-2B](#lfm3-vl) | Image and text inputs | [BF16 / FP8 / Int8 / Int4 / NVFP4](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/docs/en.md) · [GGUF](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF/blob/main/docs/en.md) · [MLX](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX/blob/main/docs/en.md) |
 | [Qwen3.8-27B](#qwen27) | 27B vision-language model with optional MTP | [Safetensors](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/en.md) · [GGUF](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF/blob/main/docs/en.md) · [MLX](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX/blob/main/docs/en.md) |
+| Qwen3.8-27B CyberSecurity LoRA | PEFT adapter for a compatible Qwen3.8-27B base | [PEFT LoRA](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.en.md) |
 | [Qwen3.8-Flash-Next](#flash) | Experimental derivative of the FP8 multimodal MoE model | [GGUF](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF/blob/main/docs/en.md) · [MLX](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX/blob/main/docs/en.md) |
 | [GLM-5.3-Flash Uncensored](#glm-full) | Full model with LoRA v2 merged | [FP8 / NVFP4](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored/blob/main/docs/en.md) · [GGUF](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF/blob/main/docs/en.md) · [MLX](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX/blob/main/docs/en.md) |
 | [GLM-5.3-Flash LoRA](#glm) | Separate rank-1 adapters; a compatible base is needed | [PEFT](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/en.md) · [GGUF](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF/blob/main/docs/en.md) · [MLX](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX/blob/main/docs/en.md) |
 | [Spark-X2.5-4B](#spark) | 4B text generation with a custom architecture | [Safetensors](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/en.md) · [GGUF](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF/blob/main/docs/en.md) · [MLX](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX/blob/main/docs/en.md) |
+
+<a id="pilot-downloads"></a>
+
+## Dedicated pilot downloads
+
+[Qwen4 MLX 4-bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit/blob/main/docs/en.md) · [Cua-S1 MLX 4-bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-4bit/blob/main/docs/en.md) · [Cua-S1 GGUF](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF/blob/main/docs/en.md)
+
+oMLX 0.8.6rc2 verified the files and recognized all three pilot downloads. For Qwen4 it reused 68 verified shards and retrieved the remaining shard and supporting files. Both Cua-S1 runs started in empty directories. For Cua-S1 GGUF, select one model file and the shared F16 projector.
 
 ## Before downloading
 
@@ -33,6 +47,59 @@ python -m pip install -U huggingface_hub
 Download only the selected variant with `--include`; downloading a whole repository can fetch several large copies. Add `--dry-run` to any `hf download` command below to inspect the files and estimated size first. Use `hf auth login` if authentication is required. Folder sizes are not memory requirements: leave room for KV cache, runtime buffers and any vision/MTP components.
 
 Install only the runtime you need: [vLLM](https://docs.vllm.ai/en/latest/getting_started/installation/) for a supported GPU environment, [llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md) for GGUF, [MLX-VLM](https://github.com/Blaizzy/mlx-vlm) for the Qwen MLX models, or [MLX-LM](https://github.com/ml-explore/mlx-lm) for a compatible GLM MLX base. A recent release alone does not guarantee support for these exact architectures. Verify architecture, quantization and adapter support before downloading large weights.
+
+## Choose one variant per directory
+
+Preview a selection with `--dry-run`. Use a separate `--include` for each pattern, or pass exact filenames as positional arguments. For a root-level variant, exclude only the other quantization directories. Keep model code, tokenizer files, processor files, index-referenced shards and nested dependencies. For Qwen4 keep `tokenizer-compat/` and `tiktoken.model`. For LFM3 keep the selected root BF16 or 4-bit files and exclude the other variant directories. Remove `--dry-run` when the preview contains exactly the files you need.
+
+For Flash-Next GGUF, each precision has one main file. Text decoding requires only that file. For optional MTP, fetch the matching `mtp-*.gguf` from the same directory. The MLX version has its own optional `MTP/` with an index and 14 shards. For Qwen3.8-27B GGUF use the projector for the chosen quantization, and fetch its separate BF16 MTP file only for speculative decoding. For native INT4, INT8, FP8 and FP4 keep the MTP weights referenced by the index. The source Inkling checkpoint also contains a separate `mtp.safetensors`.
+
+<a id="hy4"></a>
+
+## Hy4 Flash
+
+Choose one Hy4 format. The native root contains mixed FP8/BF16 weights. For NVFP4, keep the complete `NVFP4/` directory, including every shard referenced by its index. For MLX, select one complete `4bit/` or `8bit/` directory. Keep all four `engram-*.bin` files (61.47 GiB together), `hy4_mlx/`, `dfly.safetensors`, `dfly_head.safetensors` and `vision.safetensors`. A compatible Hy4 runtime is required.
+
+For Hy4 GGUF choose all nine shards of one precision. For image input include `mmproj/hy4_trial22_mmproj.gguf` and keep the projector beside the local GGUF shards for automatic pairing. Image inference was not tested in this pilot. The separate PEFT LoRA requires an explicitly selected compatible `tencent/Hy4-flash-FP8` base.
+
+```bash
+hf download GCSA-AiLab/Hy4-Flash-Uncensored-GGUF \
+  --include "Q4_K_M/*.gguf" \
+  --include "mmproj/hy4_trial22_mmproj.gguf" \
+  --local-dir ./models/hy4-gguf --dry-run
+```
+
+<a id="qwen4"></a>
+
+## Qwen4-35B-A3B Uncensored
+
+For oMLX on Apple silicon, select the dedicated **MLX 4-bit** repository (about **30.41 GiB**). Keep all 69 shards with the index and the native tokenizer files. Check Qwen4 support in the runtime first. The original MLX repository also offers 6-bit and 8-bit variants.
+
+```bash
+hf download GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit \
+  --local-dir ./models/qwen4-mlx-4bit
+```
+
+We used the oMLX 0.8.6rc2 downloader with an exact list of files from the original repository. The 4-bit MLX files passed hash and index checks, and oMLX detected the model. The only text test asked for the sum of `2+3` and returned `5`. We ran no benchmark or image test. oMLX blocks custom code by default. For Qwen4 we enabled `trust_remote_code` only in an isolated process. Enable it only for a trusted model after reviewing its code.
+
+For other runtimes, preview one of the following downloads. Remove `--dry-run` only from the command you choose.
+
+The original Safetensors repository stores FP8 at the root, with INT4, INT8 and NVFP4 in separate folders. The INT4 folder is about **42.29 GiB**.
+
+```bash
+hf download GCSA-AiLab/Qwen4-35B-A3B-Uncensored \
+  --include "INT4/*" \
+  --local-dir ./models/qwen4-int4 --dry-run
+```
+
+The GGUF Q4_K_M model needs all 21 parts (**32.07 GiB**). Load the first part in a build with `qwen4exp`, native tokenizer, PLE IQ4_NL and HC support. For images add the projector from `mmproj/` (0.57 GiB). The MTP file is optional. For oMLX GGUF auto-detection, place the selected projector next to the local model shards.
+
+```bash
+hf download GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF \
+  --include "Q4_K_M/*.gguf" \
+  --include "mmproj/mmproj-Qwen4-35B-A3B-Uncensored-Q8_0.gguf" \
+  --local-dir ./models/qwen4-gguf --dry-run
+```
 
 <a id="inkling"></a>
 
@@ -65,12 +132,27 @@ hf download GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF \
 
 GCSA-AiLab merged the Cua-S1 multimodal LoRA into Qwen3.5-4B and converted the resulting model. The repository contains the merged Transformers model in `HF/merged-bf16/` and MLX variants in `MLX/4bit/`, `MLX/6bit/` and `MLX/8bit/`. For a screenshot in llama.cpp, download a language GGUF and the projector built from the same merged vision weights.
 
+In oMLX, choose one of the two dedicated repositories below. The original combined repository still offers all three formats.
+
+MLX 4-bit is about **2.85 GiB** including the processor and BF16 vision component.
+
 ```bash
-hf download GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX \
-  GGUF/cua-s1-4b-0.2-multimodal-Q4_K_M.gguf \
-  GGUF/mmproj-cua-s1-4b-0.2-multimodal-F16.gguf \
-  --local-dir ./models/cua-s1
+hf download GCSA-AiLab/cua-s1-4b-0.2-MLX-4bit \
+  --local-dir ./models/cua-s1-mlx-4bit
 ```
+
+We used the oMLX 0.8.6rc2 downloader with an exact list of files from the original repository. The 4-bit MLX files passed hash and index checks, and oMLX detected the model. The only text test asked for the sum of `2+3` and returned `5`. We ran no benchmark or image test.
+
+For screenshots with GGUF, choose Q4_K_M and its F16 projector (**3.18 GiB** together). Keep both files in one directory.
+
+```bash
+hf download GCSA-AiLab/cua-s1-4b-0.2-GGUF \
+  cua-s1-4b-0.2-multimodal-Q4_K_M.gguf \
+  mmproj-cua-s1-4b-0.2-multimodal-F16.gguf \
+  --local-dir ./models/cua-s1-gguf
+```
+
+We used the oMLX 0.8.6rc2 downloader to fetch Q4_K_M and its F16 projector from the original repository by filename. Hash checks and pairing during model discovery passed. Inference requires a compatible backend. Splash was unavailable on the test machine, so we did not run GGUF inference.
 
 <a id="lfm3-vl"></a>
 
@@ -124,7 +206,8 @@ Use the [API request](#api) below. If the exact runtime supports this MTP layout
 
 ```bash
 hf download GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF \
-  --include "Q4_K_M/*" \
+  Q4_K_M/Qwen3.8-27B-Q4_K_M.gguf \
+  Q4_K_M/mmproj-Qwen3.8-27B-Q4_K_M.gguf \
   --local-dir ./models/qwen27-gguf
 ```
 
@@ -134,6 +217,14 @@ llama-server \
   --alias gcsa-qwen27 \
   --ctx-size 4096 \
   --host 127.0.0.1 --port 8000
+```
+
+To use the optional draft, first fetch its file from the same repository and the same quantization directory.
+
+```bash
+hf download GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF \
+  Q4_K_M/mtp-Qwen3.8-27B-BF16.gguf \
+  --local-dir ./models/qwen27-gguf --dry-run
 ```
 
 For image input, add `--mmproj ./models/qwen27-gguf/Q4_K_M/mmproj-Qwen3.8-27B-Q4_K_M.gguf`. For MTP on a compatible build, add `-md ./models/qwen27-gguf/Q4_K_M/mtp-Qwen3.8-27B-BF16.gguf --spec-type draft-mtp --spec-draft-n-max 3`. Keep these files from the same variant directory.
@@ -186,7 +277,7 @@ The following uses the actual single target GGUF filename in the current HF list
 
 ```bash
 hf download GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF \
-  --include "Q4_KM/*" \
+  Q4_KM/Qwen3.8-Flash-Next-Abliterix-Direct-Q4_K_M.gguf \
   --local-dir ./models/flash-gguf
 ```
 
@@ -196,6 +287,14 @@ llama-server \
   --alias gcsa-flash \
   --ctx-size 4096 \
   --host 127.0.0.1 --port 8000
+```
+
+To use the optional draft, first fetch its file from the same repository and the same quantization directory.
+
+```bash
+hf download GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF \
+  Q4_KM/mtp-Qwen3.8-Flash-Next-Abliterix-Direct-Q4_K_M.gguf \
+  --local-dir ./models/flash-gguf --dry-run
 ```
 
 MTP additionally requires a build supporting `draft-mtp`: add `-md ./models/flash-gguf/Q4_KM/mtp-Qwen3.8-Flash-Next-Abliterix-Direct-Q4_K_M.gguf --spec-type draft-mtp --spec-draft-n-max 3`. Do not mix sidecars from different quantizations. The current GGUF listing has no separate vision projector; this guide does not claim an image/video GGUF workflow.
@@ -452,6 +551,8 @@ Change `model` to `gcsa-flash`, `gcsa-glm-v2` or `gcsa-spark` for the correspond
 
 | Family | License stated by the HF cards |
 |---|---|
+| Qwen4-35B-A3B | Apache-2.0 |
+| Hy4 Flash | [Tencent Hy](https://huggingface.co/tencent/Hy4-flash-FP8/blob/main/LICENSE) |
 | Qwen3.8-27B | Apache-2.0 |
 | Qwen3.8-Flash-Next | Qwen Community License 1.0 (`other` in HF metadata) |
 | GLM-5.3-Flash Uncensored | MIT |
@@ -463,4 +564,4 @@ Change `model` to `gcsa-flash`, `gcsa-glm-v2` or `gcsa-spark` for the correspond
 
 The HF links in the catalog are the sources for model descriptions, format details and usage prerequisites. Review each model card and the [Flash-Next base license](https://huggingface.co/Qwen/Qwen3.8-Flash-Next/blob/main/LICENSE) before use; this documentation does not relicense any weights. Use a runtime that explicitly supports the architecture and selected format. Review each model card’s license and validate output quality and safeguards for your task. Weight changes can affect refusal behavior. Model files are hosted on Hugging Face.
 
-Documentation checks cover catalog completeness, current HF paths, download filters, shell syntax, links and language parity. **No model weights were downloaded or inference benchmarks rerun for this documentation update.** Conditional examples require the compatible runtime and hardware described above; they are not a claim that every current package release supports every model.
+This guide checks download selections. The reported text generation used the two original 4-bit MLX checkpoints. No visual, performance or GGUF inference benchmark was run in this pilot.

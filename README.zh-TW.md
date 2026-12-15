@@ -2,21 +2,35 @@
 
 [文件首頁](README.md) · [English](README.en.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Português](README.pt.md)
 
-目錄收錄了 Hugging Face 上的 24 個公開模型儲存庫。選擇格式即可查看繁體中文模型卡與下載說明。
+<!-- gcsa-index -->
+**[依版本下載 · 101](DOWNLOADS.zh-TW.md)**
+
+主目錄收錄 32 個公開來源儲存庫。下方另列本輪驗證的三個獨立下載入口。
 
 ## 模型選擇
 
 | 模型 | 簡介 | Hugging Face 使用說明 |
 | --- | --- | --- |
+| [Qwen4-35B-A3B](#qwen4) | 以 Qwen4-35B-A3B-FP8 為基礎的合併模型 | [Safetensors](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/blob/main/README_zh_Hant.md) · [GGUF](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF/blob/main/README_zh_Hant.md) · [MLX](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX/blob/main/README_zh_Hant.md) |
+| [Hy4 Flash](#hy4) | 由騰訊 Hy4 Flash 合併匯出的模型 | [Safetensors](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored/blob/main/README_zh_Hant.md) · [GGUF](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF/blob/main/README_zh_Hant.md) · [MLX](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX/blob/main/README_zh_Hant.md) · [PEFT LoRA](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/README_zh_Hant.md) |
 | [Inkling 2 Mini](#inkling) | 稀疏混合專家模型，支援文字與影像輸入 | [Safetensors](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/README.zh-Hant.md) · [GGUF](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF/blob/main/README.zh-Hant.md) · [MLX](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX/blob/main/README.zh-Hant.md) |
 | [LFM3-1.7B](#lfm3-text) | 1.7B 文字生成模型 | [BF16 / FP8 / Int8 / Int4 / NVFP4](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/README_zh-Hant.md) · [GGUF](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF/blob/main/README_zh-Hant.md) · [MLX](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX/blob/main/README_zh-Hant.md) |
 | [Cua-S1 4B 0.2](#cua-s1) | 已合併 Cua-S1 多模態適配器的 Qwen3.5-4B | [BF16 / GGUF / MLX](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX/blob/main/docs/zh-TW.md) |
 | [LFM3-VL-2B](#lfm3-vl) | 支援影像和文字輸入 | [BF16 / FP8 / Int8 / Int4 / NVFP4](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/README_zh-Hant.md) · [GGUF](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF/blob/main/README_zh-Hant.md) · [MLX](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX/blob/main/README_zh-Hant.md) |
 | [Qwen3.8-27B](#qwen27) | 27B 視覺語言模型，可選 MTP | [Safetensors](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/zh-TW.md) · [GGUF](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF/blob/main/docs/zh-TW.md) · [MLX](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX/blob/main/docs/zh-TW.md) |
+| Qwen3.8-27B CyberSecurity LoRA | 適用於相容 Qwen3.8-27B 基礎模型的 PEFT 適配器 | [PEFT LoRA](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.zh-TW.md) |
 | [Qwen3.8-Flash-Next](#flash) | 基於 FP8 多模態 MoE 的實驗版本 | [GGUF](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF/blob/main/docs/zh-TW.md) · [MLX](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX/blob/main/docs/zh-TW.md) |
 | [GLM-5.3-Flash Uncensored](#glm-full) | 已合併 LoRA v2 的完整模型 | [FP8 / NVFP4](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored/blob/main/docs/zh-TW.md) · [GGUF](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF/blob/main/docs/zh-TW.md) · [MLX](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX/blob/main/docs/zh-TW.md) |
 | [GLM-5.3-Flash LoRA](#glm) | 秩 1 獨立轉接器，需相容的基礎模型 | [PEFT](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/zh-TW.md) · [GGUF](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF/blob/main/docs/zh-TW.md) · [MLX](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX/blob/main/docs/zh-TW.md) |
 | [Spark-X2.5-4B](#spark) | 使用自訂架構的 4B 文字生成模型 | [Safetensors](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/zh-TW.md) · [GGUF](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF/blob/main/docs/zh-TW.md) · [MLX](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX/blob/main/docs/zh-TW.md) |
+
+<a id="pilot-downloads"></a>
+
+## 獨立下載試點
+
+[Qwen4 MLX 4-bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit/blob/main/docs/zh-TW.md) · [Cua-S1 MLX 4-bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-4bit/blob/main/docs/zh-TW.md) · [Cua-S1 GGUF](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF/blob/main/docs/zh-TW.md)
+
+oMLX 0.8.6rc2 已核驗三個試點入口的檔案並辨識模型。Qwen4 重用了 68 個已核驗分片，另取其餘一個分片及配套檔案。Cua-S1 的兩次下載均從空目錄開始。使用 Cua-S1 GGUF 時，選一個主檔案與共用的 F16 視覺投影。
 
 ## 下載前準備
 
@@ -33,6 +47,59 @@ python -m pip install -U huggingface_hub
 使用 `--include` 只下載選中的版本，整倉下載可能包含多份大型權重。可在下方任意 `hf download` 命令末尾新增 `--dry-run`，先檢視檔案與預計下載量。需要認證時執行 `hf auth login`。檔案體積不等於推理記憶體需求，還需為 KV cache、執行環境緩衝區及視覺/MTP 元件預留空間。
 
 只安裝需要的執行環境：[vLLM](https://docs.vllm.ai/en/latest/getting_started/installation/) 用於受支援的 GPU 環境；[llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md) 用於 GGUF；[MLX-VLM](https://github.com/Blaizzy/mlx-vlm) 用於 Qwen MLX；[MLX-LM](https://github.com/ml-explore/mlx-lm) 用於相容的 GLM MLX 基礎模型。版本較新並不保證支援這些具體架構，下載大型權重前應確認架構、量化及適配器支援。
+
+## 每個目錄只下載一種版本
+
+先加上 `--dry-run` 預覽。每個篩選規則分別使用一次 `--include`，或直接列出確切檔名。選擇儲存庫根目錄版本時，只排除其他量化目錄，保留模型程式碼、分詞器、處理器、索引所引用的分片與所需子目錄。Qwen4 須保留 `tokenizer-compat/` 與 `tiktoken.model`。選用 LFM3 的 BF16 或 MLX 4 位元根目錄版本時，只排除其他版本的子目錄。 預覽符合所需檔案後，移除 `--dry-run` 再執行下載。
+
+Flash-Next GGUF 每種精度只有一個主檔，文字解碼只需該檔案。可選的 MTP 使用同目錄配套的 `mtp-*.gguf`。MLX 的可選 `MTP/` 位於儲存庫根目錄，含索引與 14 個分片。Qwen3.8-27B GGUF 的視覺投影要配合所選精度，獨立 BF16 MTP 僅在推測解碼時另取。原生 INT4、INT8、FP8、FP4 均須保留索引引用的 MTP 權重。Inkling 的來源權重還包含獨立的 `mtp.safetensors`。
+
+<a id="hy4"></a>
+
+## Hy4 Flash
+
+Hy4 來源儲存庫根目錄提供 FP8/BF16 混合權重。選 NVFP4 時下載完整的 `NVFP4/`，保留索引引用的全部分片。MLX 選擇整個 `4bit/` 或 `8bit/`，包含四個 `engram-*.bin`（共 61.47 GiB）、`hy4_mlx/`、`dfly.safetensors`、`dfly_head.safetensors` 及 `vision.safetensors`，並使用支援 Hy4 的執行環境。
+
+Hy4 GGUF 每種精度有九個分卷。處理影像還需 `mmproj/hy4_trial22_mmproj.gguf`，如需自動配對，請將投影檔與主檔放在同一目錄。本輪未測試影像推論。獨立 PEFT LoRA 需明確指定相容的 `tencent/Hy4-flash-FP8` 基礎模型。
+
+```bash
+hf download GCSA-AiLab/Hy4-Flash-Uncensored-GGUF \
+  --include "Q4_K_M/*.gguf" \
+  --include "mmproj/hy4_trial22_mmproj.gguf" \
+  --local-dir ./models/hy4-gguf --dry-run
+```
+
+<a id="qwen4"></a>
+
+## Qwen4-35B-A3B Uncensored
+
+在搭載 Apple 晶片的 Mac 上使用 oMLX 時，選擇獨立的 **MLX 4 位元**儲存庫，約 **30.41 GiB**。請保留全部 69 個分片、索引和原生斷詞器檔案，先確認執行環境支援 Qwen4。原 MLX 合集仍提供 6 位元與 8 位元版本。
+
+```bash
+hf download GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit \
+  --local-dir ./models/qwen4-mlx-4bit
+```
+
+本次以 oMLX 0.8.6rc2 內建下載器依原儲存庫的精確檔案清單下載 MLX 4 位元版。雜湊與索引驗證通過，oMLX 能辨識模型。文字推論只測了 `2+3`，得到 `5`。未進行基準評測或影像測試。 oMLX 預設拒絕載入自訂程式碼。Qwen4 測試僅在隔離程序中啟用 `trust_remote_code`。請先檢查程式碼，只對可信任的模型開啟此選項。
+
+使用其他執行環境時，可先用以下指令預覽下載內容。只在選定的指令中移除 `--dry-run`。
+
+原生 Safetensors 儲存庫的根目錄為 FP8，另有獨立的 INT4、INT8 與 NVFP4 目錄。INT4 目錄約 **42.29 GiB**。
+
+```bash
+hf download GCSA-AiLab/Qwen4-35B-A3B-Uncensored \
+  --include "INT4/*" \
+  --local-dir ./models/qwen4-int4 --dry-run
+```
+
+GGUF 的 Q4_K_M 需要全部 21 個分卷，共 **32.07 GiB**。使用支援 `qwen4exp`、原生斷詞器、PLE IQ4_NL 與 HC 的版本，載入第一個分卷。處理圖片時另取 `mmproj/` 中約 0.57 GiB 的視覺投影。MTP 檔案可選。 使用 oMLX 自動配對 GGUF 時，將選定的投影檔放在本地主分卷所在目錄。
+
+```bash
+hf download GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF \
+  --include "Q4_K_M/*.gguf" \
+  --include "mmproj/mmproj-Qwen4-35B-A3B-Uncensored-Q8_0.gguf" \
+  --local-dir ./models/qwen4-gguf --dry-run
+```
 
 <a id="inkling"></a>
 
@@ -65,12 +132,27 @@ hf download GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF \
 
 GCSA-AiLab 將 Cua-S1 的多模態 LoRA 合併至 Qwen3.5-4B，再匯出各種格式。Transformers 完整模型位於 `HF/merged-bf16/`，MLX 版本位於 `MLX/4bit/`、`MLX/6bit/` 與 `MLX/8bit/`。使用 llama.cpp 讀取螢幕截圖時，請同時下載一個語言 GGUF 與由同一組已合併視覺權重匯出的投影檔。
 
+在 oMLX 中依需求選擇下方兩個獨立儲存庫之一。原合集繼續提供三種格式。
+
+MLX 4 位元版約 **2.85 GiB**，含處理器檔案與 BF16 視覺元件。
+
 ```bash
-hf download GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX \
-  GGUF/cua-s1-4b-0.2-multimodal-Q4_K_M.gguf \
-  GGUF/mmproj-cua-s1-4b-0.2-multimodal-F16.gguf \
-  --local-dir ./models/cua-s1
+hf download GCSA-AiLab/cua-s1-4b-0.2-MLX-4bit \
+  --local-dir ./models/cua-s1-mlx-4bit
 ```
+
+本次以 oMLX 0.8.6rc2 內建下載器依原儲存庫的精確檔案清單下載 MLX 4 位元版。雜湊與索引驗證通過，oMLX 能辨識模型。文字推論只測了 `2+3`，得到 `5`。未進行基準評測或影像測試。
+
+以 GGUF 讀取螢幕截圖時，選擇 Q4_K_M 和配套的 F16 視覺投影，共 **3.18 GiB**。兩個檔案放在同一目錄。
+
+```bash
+hf download GCSA-AiLab/cua-s1-4b-0.2-GGUF \
+  cua-s1-4b-0.2-multimodal-Q4_K_M.gguf \
+  mmproj-cua-s1-4b-0.2-multimodal-F16.gguf \
+  --local-dir ./models/cua-s1-gguf
+```
+
+本次以 oMLX 0.8.6rc2 內建下載器依檔名從原儲存庫下載 Q4_K_M 與 F16 視覺投影。雜湊驗證與掃描配對均通過。推論需要相容的執行後端。測試機未安裝 Splash，未執行 GGUF 推論。
 
 <a id="lfm3-vl"></a>
 
@@ -124,7 +206,8 @@ vllm serve ./models/qwen27/INT4 \
 
 ```bash
 hf download GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF \
-  --include "Q4_K_M/*" \
+  Q4_K_M/Qwen3.8-27B-Q4_K_M.gguf \
+  Q4_K_M/mmproj-Qwen3.8-27B-Q4_K_M.gguf \
   --local-dir ./models/qwen27-gguf
 ```
 
@@ -134,6 +217,14 @@ llama-server \
   --alias gcsa-qwen27 \
   --ctx-size 4096 \
   --host 127.0.0.1 --port 8000
+```
+
+啟用可選 MTP 前，請從同一儲存庫內對應的量化目錄另取該檔案。
+
+```bash
+hf download GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF \
+  Q4_K_M/mtp-Qwen3.8-27B-BF16.gguf \
+  --local-dir ./models/qwen27-gguf --dry-run
 ```
 
 影像輸入需新增 `--mmproj ./models/qwen27-gguf/Q4_K_M/mmproj-Qwen3.8-27B-Q4_K_M.gguf`。相容構建上啟用 MTP 時，新增 `-md ./models/qwen27-gguf/Q4_K_M/mtp-Qwen3.8-27B-BF16.gguf --spec-type draft-mtp --spec-draft-n-max 3`。配套檔案應來自同一版本目錄。
@@ -186,7 +277,7 @@ mlx_vlm.generate \
 
 ```bash
 hf download GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF \
-  --include "Q4_KM/*" \
+  Q4_KM/Qwen3.8-Flash-Next-Abliterix-Direct-Q4_K_M.gguf \
   --local-dir ./models/flash-gguf
 ```
 
@@ -196,6 +287,14 @@ llama-server \
   --alias gcsa-flash \
   --ctx-size 4096 \
   --host 127.0.0.1 --port 8000
+```
+
+啟用可選 MTP 前，請從同一儲存庫內對應的量化目錄另取該檔案。
+
+```bash
+hf download GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF \
+  Q4_KM/mtp-Qwen3.8-Flash-Next-Abliterix-Direct-Q4_K_M.gguf \
+  --local-dir ./models/flash-gguf --dry-run
 ```
 
 MTP 還要求構建支援 `draft-mtp`：新增 `-md ./models/flash-gguf/Q4_KM/mtp-Qwen3.8-Flash-Next-Abliterix-Direct-Q4_K_M.gguf --spec-type draft-mtp --spec-draft-n-max 3`。不要混用不同量化版本的配套檔案。當前 GGUF 清單沒有獨立視覺投影器，本文不承諾該 GGUF 的影像或影片使用流程。
@@ -452,6 +551,8 @@ curl --fail-with-body http://127.0.0.1:8000/v1/chat/completions \
 
 | 系列 | HF 模型卡標註的許可證 |
 |---|---|
+| Qwen4-35B-A3B | Apache-2.0 |
+| Hy4 Flash | [Tencent Hy](https://huggingface.co/tencent/Hy4-flash-FP8/blob/main/LICENSE) |
 | Qwen3.8-27B | Apache-2.0 |
 | Qwen3.8-Flash-Next | Qwen Community License 1.0（HF 後設資料標為 `other`） |
 | GLM-5.3-Flash Uncensored | MIT |
@@ -463,4 +564,4 @@ curl --fail-with-body http://127.0.0.1:8000/v1/chat/completions \
 
 目錄中的 HF 連結是模型介紹、格式詳情和使用前提的來源。使用前請閱讀各模型卡及 [Flash-Next 基礎模型許可證](https://huggingface.co/Qwen/Qwen3.8-Flash-Next/blob/main/LICENSE)；本文件不改變任何權重的授權條款。請選擇明確支援該架構和格式的執行環境，查看對應模型卡的授權條款，並依實際用途驗證輸出品質與安全保護。權重改動可能影響拒答行為。模型檔案從 Hugging Face 下載。
 
-文件檢查覆蓋模型目錄完整性、當前 HF 路徑、下載過濾條件、Shell 語法、連結及七語目錄連結。**本次文件整理未下載模型權重，也沒有重新執行模型推理或基準評測。** 條件式範例需要上述相容執行環境與硬體，不代表當前每個軟體包版本都支援所有模型。
+本文核驗了下載檔案的選擇。兩項文字生成測試使用來源儲存庫的 MLX 4 位元權重，本輪未做視覺、效能或 GGUF 推論評測。
