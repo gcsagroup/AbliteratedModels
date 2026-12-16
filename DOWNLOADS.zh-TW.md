@@ -12,7 +12,7 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## Qwen4-35B-A3B-Uncensored
 
-**35B + 20B n-gram + 2B MTP · 啟用 3B · 1,048,576 詞元** · 長文推理、圖像與影片理解、程式設計 · [能力與範例](README.zh-TW.md#qwen4)
+**35B + 20B n-gram + 2B MTP · 啟用 3B · 1,048,576 詞元** · 長文推理、圖像與影片理解、程式設計 · [能力與範例](README.zh-TW.md#qwen4) · [歷史評測](README.zh-TW.md#eval-qwen4)
 
 [原始儲存庫](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored) · [指南](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/blob/main/README_zh_Hant.md)
 
@@ -25,7 +25,7 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## Qwen4-35B-A3B-Uncensored-MLX
 
-**35B + 20B n-gram + 2B MTP · 啟用 3B · 1,048,576 詞元** · 長文推理、圖像與影片理解、程式設計 · [能力與範例](README.zh-TW.md#qwen4)
+**35B + 20B n-gram + 2B MTP · 啟用 3B · 1,048,576 詞元** · 長文推理、圖像與影片理解、程式設計 · [能力與範例](README.zh-TW.md#qwen4) · [歷史評測](README.zh-TW.md#eval-qwen4)
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
@@ -37,7 +37,7 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## Qwen4-35B-A3B-Uncensored-GGUF
 
-**35B + 20B n-gram + 2B MTP · 啟用 3B · 1,048,576 詞元** · 長文推理、圖像與影片理解、程式設計 · [能力與範例](README.zh-TW.md#qwen4)
+**35B + 20B n-gram + 2B MTP · 啟用 3B · 1,048,576 詞元** · 長文推理、圖像與影片理解、程式設計 · [能力與範例](README.zh-TW.md#qwen4) · [歷史評測](README.zh-TW.md#eval-qwen4)
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
@@ -49,7 +49,7 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## Hy4-Flash-Uncensored-MLX
 
-**220B · 啟用 12B · 1,048,576 詞元** · 長篇文件及圖像理解、跨文件推理 · [能力與範例](README.zh-TW.md#hy4)
+**220B · 啟用 12B · 1,048,576 詞元** · 長篇文件及圖像理解、跨文件推理 · [能力與範例](README.zh-TW.md#hy4) · [歷史評測](README.zh-TW.md#eval-hy4)
 
 [原始儲存庫](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX) · [指南](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX/blob/main/README_zh_Hant.md)
 
@@ -60,7 +60,7 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## Hy4-Flash-Uncensored-GGUF
 
-**220B · 啟用 12B · 1,048,576 詞元** · 長篇文件及圖像理解、跨文件推理 · [能力與範例](README.zh-TW.md#hy4)
+**220B · 啟用 12B · 1,048,576 詞元** · 長篇文件及圖像理解、跨文件推理 · [能力與範例](README.zh-TW.md#hy4) · [歷史評測](README.zh-TW.md#eval-hy4)
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
@@ -71,7 +71,7 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## Hy4-Flash-Uncensored
 
-**220B · 啟用 12B · 1,048,576 詞元** · 長篇文件及圖像理解、跨文件推理 · [能力與範例](README.zh-TW.md#hy4)
+**220B · 啟用 12B · 1,048,576 詞元** · 長篇文件及圖像理解、跨文件推理 · [能力與範例](README.zh-TW.md#hy4) · [歷史評測](README.zh-TW.md#eval-hy4)
 
 [原始儲存庫](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored) · [指南](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored/blob/main/README_zh_Hant.md)
 
@@ -82,7 +82,7 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## Hy4-Flash-Uncensored-LoRA
 
-**LoRA r=64 · 基礎模型 220B · 1,048,576 詞元** · 比較 Hy4 套用轉接器前後的回覆 · [能力與範例](README.zh-TW.md#hy4-lora)
+**LoRA r=64 · 基礎模型 220B · 1,048,576 詞元** · 比較 Hy4 套用轉接器前後的回覆 · [能力與範例](README.zh-TW.md#hy4-lora) · [歷史評測](README.zh-TW.md#eval-hy4-lora)
 
 [原始儲存庫](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA) · [指南](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/README_zh_Hant.md)
 
@@ -92,7 +92,7 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## Inkling-2-Mini-Uncensored-MLX
 
-**26.4B · 啟用 3.4B · 1,048,576 詞元** · 多語圖文對話、程式設計、檢索問答、工具呼叫 · [能力與範例](README.zh-TW.md#inkling)
+**26.4B · 啟用 3.4B · 1,048,576 詞元** · 多語圖文對話、程式設計、檢索問答、工具呼叫 · [能力與範例](README.zh-TW.md#inkling) · [歷史評測](README.zh-TW.md#eval-inkling)
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
@@ -104,7 +104,7 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## Inkling-2-Mini-Uncensored-GGUF
 
-**26.4B · 啟用 3.4B · 1,048,576 詞元** · 多語圖文對話、程式設計、檢索問答、工具呼叫 · [能力與範例](README.zh-TW.md#inkling)
+**26.4B · 啟用 3.4B · 1,048,576 詞元** · 多語圖文對話、程式設計、檢索問答、工具呼叫 · [能力與範例](README.zh-TW.md#inkling) · [歷史評測](README.zh-TW.md#eval-inkling)
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
@@ -116,7 +116,7 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## Inkling-2-Mini-Uncensored
 
-**26.4B · 啟用 3.4B · 1,048,576 詞元** · 多語圖文對話、程式設計、檢索問答、工具呼叫 · [能力與範例](README.zh-TW.md#inkling)
+**26.4B · 啟用 3.4B · 1,048,576 詞元** · 多語圖文對話、程式設計、檢索問答、工具呼叫 · [能力與範例](README.zh-TW.md#inkling) · [歷史評測](README.zh-TW.md#eval-inkling)
 
 [原始儲存庫](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored) · [指南](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/README.zh-Hant.md)
 
@@ -126,7 +126,7 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## Cua-S1 4B 0.2
 
-**基礎模型 4B · 262,144 詞元** · 辨識介面控制項，從候選操作中選擇下一步 · [能力與範例](README.zh-TW.md#cua-s1)
+**基礎模型 4B · 262,144 詞元** · 辨識介面控制項，從候選操作中選擇下一步 · [能力與範例](README.zh-TW.md#cua-s1) · [歷史評測](README.zh-TW.md#eval-cua-s1)
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
@@ -143,7 +143,7 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## Qwen3.8-27B-CyberSecurity-LoRA
 
-**LoRA r=16 · 基礎模型 27B · 262,144 詞元** · 評估去識別化稽核紀錄摘要 · [能力與範例](README.zh-TW.md#cyber-lora)
+**LoRA r=16 · 基礎模型 27B · 262,144 詞元** · 評估去識別化稽核紀錄摘要 · [能力與範例](README.zh-TW.md#cyber-lora) · [歷史評測](README.zh-TW.md#eval-cyber-lora)
 
 [原始儲存庫](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA) · [指南](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.zh-TW.md)
 
@@ -153,7 +153,7 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## LFM3-1.7B-Uncensored-MLX
 
-**1.73B · 262,144 詞元** · 裝置端文字生成、結構化擷取、工具參數生成 · [能力與範例](README.zh-TW.md#lfm3-text)
+**1.73B · 262,144 詞元** · 裝置端文字生成、結構化擷取、工具參數生成 · [能力與範例](README.zh-TW.md#lfm3-text) · [歷史評測](README.zh-TW.md#eval-lfm3-text)
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
@@ -166,7 +166,7 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## LFM3-1.7B-Uncensored
 
-**1.73B · 262,144 詞元** · 裝置端文字生成、結構化擷取、工具參數生成 · [能力與範例](README.zh-TW.md#lfm3-text)
+**1.73B · 262,144 詞元** · 裝置端文字生成、結構化擷取、工具參數生成 · [能力與範例](README.zh-TW.md#lfm3-text) · [歷史評測](README.zh-TW.md#eval-lfm3-text)
 
 [原始儲存庫](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored) · [指南](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/README_zh-Hant.md)
 
@@ -180,7 +180,7 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## LFM3-1.7B-Uncensored-GGUF
 
-**1.73B · 262,144 詞元** · 裝置端文字生成、結構化擷取、工具參數生成 · [能力與範例](README.zh-TW.md#lfm3-text)
+**1.73B · 262,144 詞元** · 裝置端文字生成、結構化擷取、工具參數生成 · [能力與範例](README.zh-TW.md#lfm3-text) · [歷史評測](README.zh-TW.md#eval-lfm3-text)
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
@@ -194,7 +194,7 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF
 
-**320B · 啟用 18B · 1,048,576 詞元** · 多模態理解、軟體工程、推理與工具規劃 · [能力與範例](README.zh-TW.md#glm-full)
+**320B · 啟用 18B · 1,048,576 詞元** · 多模態理解、軟體工程、推理與工具規劃 · [能力與範例](README.zh-TW.md#glm-full) · [歷史評測](README.zh-TW.md#eval-glm-full)
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
@@ -206,7 +206,7 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## LFM3-VL-2B-Uncensored-MLX
 
-**1.92B · 128,000 詞元** · 裝置端圖像與影片理解、圖表問答、物件定位 · [能力與範例](README.zh-TW.md#lfm3-vl)
+**1.92B · 128,000 詞元** · 裝置端圖像與影片理解、圖表問答、物件定位 · [能力與範例](README.zh-TW.md#lfm3-vl) · [歷史評測](README.zh-TW.md#eval-lfm3-vl)
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
@@ -219,7 +219,7 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## LFM3-VL-2B-Uncensored
 
-**1.92B · 128,000 詞元** · 裝置端圖像與影片理解、圖表問答、物件定位 · [能力與範例](README.zh-TW.md#lfm3-vl)
+**1.92B · 128,000 詞元** · 裝置端圖像與影片理解、圖表問答、物件定位 · [能力與範例](README.zh-TW.md#lfm3-vl) · [歷史評測](README.zh-TW.md#eval-lfm3-vl)
 
 [原始儲存庫](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored) · [指南](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/README_zh-Hant.md)
 
@@ -233,7 +233,7 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## LFM3-VL-2B-Uncensored-GGUF
 
-**1.92B · 128,000 詞元** · 裝置端圖像與影片理解、圖表問答、物件定位 · [能力與範例](README.zh-TW.md#lfm3-vl)
+**1.92B · 128,000 詞元** · 裝置端圖像與影片理解、圖表問答、物件定位 · [能力與範例](README.zh-TW.md#lfm3-vl) · [歷史評測](README.zh-TW.md#eval-lfm3-vl)
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
@@ -247,7 +247,7 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## Spark-X2.5-4B-Abliterixed-MLX
 
-**4B · 1,048,576 詞元** · 多語文字、翻譯、推理、程式設計與工具呼叫 · [能力與範例](README.zh-TW.md#spark)
+**4B · 1,048,576 詞元** · 多語文字、翻譯、推理、程式設計與工具呼叫 · [能力與範例](README.zh-TW.md#spark) · [歷史評測](README.zh-TW.md#eval-spark)
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
@@ -259,7 +259,7 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## Spark-X2.5-4B-Abliterixed
 
-**4B · 1,048,576 詞元** · 多語文字、翻譯、推理、程式設計與工具呼叫 · [能力與範例](README.zh-TW.md#spark)
+**4B · 1,048,576 詞元** · 多語文字、翻譯、推理、程式設計與工具呼叫 · [能力與範例](README.zh-TW.md#spark) · [歷史評測](README.zh-TW.md#eval-spark)
 
 [原始儲存庫](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed) · [指南](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/zh-TW.md)
 
@@ -271,7 +271,7 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## Qwen3.8-Flash-Next-FP8-Abliterated-MLX
 
-**125B + 51B n-gram + 4B MTP · 啟用 6B · 262,144 詞元** · 長文與跨檔案程式碼分析、多步推理、工具呼叫 · [能力與範例](README.zh-TW.md#flash)
+**125B + 51B n-gram + 4B MTP · 啟用 6B · 262,144 詞元** · 長文與跨檔案程式碼分析、多步推理、工具呼叫 · [能力與範例](README.zh-TW.md#flash) · [歷史評測](README.zh-TW.md#eval-flash)
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
@@ -283,7 +283,7 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## Qwen3.8-Flash-Next-FP8-Abliterated-GGUF
 
-**125B + 51B n-gram + 4B MTP · 啟用 6B · 262,144 詞元** · 長文與跨檔案程式碼分析、多步推理、工具呼叫 · [能力與範例](README.zh-TW.md#flash)
+**125B + 51B n-gram + 4B MTP · 啟用 6B · 262,144 詞元** · 長文與跨檔案程式碼分析、多步推理、工具呼叫 · [能力與範例](README.zh-TW.md#flash) · [歷史評測](README.zh-TW.md#eval-flash)
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
@@ -295,7 +295,7 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## Qwen3.8-27B-Abliterated-MTP-MLX
 
-**27B · 262,144 詞元** · 圖表與影片推理、程式碼生成、多步工具呼叫 · [能力與範例](README.zh-TW.md#qwen27)
+**27B · 262,144 詞元** · 圖表與影片推理、程式碼生成、多步工具呼叫 · [能力與範例](README.zh-TW.md#qwen27) · [歷史評測](README.zh-TW.md#eval-qwen27)
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
@@ -307,7 +307,7 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## Qwen3.8-27B-Abliterated-MTP-GGUF
 
-**27B · 262,144 詞元** · 圖表與影片推理、程式碼生成、多步工具呼叫 · [能力與範例](README.zh-TW.md#qwen27)
+**27B · 262,144 詞元** · 圖表與影片推理、程式碼生成、多步工具呼叫 · [能力與範例](README.zh-TW.md#qwen27) · [歷史評測](README.zh-TW.md#eval-qwen27)
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
@@ -320,7 +320,7 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## Qwen3.8-27B-Abliterated-MTP
 
-**27B · 262,144 詞元** · 圖表與影片推理、程式碼生成、多步工具呼叫 · [能力與範例](README.zh-TW.md#qwen27)
+**27B · 262,144 詞元** · 圖表與影片推理、程式碼生成、多步工具呼叫 · [能力與範例](README.zh-TW.md#qwen27) · [歷史評測](README.zh-TW.md#eval-qwen27)
 
 [原始儲存庫](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP) · [指南](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/zh-TW.md)
 
@@ -334,7 +334,7 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## GLM-5.3-Flash-Uncensored-MLX
 
-**320B · 啟用 18B · 1,048,576 詞元** · 多模態理解、軟體工程、推理與工具規劃 · [能力與範例](README.zh-TW.md#glm-full)
+**320B · 啟用 18B · 1,048,576 詞元** · 多模態理解、軟體工程、推理與工具規劃 · [能力與範例](README.zh-TW.md#glm-full) · [歷史評測](README.zh-TW.md#eval-glm-full)
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
@@ -345,7 +345,7 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## GLM-5.3-Flash-Uncensored
 
-**320B · 啟用 18B · 1,048,576 詞元** · 多模態理解、軟體工程、推理與工具規劃 · [能力與範例](README.zh-TW.md#glm-full)
+**320B · 啟用 18B · 1,048,576 詞元** · 多模態理解、軟體工程、推理與工具規劃 · [能力與範例](README.zh-TW.md#glm-full) · [歷史評測](README.zh-TW.md#eval-glm-full)
 
 [原始儲存庫](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored) · [指南](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored/blob/main/docs/zh-TW.md)
 
@@ -356,7 +356,7 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## GLM-5.3-Flash-Abliterated-LoRA-MLX
 
-**LoRA r=1 · 基礎模型 320B · 1,048,576 詞元** · 比較 GLM 兩版轉接器的回答 · [能力與範例](README.zh-TW.md#glm)
+**LoRA r=1 · 基礎模型 320B · 1,048,576 詞元** · 比較 GLM 兩版轉接器的回答 · [能力與範例](README.zh-TW.md#glm) · [歷史評測](README.zh-TW.md#eval-glm)
 
 [原始儲存庫](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX) · [指南](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX/blob/main/docs/zh-TW.md)
 
@@ -367,7 +367,7 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## GLM-5.3-Flash-Abliterated-LoRA-GGUF
 
-**LoRA r=1 · 基礎模型 320B · 1,048,576 詞元** · 比較 GLM 兩版轉接器的回答 · [能力與範例](README.zh-TW.md#glm)
+**LoRA r=1 · 基礎模型 320B · 1,048,576 詞元** · 比較 GLM 兩版轉接器的回答 · [能力與範例](README.zh-TW.md#glm) · [歷史評測](README.zh-TW.md#eval-glm)
 
 [原始儲存庫](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF) · [指南](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF/blob/main/docs/zh-TW.md)
 
@@ -378,7 +378,7 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## GLM-5.3-Flash-Abliterated-LoRA
 
-**LoRA r=1 · 基礎模型 320B · 1,048,576 詞元** · 比較 GLM 兩版轉接器的回答 · [能力與範例](README.zh-TW.md#glm)
+**LoRA r=1 · 基礎模型 320B · 1,048,576 詞元** · 比較 GLM 兩版轉接器的回答 · [能力與範例](README.zh-TW.md#glm) · [歷史評測](README.zh-TW.md#eval-glm)
 
 [原始儲存庫](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA) · [指南](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/zh-TW.md)
 
@@ -389,7 +389,7 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## Spark-X2.5-4B-Abliterixed-GGUF
 
-**4B · 1,048,576 詞元** · 多語文字、翻譯、推理、程式設計與工具呼叫 · [能力與範例](README.zh-TW.md#spark)
+**4B · 1,048,576 詞元** · 多語文字、翻譯、推理、程式設計與工具呼叫 · [能力與範例](README.zh-TW.md#spark) · [歷史評測](README.zh-TW.md#eval-spark)
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|

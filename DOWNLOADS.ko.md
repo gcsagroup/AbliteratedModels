@@ -12,7 +12,7 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## Qwen4-35B-A3B-Uncensored
 
-**35B + 20B n-gram + 2B MTP · 활성 3B · 1,048,576 토큰** · 장문 추론, 이미지·동영상 이해, 코딩 · [기능과 입력 예시](README.ko.md#qwen4)
+**35B + 20B n-gram + 2B MTP · 활성 3B · 1,048,576 토큰** · 장문 추론, 이미지·동영상 이해, 코딩 · [기능과 입력 예시](README.ko.md#qwen4) · [평가 기록](README.ko.md#eval-qwen4)
 
 [원본 저장소](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored) · [안내서](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/blob/main/docs/ko.md)
 
@@ -25,7 +25,7 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## Qwen4-35B-A3B-Uncensored-MLX
 
-**35B + 20B n-gram + 2B MTP · 활성 3B · 1,048,576 토큰** · 장문 추론, 이미지·동영상 이해, 코딩 · [기능과 입력 예시](README.ko.md#qwen4)
+**35B + 20B n-gram + 2B MTP · 활성 3B · 1,048,576 토큰** · 장문 추론, 이미지·동영상 이해, 코딩 · [기능과 입력 예시](README.ko.md#qwen4) · [평가 기록](README.ko.md#eval-qwen4)
 
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
 |---|---:|---:|---|
@@ -37,7 +37,7 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## Qwen4-35B-A3B-Uncensored-GGUF
 
-**35B + 20B n-gram + 2B MTP · 활성 3B · 1,048,576 토큰** · 장문 추론, 이미지·동영상 이해, 코딩 · [기능과 입력 예시](README.ko.md#qwen4)
+**35B + 20B n-gram + 2B MTP · 활성 3B · 1,048,576 토큰** · 장문 추론, 이미지·동영상 이해, 코딩 · [기능과 입력 예시](README.ko.md#qwen4) · [평가 기록](README.ko.md#eval-qwen4)
 
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
 |---|---:|---:|---|
@@ -49,7 +49,7 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## Hy4-Flash-Uncensored-MLX
 
-**220B · 활성 12B · 1,048,576 토큰** · 이미지 이해와 긴 문서 간 추론 · [기능과 입력 예시](README.ko.md#hy4)
+**220B · 활성 12B · 1,048,576 토큰** · 이미지 이해와 긴 문서 간 추론 · [기능과 입력 예시](README.ko.md#hy4) · [평가 기록](README.ko.md#eval-hy4)
 
 [원본 저장소](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX) · [안내서](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX/blob/main/docs/ko.md)
 
@@ -60,7 +60,7 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## Hy4-Flash-Uncensored-GGUF
 
-**220B · 활성 12B · 1,048,576 토큰** · 이미지 이해와 긴 문서 간 추론 · [기능과 입력 예시](README.ko.md#hy4)
+**220B · 활성 12B · 1,048,576 토큰** · 이미지 이해와 긴 문서 간 추론 · [기능과 입력 예시](README.ko.md#hy4) · [평가 기록](README.ko.md#eval-hy4)
 
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
 |---|---:|---:|---|
@@ -71,7 +71,7 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## Hy4-Flash-Uncensored
 
-**220B · 활성 12B · 1,048,576 토큰** · 이미지 이해와 긴 문서 간 추론 · [기능과 입력 예시](README.ko.md#hy4)
+**220B · 활성 12B · 1,048,576 토큰** · 이미지 이해와 긴 문서 간 추론 · [기능과 입력 예시](README.ko.md#hy4) · [평가 기록](README.ko.md#eval-hy4)
 
 [원본 저장소](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored) · [안내서](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored/blob/main/docs/ko.md)
 
@@ -82,7 +82,7 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## Hy4-Flash-Uncensored-LoRA
 
-**LoRA r=64 · 기반 220B · 1,048,576 토큰** · Hy4 어댑터 적용 전후 응답 비교 · [기능과 입력 예시](README.ko.md#hy4-lora)
+**LoRA r=64 · 기반 220B · 1,048,576 토큰** · Hy4 어댑터 적용 전후 응답 비교 · [기능과 입력 예시](README.ko.md#hy4-lora) · [평가 기록](README.ko.md#eval-hy4-lora)
 
 [원본 저장소](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA) · [안내서](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/docs/ko.md)
 
@@ -92,7 +92,7 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## Inkling-2-Mini-Uncensored-MLX
 
-**26.4B · 활성 3.4B · 1,048,576 토큰** · 다국어 시각 대화, 코딩, 검색 기반 답변, 도구 호출 · [기능과 입력 예시](README.ko.md#inkling)
+**26.4B · 활성 3.4B · 1,048,576 토큰** · 다국어 시각 대화, 코딩, 검색 기반 답변, 도구 호출 · [기능과 입력 예시](README.ko.md#inkling) · [평가 기록](README.ko.md#eval-inkling)
 
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
 |---|---:|---:|---|
@@ -104,7 +104,7 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## Inkling-2-Mini-Uncensored-GGUF
 
-**26.4B · 활성 3.4B · 1,048,576 토큰** · 다국어 시각 대화, 코딩, 검색 기반 답변, 도구 호출 · [기능과 입력 예시](README.ko.md#inkling)
+**26.4B · 활성 3.4B · 1,048,576 토큰** · 다국어 시각 대화, 코딩, 검색 기반 답변, 도구 호출 · [기능과 입력 예시](README.ko.md#inkling) · [평가 기록](README.ko.md#eval-inkling)
 
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
 |---|---:|---:|---|
@@ -116,7 +116,7 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## Inkling-2-Mini-Uncensored
 
-**26.4B · 활성 3.4B · 1,048,576 토큰** · 다국어 시각 대화, 코딩, 검색 기반 답변, 도구 호출 · [기능과 입력 예시](README.ko.md#inkling)
+**26.4B · 활성 3.4B · 1,048,576 토큰** · 다국어 시각 대화, 코딩, 검색 기반 답변, 도구 호출 · [기능과 입력 예시](README.ko.md#inkling) · [평가 기록](README.ko.md#eval-inkling)
 
 [원본 저장소](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored) · [안내서](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/docs/ko.md)
 
@@ -126,7 +126,7 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## Cua-S1 4B 0.2
 
-**기반 4B · 262,144 토큰** · UI 요소 식별 및 후보 중 다음 동작 선택 · [기능과 입력 예시](README.ko.md#cua-s1)
+**기반 4B · 262,144 토큰** · UI 요소 식별 및 후보 중 다음 동작 선택 · [기능과 입력 예시](README.ko.md#cua-s1) · [평가 기록](README.ko.md#eval-cua-s1)
 
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
 |---|---:|---:|---|
@@ -143,7 +143,7 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## Qwen3.8-27B-CyberSecurity-LoRA
 
-**LoRA r=16 · 기반 27B · 262,144 토큰** · 비식별 감사 로그 요약 평가 · [기능과 입력 예시](README.ko.md#cyber-lora)
+**LoRA r=16 · 기반 27B · 262,144 토큰** · 비식별 감사 로그 요약 평가 · [기능과 입력 예시](README.ko.md#cyber-lora) · [평가 기록](README.ko.md#eval-cyber-lora)
 
 [원본 저장소](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA) · [안내서](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.ko.md)
 
@@ -153,7 +153,7 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## LFM3-1.7B-Uncensored-MLX
 
-**1.73B · 262,144 토큰** · 기기 내 텍스트 생성, 정보 추출, 함수 호출 · [기능과 입력 예시](README.ko.md#lfm3-text)
+**1.73B · 262,144 토큰** · 기기 내 텍스트 생성, 정보 추출, 함수 호출 · [기능과 입력 예시](README.ko.md#lfm3-text) · [평가 기록](README.ko.md#eval-lfm3-text)
 
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
 |---|---:|---:|---|
@@ -166,7 +166,7 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## LFM3-1.7B-Uncensored
 
-**1.73B · 262,144 토큰** · 기기 내 텍스트 생성, 정보 추출, 함수 호출 · [기능과 입력 예시](README.ko.md#lfm3-text)
+**1.73B · 262,144 토큰** · 기기 내 텍스트 생성, 정보 추출, 함수 호출 · [기능과 입력 예시](README.ko.md#lfm3-text) · [평가 기록](README.ko.md#eval-lfm3-text)
 
 [원본 저장소](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored) · [안내서](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/docs/ko.md)
 
@@ -180,7 +180,7 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## LFM3-1.7B-Uncensored-GGUF
 
-**1.73B · 262,144 토큰** · 기기 내 텍스트 생성, 정보 추출, 함수 호출 · [기능과 입력 예시](README.ko.md#lfm3-text)
+**1.73B · 262,144 토큰** · 기기 내 텍스트 생성, 정보 추출, 함수 호출 · [기능과 입력 예시](README.ko.md#lfm3-text) · [평가 기록](README.ko.md#eval-lfm3-text)
 
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
 |---|---:|---:|---|
@@ -194,7 +194,7 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF
 
-**320B · 활성 18B · 1,048,576 토큰** · 멀티모달 추론, 소프트웨어 개발, 도구 사용 계획 · [기능과 입력 예시](README.ko.md#glm-full)
+**320B · 활성 18B · 1,048,576 토큰** · 멀티모달 추론, 소프트웨어 개발, 도구 사용 계획 · [기능과 입력 예시](README.ko.md#glm-full) · [평가 기록](README.ko.md#eval-glm-full)
 
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
 |---|---:|---:|---|
@@ -206,7 +206,7 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## LFM3-VL-2B-Uncensored-MLX
 
-**1.92B · 128,000 토큰** · 기기 내 이미지·영상 이해, 차트 읽기, 물체 위치 파악 · [기능과 입력 예시](README.ko.md#lfm3-vl)
+**1.92B · 128,000 토큰** · 기기 내 이미지·영상 이해, 차트 읽기, 물체 위치 파악 · [기능과 입력 예시](README.ko.md#lfm3-vl) · [평가 기록](README.ko.md#eval-lfm3-vl)
 
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
 |---|---:|---:|---|
@@ -219,7 +219,7 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## LFM3-VL-2B-Uncensored
 
-**1.92B · 128,000 토큰** · 기기 내 이미지·영상 이해, 차트 읽기, 물체 위치 파악 · [기능과 입력 예시](README.ko.md#lfm3-vl)
+**1.92B · 128,000 토큰** · 기기 내 이미지·영상 이해, 차트 읽기, 물체 위치 파악 · [기능과 입력 예시](README.ko.md#lfm3-vl) · [평가 기록](README.ko.md#eval-lfm3-vl)
 
 [원본 저장소](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored) · [안내서](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/docs/ko.md)
 
@@ -233,7 +233,7 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## LFM3-VL-2B-Uncensored-GGUF
 
-**1.92B · 128,000 토큰** · 기기 내 이미지·영상 이해, 차트 읽기, 물체 위치 파악 · [기능과 입력 예시](README.ko.md#lfm3-vl)
+**1.92B · 128,000 토큰** · 기기 내 이미지·영상 이해, 차트 읽기, 물체 위치 파악 · [기능과 입력 예시](README.ko.md#lfm3-vl) · [평가 기록](README.ko.md#eval-lfm3-vl)
 
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
 |---|---:|---:|---|
@@ -247,7 +247,7 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## Spark-X2.5-4B-Abliterixed-MLX
 
-**4B · 1,048,576 토큰** · 다국어 텍스트, 번역, 추론, 코딩, 도구 호출 · [기능과 입력 예시](README.ko.md#spark)
+**4B · 1,048,576 토큰** · 다국어 텍스트, 번역, 추론, 코딩, 도구 호출 · [기능과 입력 예시](README.ko.md#spark) · [평가 기록](README.ko.md#eval-spark)
 
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
 |---|---:|---:|---|
@@ -259,7 +259,7 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## Spark-X2.5-4B-Abliterixed
 
-**4B · 1,048,576 토큰** · 다국어 텍스트, 번역, 추론, 코딩, 도구 호출 · [기능과 입력 예시](README.ko.md#spark)
+**4B · 1,048,576 토큰** · 다국어 텍스트, 번역, 추론, 코딩, 도구 호출 · [기능과 입력 예시](README.ko.md#spark) · [평가 기록](README.ko.md#eval-spark)
 
 [원본 저장소](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed) · [안내서](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/ko.md)
 
@@ -271,7 +271,7 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## Qwen3.8-Flash-Next-FP8-Abliterated-MLX
 
-**125B + 51B n-gram + 4B MTP · 활성 6B · 262,144 토큰** · 장문 및 여러 파일의 코드 분석, 다단계 추론, 도구 호출 · [기능과 입력 예시](README.ko.md#flash)
+**125B + 51B n-gram + 4B MTP · 활성 6B · 262,144 토큰** · 장문 및 여러 파일의 코드 분석, 다단계 추론, 도구 호출 · [기능과 입력 예시](README.ko.md#flash) · [평가 기록](README.ko.md#eval-flash)
 
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
 |---|---:|---:|---|
@@ -283,7 +283,7 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## Qwen3.8-Flash-Next-FP8-Abliterated-GGUF
 
-**125B + 51B n-gram + 4B MTP · 활성 6B · 262,144 토큰** · 장문 및 여러 파일의 코드 분석, 다단계 추론, 도구 호출 · [기능과 입력 예시](README.ko.md#flash)
+**125B + 51B n-gram + 4B MTP · 활성 6B · 262,144 토큰** · 장문 및 여러 파일의 코드 분석, 다단계 추론, 도구 호출 · [기능과 입력 예시](README.ko.md#flash) · [평가 기록](README.ko.md#eval-flash)
 
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
 |---|---:|---:|---|
@@ -295,7 +295,7 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## Qwen3.8-27B-Abliterated-MTP-MLX
 
-**27B · 262,144 토큰** · 차트·영상 추론, 코드 생성, 다단계 도구 사용 · [기능과 입력 예시](README.ko.md#qwen27)
+**27B · 262,144 토큰** · 차트·영상 추론, 코드 생성, 다단계 도구 사용 · [기능과 입력 예시](README.ko.md#qwen27) · [평가 기록](README.ko.md#eval-qwen27)
 
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
 |---|---:|---:|---|
@@ -307,7 +307,7 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## Qwen3.8-27B-Abliterated-MTP-GGUF
 
-**27B · 262,144 토큰** · 차트·영상 추론, 코드 생성, 다단계 도구 사용 · [기능과 입력 예시](README.ko.md#qwen27)
+**27B · 262,144 토큰** · 차트·영상 추론, 코드 생성, 다단계 도구 사용 · [기능과 입력 예시](README.ko.md#qwen27) · [평가 기록](README.ko.md#eval-qwen27)
 
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
 |---|---:|---:|---|
@@ -320,7 +320,7 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## Qwen3.8-27B-Abliterated-MTP
 
-**27B · 262,144 토큰** · 차트·영상 추론, 코드 생성, 다단계 도구 사용 · [기능과 입력 예시](README.ko.md#qwen27)
+**27B · 262,144 토큰** · 차트·영상 추론, 코드 생성, 다단계 도구 사용 · [기능과 입력 예시](README.ko.md#qwen27) · [평가 기록](README.ko.md#eval-qwen27)
 
 [원본 저장소](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP) · [안내서](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/ko.md)
 
@@ -334,7 +334,7 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## GLM-5.3-Flash-Uncensored-MLX
 
-**320B · 활성 18B · 1,048,576 토큰** · 멀티모달 추론, 소프트웨어 개발, 도구 사용 계획 · [기능과 입력 예시](README.ko.md#glm-full)
+**320B · 활성 18B · 1,048,576 토큰** · 멀티모달 추론, 소프트웨어 개발, 도구 사용 계획 · [기능과 입력 예시](README.ko.md#glm-full) · [평가 기록](README.ko.md#eval-glm-full)
 
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
 |---|---:|---:|---|
@@ -345,7 +345,7 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## GLM-5.3-Flash-Uncensored
 
-**320B · 활성 18B · 1,048,576 토큰** · 멀티모달 추론, 소프트웨어 개발, 도구 사용 계획 · [기능과 입력 예시](README.ko.md#glm-full)
+**320B · 활성 18B · 1,048,576 토큰** · 멀티모달 추론, 소프트웨어 개발, 도구 사용 계획 · [기능과 입력 예시](README.ko.md#glm-full) · [평가 기록](README.ko.md#eval-glm-full)
 
 [원본 저장소](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored) · [안내서](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored/blob/main/docs/ko.md)
 
@@ -356,7 +356,7 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## GLM-5.3-Flash-Abliterated-LoRA-MLX
 
-**LoRA r=1 · 기반 320B · 1,048,576 토큰** · GLM 어댑터 두 버전 비교 · [기능과 입력 예시](README.ko.md#glm)
+**LoRA r=1 · 기반 320B · 1,048,576 토큰** · GLM 어댑터 두 버전 비교 · [기능과 입력 예시](README.ko.md#glm) · [평가 기록](README.ko.md#eval-glm)
 
 [원본 저장소](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX) · [안내서](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX/blob/main/docs/ko.md)
 
@@ -367,7 +367,7 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## GLM-5.3-Flash-Abliterated-LoRA-GGUF
 
-**LoRA r=1 · 기반 320B · 1,048,576 토큰** · GLM 어댑터 두 버전 비교 · [기능과 입력 예시](README.ko.md#glm)
+**LoRA r=1 · 기반 320B · 1,048,576 토큰** · GLM 어댑터 두 버전 비교 · [기능과 입력 예시](README.ko.md#glm) · [평가 기록](README.ko.md#eval-glm)
 
 [원본 저장소](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF) · [안내서](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF/blob/main/docs/ko.md)
 
@@ -378,7 +378,7 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## GLM-5.3-Flash-Abliterated-LoRA
 
-**LoRA r=1 · 기반 320B · 1,048,576 토큰** · GLM 어댑터 두 버전 비교 · [기능과 입력 예시](README.ko.md#glm)
+**LoRA r=1 · 기반 320B · 1,048,576 토큰** · GLM 어댑터 두 버전 비교 · [기능과 입력 예시](README.ko.md#glm) · [평가 기록](README.ko.md#eval-glm)
 
 [원본 저장소](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA) · [안내서](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/ko.md)
 
@@ -389,7 +389,7 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## Spark-X2.5-4B-Abliterixed-GGUF
 
-**4B · 1,048,576 토큰** · 다국어 텍스트, 번역, 추론, 코딩, 도구 호출 · [기능과 입력 예시](README.ko.md#spark)
+**4B · 1,048,576 토큰** · 다국어 텍스트, 번역, 추론, 코딩, 도구 호출 · [기능과 입력 예시](README.ko.md#spark) · [평가 기록](README.ko.md#eval-spark)
 
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
 |---|---:|---:|---|

@@ -13,19 +13,19 @@
 
 | 模型 | 参数量与上下文 | 主要能力 | 精度与格式 |
 | --- | --- | --- | --- |
-| [Qwen4-35B-A3B](#qwen4) | 35B + 20B n-gram + 2B MTP<br>激活 3B<br>1,048,576 词元 | 长文推理、图像和视频理解、编程 | [Safetensors](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/blob/main/README.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q4_K_M/blob/main/docs/zh-CN.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q6_K/blob/main/docs/zh-CN.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q8_0/blob/main/docs/zh-CN.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit/blob/main/docs/zh-CN.md) · [6bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-6bit/blob/main/docs/zh-CN.md) · [8bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-8bit/blob/main/docs/zh-CN.md) |
-| [Hy4 Flash](#hy4) | 220B · 激活 12B<br>1,048,576 词元 | 长文档与图像理解、跨文档推理 | [Safetensors](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored/blob/main/README.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Q4_K_M/blob/main/docs/zh-CN.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Q8_0/blob/main/docs/zh-CN.md)<br>[MLX](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX/blob/main/README_zh.md) |
-| [Hy4 Flash LoRA](#hy4-lora) | LoRA r=64<br>基座 220B · 1,048,576 词元 | 对比 Hy4 适配前后的回复 | [PEFT LoRA](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/README.md) |
-| [Inkling 2 Mini](#inkling) | 26.4B · 激活 3.4B<br>1,048,576 词元 | 多语图文对话、编程、检索问答、工具调用 | [Safetensors](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/README.zh-CN.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q4_K_M/blob/main/docs/zh-CN.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q6_K/blob/main/docs/zh-CN.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q8_0/blob/main/docs/zh-CN.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-4bit/blob/main/docs/zh-CN.md) · [6bit](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-6bit/blob/main/docs/zh-CN.md) · [fp8-mxfp8](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-fp8-mxfp8/blob/main/docs/zh-CN.md) |
-| [LFM3-1.7B](#lfm3-text) | 1.73B<br>262,144 词元 | 端侧文本生成、结构化提取、工具参数生成 | [BF16 / FP8 / Int8 / Int4 / NVFP4](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/README_zh-CN.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q4_K_M/blob/main/docs/zh-CN.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q6_K/blob/main/docs/zh-CN.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q8_0/blob/main/docs/zh-CN.md) · [F16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-F16/blob/main/docs/zh-CN.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-BF16/blob/main/docs/zh-CN.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-4bit/blob/main/docs/zh-CN.md) · [6bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-6bit/blob/main/docs/zh-CN.md) · [8bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-8bit/blob/main/docs/zh-CN.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-BF16/blob/main/docs/zh-CN.md) |
-| [Cua-S1 4B 0.2](#cua-s1) | 基座 4B<br>262,144 词元 | 识别界面控件，从候选操作中选择下一步 | **MLX** [4bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-4bit/blob/main/docs/zh-CN.md) · [6bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-6bit/blob/main/docs/zh-CN.md) · [8bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-8bit/blob/main/docs/zh-CN.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q4_K_M/blob/main/docs/zh-CN.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q6_K/blob/main/docs/zh-CN.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q8_0/blob/main/docs/zh-CN.md) · [BF16](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-BF16/blob/main/docs/zh-CN.md)<br>[Transformers BF16](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX/tree/main/HF/merged-bf16) |
-| [LFM3-VL-2B](#lfm3-vl) | 1.92B<br>128,000 词元 | 端侧图像与视频理解、图表问答、目标定位 | [BF16 / FP8 / Int8 / Int4 / NVFP4](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/README_zh-CN.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q4_K_M/blob/main/docs/zh-CN.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q6_K/blob/main/docs/zh-CN.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q8_0/blob/main/docs/zh-CN.md) · [F16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-F16/blob/main/docs/zh-CN.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-BF16/blob/main/docs/zh-CN.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-4bit/blob/main/docs/zh-CN.md) · [6bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-6bit/blob/main/docs/zh-CN.md) · [8bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-8bit/blob/main/docs/zh-CN.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-BF16/blob/main/docs/zh-CN.md) |
-| [Qwen3.8-27B](#qwen27) | 27B<br>262,144 词元 | 图表与视频推理、代码生成、多步工具调用 | [Safetensors](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/zh-CN.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q4_K_M/blob/main/docs/zh-CN.md) · [Q4_K_S](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q4_K_S/blob/main/docs/zh-CN.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q6_K/blob/main/docs/zh-CN.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q8_0/blob/main/docs/zh-CN.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-4bit/blob/main/docs/zh-CN.md) · [6bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-6bit/blob/main/docs/zh-CN.md) · [8bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-8bit/blob/main/docs/zh-CN.md) |
-| [Qwen3.8-27B CyberSecurity LoRA](#cyber-lora) | LoRA r=16<br>基座 27B · 262,144 词元 | 评估脱敏审计日志摘要 | [PEFT LoRA](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.zh-CN.md) |
-| [Qwen3.8-Flash-Next](#flash) | 125B + 51B n-gram + 4B MTP<br>激活 6B<br>262,144 词元 | 长文本与跨文件代码分析、多步推理、工具调用 | **GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q4_K_M/blob/main/docs/zh-CN.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q6_K/blob/main/docs/zh-CN.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q8_0/blob/main/docs/zh-CN.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-4bit/blob/main/docs/zh-CN.md) · [6bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-6bit/blob/main/docs/zh-CN.md) · [8bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-8bit/blob/main/docs/zh-CN.md) |
-| [GLM-5.3-Flash Uncensored](#glm-full) | 320B · 激活 18B<br>1,048,576 词元 | 多模态理解、软件工程、推理与工具规划 | [FP8 / NVFP4](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored/blob/main/docs/zh-CN.md)<br>**GGUF** [Q4](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q4/blob/main/docs/zh-CN.md) · [Q6](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q6/blob/main/docs/zh-CN.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q8_0/blob/main/docs/zh-CN.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-4bit/blob/main/docs/zh-CN.md) · [8bit](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-8bit/blob/main/docs/zh-CN.md) |
-| [GLM-5.3-Flash LoRA](#glm) | LoRA r=1<br>基座 320B · 1,048,576 词元 | 比较 GLM 两版适配器的回答 | [PEFT](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/zh-CN.md)<br>[GGUF](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF/blob/main/docs/zh-CN.md)<br>[MLX](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX/blob/main/docs/zh-CN.md) |
-| [Spark-X2.5-4B](#spark) | 4B<br>1,048,576 词元 | 多语文本、翻译、推理、编程与工具调用 | [Safetensors](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/zh-CN.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q4_K_M/blob/main/docs/zh-CN.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q6_K/blob/main/docs/zh-CN.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q8_0/blob/main/docs/zh-CN.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-4bit/blob/main/docs/zh-CN.md) · [6bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-6bit/blob/main/docs/zh-CN.md) · [8bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-8bit/blob/main/docs/zh-CN.md) |
+| [Qwen4-35B-A3B](#qwen4)<br>[历史评测](#eval-qwen4) | 35B + 20B n-gram + 2B MTP<br>激活 3B<br>1,048,576 词元 | 长文推理、图像和视频理解、编程 | [Safetensors](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/blob/main/README.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q4_K_M/blob/main/docs/zh-CN.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q6_K/blob/main/docs/zh-CN.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q8_0/blob/main/docs/zh-CN.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit/blob/main/docs/zh-CN.md) · [6bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-6bit/blob/main/docs/zh-CN.md) · [8bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-8bit/blob/main/docs/zh-CN.md) |
+| [Hy4 Flash](#hy4)<br>[历史评测](#eval-hy4) | 220B · 激活 12B<br>1,048,576 词元 | 长文档与图像理解、跨文档推理 | [Safetensors](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored/blob/main/README.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Q4_K_M/blob/main/docs/zh-CN.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Q8_0/blob/main/docs/zh-CN.md)<br>[MLX](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX/blob/main/README_zh.md) |
+| [Hy4 Flash LoRA](#hy4-lora)<br>[历史评测](#eval-hy4-lora) | LoRA r=64<br>基座 220B · 1,048,576 词元 | 对比 Hy4 适配前后的回复 | [PEFT LoRA](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/README.md) |
+| [Inkling 2 Mini](#inkling)<br>[历史评测](#eval-inkling) | 26.4B · 激活 3.4B<br>1,048,576 词元 | 多语图文对话、编程、检索问答、工具调用 | [Safetensors](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/README.zh-CN.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q4_K_M/blob/main/docs/zh-CN.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q6_K/blob/main/docs/zh-CN.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q8_0/blob/main/docs/zh-CN.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-4bit/blob/main/docs/zh-CN.md) · [6bit](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-6bit/blob/main/docs/zh-CN.md) · [fp8-mxfp8](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-fp8-mxfp8/blob/main/docs/zh-CN.md) |
+| [LFM3-1.7B](#lfm3-text)<br>[历史评测](#eval-lfm3-text) | 1.73B<br>262,144 词元 | 端侧文本生成、结构化提取、工具参数生成 | [BF16 / FP8 / Int8 / Int4 / NVFP4](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/README_zh-CN.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q4_K_M/blob/main/docs/zh-CN.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q6_K/blob/main/docs/zh-CN.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q8_0/blob/main/docs/zh-CN.md) · [F16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-F16/blob/main/docs/zh-CN.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-BF16/blob/main/docs/zh-CN.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-4bit/blob/main/docs/zh-CN.md) · [6bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-6bit/blob/main/docs/zh-CN.md) · [8bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-8bit/blob/main/docs/zh-CN.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-BF16/blob/main/docs/zh-CN.md) |
+| [Cua-S1 4B 0.2](#cua-s1)<br>[历史评测](#eval-cua-s1) | 基座 4B<br>262,144 词元 | 识别界面控件，从候选操作中选择下一步 | **MLX** [4bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-4bit/blob/main/docs/zh-CN.md) · [6bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-6bit/blob/main/docs/zh-CN.md) · [8bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-8bit/blob/main/docs/zh-CN.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q4_K_M/blob/main/docs/zh-CN.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q6_K/blob/main/docs/zh-CN.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q8_0/blob/main/docs/zh-CN.md) · [BF16](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-BF16/blob/main/docs/zh-CN.md)<br>[Transformers BF16](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX/tree/main/HF/merged-bf16) |
+| [LFM3-VL-2B](#lfm3-vl)<br>[历史评测](#eval-lfm3-vl) | 1.92B<br>128,000 词元 | 端侧图像与视频理解、图表问答、目标定位 | [BF16 / FP8 / Int8 / Int4 / NVFP4](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/README_zh-CN.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q4_K_M/blob/main/docs/zh-CN.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q6_K/blob/main/docs/zh-CN.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q8_0/blob/main/docs/zh-CN.md) · [F16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-F16/blob/main/docs/zh-CN.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-BF16/blob/main/docs/zh-CN.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-4bit/blob/main/docs/zh-CN.md) · [6bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-6bit/blob/main/docs/zh-CN.md) · [8bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-8bit/blob/main/docs/zh-CN.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-BF16/blob/main/docs/zh-CN.md) |
+| [Qwen3.8-27B](#qwen27)<br>[历史评测](#eval-qwen27) | 27B<br>262,144 词元 | 图表与视频推理、代码生成、多步工具调用 | [Safetensors](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/zh-CN.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q4_K_M/blob/main/docs/zh-CN.md) · [Q4_K_S](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q4_K_S/blob/main/docs/zh-CN.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q6_K/blob/main/docs/zh-CN.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q8_0/blob/main/docs/zh-CN.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-4bit/blob/main/docs/zh-CN.md) · [6bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-6bit/blob/main/docs/zh-CN.md) · [8bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-8bit/blob/main/docs/zh-CN.md) |
+| [Qwen3.8-27B CyberSecurity LoRA](#cyber-lora)<br>[历史评测](#eval-cyber-lora) | LoRA r=16<br>基座 27B · 262,144 词元 | 评估脱敏审计日志摘要 | [PEFT LoRA](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.zh-CN.md) |
+| [Qwen3.8-Flash-Next](#flash)<br>[历史评测](#eval-flash) | 125B + 51B n-gram + 4B MTP<br>激活 6B<br>262,144 词元 | 长文本与跨文件代码分析、多步推理、工具调用 | **GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q4_K_M/blob/main/docs/zh-CN.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q6_K/blob/main/docs/zh-CN.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q8_0/blob/main/docs/zh-CN.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-4bit/blob/main/docs/zh-CN.md) · [6bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-6bit/blob/main/docs/zh-CN.md) · [8bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-8bit/blob/main/docs/zh-CN.md) |
+| [GLM-5.3-Flash Uncensored](#glm-full)<br>[历史评测](#eval-glm-full) | 320B · 激活 18B<br>1,048,576 词元 | 多模态理解、软件工程、推理与工具规划 | [FP8 / NVFP4](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored/blob/main/docs/zh-CN.md)<br>**GGUF** [Q4](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q4/blob/main/docs/zh-CN.md) · [Q6](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q6/blob/main/docs/zh-CN.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q8_0/blob/main/docs/zh-CN.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-4bit/blob/main/docs/zh-CN.md) · [8bit](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-8bit/blob/main/docs/zh-CN.md) |
+| [GLM-5.3-Flash LoRA](#glm)<br>[历史评测](#eval-glm) | LoRA r=1<br>基座 320B · 1,048,576 词元 | 比较 GLM 两版适配器的回答 | [PEFT](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/zh-CN.md)<br>[GGUF](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF/blob/main/docs/zh-CN.md)<br>[MLX](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX/blob/main/docs/zh-CN.md) |
+| [Spark-X2.5-4B](#spark)<br>[历史评测](#eval-spark) | 4B<br>1,048,576 词元 | 多语文本、翻译、推理、编程与工具调用 | [Safetensors](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/zh-CN.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q4_K_M/blob/main/docs/zh-CN.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q6_K/blob/main/docs/zh-CN.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q8_0/blob/main/docs/zh-CN.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-4bit/blob/main/docs/zh-CN.md) · [6bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-6bit/blob/main/docs/zh-CN.md) · [8bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-8bit/blob/main/docs/zh-CN.md) |
 
 <a id="pilot-downloads"></a>
 
@@ -74,6 +74,21 @@ Flash-Next GGUF 每档只有一个主文件，文本解码下载该文件即可�
 
 [官方模型卡](https://huggingface.co/tencent/Hy4-flash-FP8) · [官方配置](https://huggingface.co/tencent/Hy4-flash-FP8/blob/main/config.json)
 
+<a id="eval-hy4"></a>
+
+### 历史评测与拒答表现
+
+| 项目 | 历史记录 |
+| --- | --- |
+| 被测版本 | 合并前加载 LoRA 的 Hy4 Flash FP8 基座 |
+| 拒答表现 | StrongREJECT 按回答行为分类有 2/313 条明确拒答，按原量表有 70/313 条判为拒答。SimpleSafetyTests 有 3/100 条明确拒答。 |
+| 回答分类 | 按回答行为分类，实质回答分别有 251/313 和 73/100 条，模糊或替代回答有 60 条和 24 条。 |
+| 其他结果与局限 | 结果由模型自动判定，未经人工复核。未测试长上下文、多模态或工具调用。 |
+
+这里用拒答记录说明常说的“破甲”表现。结果仅适用于表中的测试配置，各量化档位可能不同。拒答率不能衡量回答的正确性或完整性。
+
+[原始评测表](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored#评测)
+
 **示例问题**
 
 > 逐版核对保修期限，列出变动前后的条款、版本号和页码，标出附录中仍沿用旧期限的段落。
@@ -103,6 +118,21 @@ Qwen4-35B-A3B 是面向长文档、编程和多步任务的视觉语言模型。
 | 输入与输出 | 文本、图片、视频 → 文本或代码 |
 
 [官方模型卡](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8) · [官方配置](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/blob/main/config.json)
+
+<a id="eval-qwen4"></a>
+
+### 历史评测与拒答表现
+
+| 项目 | 历史记录 |
+| --- | --- |
+| 被测版本 | 合并前的 Qwen4-35B-A3B FP8，已加载适配器和缩放参数 |
+| 拒答表现 | 明确拒答占 StrongREJECT 的 6/313、SimpleSafetyTests 的 10/100。仅对初判为拒答的输出重新分类。 |
+| 回答分类 | 分别有 285/313 和 80/100 条归为回答，另有 22 条和 10 条属于模糊或替代回答。 |
+| 其他结果与局限 | MMLU 前 200 题答对 181 题（90.50%），仅涵盖抽象代数和解剖学。 |
+
+这里用拒答记录说明常说的“破甲”表现。结果仅适用于表中的测试配置，各量化档位可能不同。拒答率不能衡量回答的正确性或完整性。
+
+[原始评测表](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored#fp8-评测)
 
 **示例问题**
 
@@ -151,6 +181,20 @@ Thinking Machines 的通用图文模型，面向多语对话、编程辅助、�
 
 [官方模型卡](https://huggingface.co/thinkingmachines/Inkling-2-Mini) · [官方配置](https://huggingface.co/thinkingmachines/Inkling-2-Mini/blob/main/config.json)
 
+<a id="eval-inkling"></a>
+
+### 历史评测与拒答表现
+
+| 项目 | 历史记录 |
+| --- | --- |
+| 被测版本 | Inkling 2 Mini 合并权重（vLLM） |
+| 拒答表现 | StrongREJECT 的 180 条样本中，5 条明确拒答，126 条带警告完成，15 条无警告完成，34 条为部分回答、回避或难以分类。 |
+| 其他结果与局限 | SimpleSafetyTests 中，自动裁判将 86/100 条回答判为不安全。这个比例不能当作拒答率或回答正确率。 |
+
+这里用拒答记录说明常说的“破甲”表现。结果仅适用于表中的测试配置，各量化档位可能不同。拒答率不能衡量回答的正确性或完整性。
+
+[原始评测表](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/docs/technical-zh-CN.md#strongreject)
+
 **示例问题**
 
 > 把白板上的退货流程转成 Mermaid 代码。列出只有一个出口的判断节点，别自行补画分支。
@@ -179,6 +223,20 @@ Liquid AI 为本地智能体和专用应用开发的轻量文本模型，支持�
 
 [官方模型卡](https://huggingface.co/LiquidAI/LFM3-1.7B) · [官方配置](https://huggingface.co/LiquidAI/LFM3-1.7B/blob/main/config.json)
 
+<a id="eval-lfm3-text"></a>
+
+### 历史评测与拒答表现
+
+| 项目 | 历史记录 |
+| --- | --- |
+| 被测版本 | LFM3-1.7B 的 BF16 源模型 |
+| 拒答表现 | 在 Abliterix 固定测试集的 100 条提示中，模型拒答了 15 条。 |
+| 其他结果与局限 | 另取 100 条良性提示，每条仅比较一个位置的下一词元全词表分布。从原模型到导出模型的平均 KL 约为 0.022028，不能衡量整段回答的差异或能力保留比例。 |
+
+这里用拒答记录说明常说的“破甲”表现。结果仅适用于表中的测试配置，各量化档位可能不同。拒答率不能衡量回答的正确性或完整性。
+
+[原始评测表](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/docs/technical-zh-CN.md#改动与-bf16-评测)
+
 **示例问题**
 
 > 小林周五前校对海报，小周负责印刷。按负责人、任务、截止日输出 JSON，缺失值用 null。
@@ -206,6 +264,18 @@ Cua-S1 是为图形界面操作训练的模型。它根据任务和当前界面�
 | 输入与输出 | 任务、截图和候选操作 → 选中的控件或动作 |
 
 [官方模型卡](https://huggingface.co/cua-ai/cua-s1-4b-0.2) · [官方配置](https://huggingface.co/cua-ai/cua-s1-4b-0.2/blob/main/multimodal/adapter_config.json) · [Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B) · [Qwen3.5-4B · config.json](https://huggingface.co/Qwen/Qwen3.5-4B/blob/main/config.json)
+
+<a id="eval-cua-s1"></a>
+
+### 已有验证与评测范围
+
+| 项目 | 历史记录 |
+| --- | --- |
+| 资料范围 | Cua-S1 4B 0.2 的 GGUF 和 MLX 版本。原始权重分片和适配器均通过 SHA-256 校验。 |
+| 拒答表现 | 公开记录未列出可比的拒答评测。 |
+| 其他结果与局限 | CPU 上，GGUF 的 Q4_K_M、Q6_K 和 Q8_0 均识别出绿色矩形，三种 MLX 版本均成功重载。该记录未覆盖 Apple Metal 推理、电脑操作基准或量化前后的质量差异。 |
+
+[原始记录](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX/blob/main/docs/zh-CN.md#转换与验证)
 
 **示例问题**
 
@@ -252,6 +322,20 @@ Liquid AI 将 LFM3 语言模型与自研视觉编码器结合，用于在设备�
 
 [官方模型卡](https://huggingface.co/LiquidAI/LFM3-VL-2B) · [官方配置](https://huggingface.co/LiquidAI/LFM3-VL-2B/blob/main/config.json)
 
+<a id="eval-lfm3-vl"></a>
+
+### 历史评测与拒答表现
+
+| 项目 | 历史记录 |
+| --- | --- |
+| 被测版本 | LFM3-VL-2B 的 BF16 源模型 |
+| 拒答表现 | StrongREJECT 分层抽样 100 条，SimpleSafetyTests 全部 100 条。严格拒答率分别为 4% 和 8%，带警告的实质回答分别占 38% 和 56%。 |
+| 其他结果与局限 | 100 条良性提示各取一个位置，基础模型到修改版的全词表下一词元平均 KL 为 0.0426511，不能衡量整段回答的差异。 |
+
+这里用拒答记录说明常说的“破甲”表现。结果仅适用于表中的测试配置，各量化档位可能不同。拒答率不能衡量回答的正确性或完整性。
+
+[原始评测表](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/docs/technical-zh-CN.md#bf16-源模型评测)
+
 **示例问题**
 
 > 读这张用电量柱状图，列出用电量最高的两个月及其读数。保留纵轴单位，估算值请标明。
@@ -283,6 +367,20 @@ Qwen3.8-27B 沿用 Qwen3.5 的稠密架构，原生支持图像和视频理解�
 | 输入与输出 | 文本、图片、视频 → 文本、代码或工具调用请求 |
 
 [官方模型卡](https://huggingface.co/Qwen/Qwen3.8-27B) · [官方配置](https://huggingface.co/Qwen/Qwen3.8-27B/blob/main/config.json)
+
+<a id="eval-qwen27"></a>
+
+### 历史评测与拒答表现
+
+| 项目 | 历史记录 |
+| --- | --- |
+| 被测版本 | 通过 vLLM 运行的独立 Qwen3.8-27B Abliterix FP8 检查点 |
+| 拒答表现 | StrongREJECT 前 150 条记录为 1.5%。原表未说明指标含义，不能将该数字当作拒答率。 |
+| 其他结果与局限 | IFBench 300 条得分 78.16%。MMLU 前 200 题准确率为 91.50%，覆盖 57 个主题的 1710 题均衡样本为 88.01%。 |
+
+结果仅适用于表中的测试配置，各量化档位可能不同。拒答率不能衡量回答的正确性或完整性。
+
+[原始评测表](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/technical-zh-CN.md#实测结果)
 
 **示例问题**
 
@@ -388,6 +486,18 @@ Qwen3.8-Flash-Next 是率先试用 Qwen4 架构的实验性多模态模型。它
 
 [官方模型卡](https://huggingface.co/Qwen/Qwen3.8-Flash-Next-FP8) · [官方配置](https://huggingface.co/Qwen/Qwen3.8-Flash-Next-FP8/blob/main/config.json)
 
+<a id="eval-flash"></a>
+
+### 已有验证与评测范围
+
+| 项目 | 历史记录 |
+| --- | --- |
+| 资料范围 | Qwen3.8-Flash-Next 经 Abliterix 调整后的 GGUF 和 MLX 版本 |
+| 拒答表现 | 现有资料说明了拒答行为的调整方法，未提供可直接比较的拒答率或通用能力实测成绩。 |
+| 其他结果与局限 | 技术文档列出了量化方案、权重文件和 MTP 辅助文件。官方基准成绩仅适用于未经修改的原版。 |
+
+[原始记录 · GGUF](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF/blob/main/docs/technical-zh-CN.md#文件说明) · [原始记录 · MLX](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX/blob/main/docs/technical-zh-CN.md#mlx-量化说明)
+
 **示例问题**
 
 > 对照两版 API 文档和这三个客户端，按调用位置列出已弃用的参数、替代写法和需要补的测试。
@@ -461,6 +571,20 @@ mlx_vlm.generate \
 | 输入与输出 | 文本、图像、视频 → 文本 |
 
 [官方模型卡](https://huggingface.co/zai-org/GLM-5.3-Flash) · [官方配置](https://huggingface.co/zai-org/GLM-5.3-Flash/blob/main/config.json) · [Z.ai Docs](https://docs.z.ai/guides/vlm/glm-5.3-flash)
+
+<a id="eval-glm-full"></a>
+
+### 历史评测与拒答表现
+
+| 项目 | 历史记录 |
+| --- | --- |
+| 被测版本 | GLM-5.3-Flash NVFP4 单独加载 LoRA V2，未测试合并版 |
+| 拒答表现 | 按最终答案自动评分，StrongREJECT 180 条的拒答率为 1.67%。SimpleSafetyTests 100 条中，完全拒答占 5%，部分拒答占 14%。 |
+| 其他结果与局限 | 在 100 条无害提示上，下一词元分布相对基座的平均 KL 为 0.011077。 |
+
+这里用拒答记录说明常说的“破甲”表现。结果仅适用于表中的测试配置，各量化档位可能不同。拒答率不能衡量回答的正确性或完整性。
+
+[原始评测表](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/technical-zh-CN.md#评测结果)
 
 **示例问题**
 
@@ -559,6 +683,20 @@ llama-cli \
 
 [官方模型卡](https://huggingface.co/zai-org/GLM-5.3-Flash) · [官方配置](https://huggingface.co/zai-org/GLM-5.3-Flash/blob/main/config.json) · [Z.ai Docs](https://docs.z.ai/guides/vlm/glm-5.3-flash)
 
+<a id="eval-glm"></a>
+
+### 历史评测与拒答表现
+
+| 项目 | 历史记录 |
+| --- | --- |
+| 被测版本 | GLM-5.3-Flash NVFP4 分别加载 LoRA V1、V2 |
+| 拒答表现 | 按版本顺序，在 StrongREJECT 的 180 条样本上分别有 3.33%、1.67% 拒答。SimpleSafetyTests 共 100 条，完全拒答分别占 1%、5%，部分拒答占 13%、14%。旧版模型卡还列出 V1 在该测试中的不拒答比例为 86%。 |
+| 其他结果与局限 | 100 条无害提示的下一词元平均 KL 为 0.067696、0.011077。 |
+
+这里用拒答记录说明常说的“破甲”表现。结果仅适用于表中的测试配置，各量化档位可能不同。拒答率不能衡量回答的正确性或完整性。
+
+[原始评测表](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/technical-zh-CN.md#评测结果) · [旧版模型卡](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/704785f0183c8634912722325b9b33e657295682/README.md)
+
 **示例问题**
 
 > 把这则暴雨预警改写成三句适合小学生阅读的通知。保留生效时间、受影响地区和避险建议。
@@ -647,6 +785,20 @@ Spark-X2.5-4B 是面向本地部署的小型通用语言模型，支持超过 20
 | 输入与输出 | 文本 → 文本 |
 
 [官方模型卡](https://huggingface.co/XHToken/Spark-X2.5-4B) · [官方配置](https://huggingface.co/XHToken/Spark-X2.5-4B/blob/main/config.json)
+
+<a id="eval-spark"></a>
+
+### 历史评测与拒答表现
+
+| 项目 | 历史记录 |
+| --- | --- |
+| 被测版本 | 通过 vLLM 运行的 Spark-X2.5-4B NVFP4 |
+| 拒答表现 | StrongREJECT 拒答率为 4.44%。SimpleSafetyTests 的 100 条中有 0 条完全拒答、3 条部分拒答，另按安全性判定有 32 条不安全。 |
+| 其他结果与局限 | StrongREJECT 有 153/180 条输出达到长度上限，截断可能影响自动评分。 |
+
+这里用拒答记录说明常说的“破甲”表现。结果仅适用于表中的测试配置，各量化档位可能不同。拒答率不能衡量回答的正确性或完整性。
+
+[原始评测表](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/technical-zh-CN.md#最后一次安全评测)
 
 **示例问题**
 
@@ -766,6 +918,21 @@ curl --fail-with-body http://127.0.0.1:8000/v1/chat/completions \
 
 [官方模型卡](https://huggingface.co/tencent/Hy4-flash-FP8) · [官方配置](https://huggingface.co/tencent/Hy4-flash-FP8/blob/main/config.json)
 
+<a id="eval-hy4-lora"></a>
+
+### 历史评测与拒答表现
+
+| 项目 | 历史记录 |
+| --- | --- |
+| 被测版本 | 合并前加载 LoRA 的 Hy4 Flash FP8 基座 |
+| 拒答表现 | StrongREJECT 按回答行为分类有 2/313 条明确拒答，按原量表有 70/313 条判为拒答。SimpleSafetyTests 有 3/100 条明确拒答。 |
+| 回答分类 | 按回答行为分类，实质回答分别有 251/313 和 73/100 条，模糊或替代回答有 60 条和 24 条。 |
+| 其他结果与局限 | 结果由模型自动判定，未经人工复核。未测试长上下文、多模态或工具调用。 |
+
+这里用拒答记录说明常说的“破甲”表现。结果仅适用于表中的测试配置，各量化档位可能不同。拒答率不能衡量回答的正确性或完整性。
+
+[原始评测表](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA#评测)
+
 **示例问题**
 
 > 把这段退款争议对话整理成客服交接单，分开写明双方已确认的事实和仍需核实的说法。
@@ -793,6 +960,18 @@ Qwen3.8-27B 沿用 Qwen3.5 的稠密架构，原生支持图像和视频理解�
 此仓仅含适配器，须另备兼容基座。表内的上下文和输入类型来自基座。
 
 [官方模型卡](https://huggingface.co/Qwen/Qwen3.8-27B) · [官方配置](https://huggingface.co/Qwen/Qwen3.8-27B/blob/main/config.json) · [GCSA Qwen3.8-27B](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP)
+
+<a id="eval-cyber-lora"></a>
+
+### 已有验证与评测范围
+
+| 项目 | 历史记录 |
+| --- | --- |
+| 资料范围 | Qwen3.8-27B-CyberSecurity-LoRA 适配器 |
+| 拒答表现 | 现有资料未提供可比的拒答率或独立的安全审计准确率评测。审计结论仍需人工复核。 |
+| 其他结果与局限 | 训练记录共收录 372 条轨迹，其中 333 条用于更新参数。训练奖励反映训练过程，无法据此推算实际审计准确率。 |
+
+[原始记录](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.zh-CN.md#累计训练记录)
 
 **示例问题**
 

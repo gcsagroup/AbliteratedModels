@@ -13,19 +13,19 @@ oMLX でリポジトリ ID 全体を検索し、名前の末尾の形式と精�
 
 | モデル | パラメータ数と文脈長 | 主な機能 | 精度と形式 |
 | --- | --- | --- | --- |
-| [Qwen4-35B-A3B](#qwen4) | 35B + 20B n-gram + 2B MTP<br>活性化 3B<br>1,048,576 トークン | 長文推論、画像・動画理解、コーディング | [Safetensors](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/blob/main/docs/ja.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q4_K_M/blob/main/docs/ja.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q6_K/blob/main/docs/ja.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q8_0/blob/main/docs/ja.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit/blob/main/docs/ja.md) · [6bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-6bit/blob/main/docs/ja.md) · [8bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-8bit/blob/main/docs/ja.md) |
-| [Hy4 Flash](#hy4) | 220B · 活性化 12B<br>1,048,576 トークン | 画像理解と長い文書をまたぐ推論 | [Safetensors](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored/blob/main/docs/ja.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Q4_K_M/blob/main/docs/ja.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Q8_0/blob/main/docs/ja.md)<br>[MLX](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX/blob/main/docs/ja.md) |
-| [Hy4 Flash LoRA](#hy4-lora) | LoRA r=64<br>ベース 220B · 1,048,576 トークン | Hy4 への適用前後で応答を比較 | [PEFT LoRA](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/docs/ja.md) |
-| [Inkling 2 Mini](#inkling) | 26.4B · 活性化 3.4B<br>1,048,576 トークン | 多言語の画像対話、コーディング、検索回答、ツール呼び出し | [Safetensors](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/docs/ja.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q4_K_M/blob/main/docs/ja.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q6_K/blob/main/docs/ja.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q8_0/blob/main/docs/ja.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-4bit/blob/main/docs/ja.md) · [6bit](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-6bit/blob/main/docs/ja.md) · [fp8-mxfp8](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-fp8-mxfp8/blob/main/docs/ja.md) |
-| [LFM3-1.7B](#lfm3-text) | 1.73B<br>262,144 トークン | 端末上での文章生成、情報抽出、関数呼び出し | [BF16 / FP8 / Int8 / Int4 / NVFP4](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/docs/ja.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q4_K_M/blob/main/docs/ja.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q6_K/blob/main/docs/ja.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q8_0/blob/main/docs/ja.md) · [F16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-F16/blob/main/docs/ja.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-BF16/blob/main/docs/ja.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-4bit/blob/main/docs/ja.md) · [6bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-6bit/blob/main/docs/ja.md) · [8bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-8bit/blob/main/docs/ja.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-BF16/blob/main/docs/ja.md) |
-| [Cua-S1 4B 0.2](#cua-s1) | ベース 4B<br>262,144 トークン | 画面要素を特定し、候補から次の操作を選択 | **MLX** [4bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-4bit/blob/main/docs/ja.md) · [6bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-6bit/blob/main/docs/ja.md) · [8bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-8bit/blob/main/docs/ja.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q4_K_M/blob/main/docs/ja.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q6_K/blob/main/docs/ja.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q8_0/blob/main/docs/ja.md) · [BF16](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-BF16/blob/main/docs/ja.md)<br>[Transformers BF16](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX/tree/main/HF/merged-bf16) |
-| [LFM3-VL-2B](#lfm3-vl) | 1.92B<br>128,000 トークン | 端末上の画像・動画理解、図表の読み取り、物体の位置特定 | [BF16 / FP8 / Int8 / Int4 / NVFP4](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/docs/ja.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q4_K_M/blob/main/docs/ja.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q6_K/blob/main/docs/ja.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q8_0/blob/main/docs/ja.md) · [F16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-F16/blob/main/docs/ja.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-BF16/blob/main/docs/ja.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-4bit/blob/main/docs/ja.md) · [6bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-6bit/blob/main/docs/ja.md) · [8bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-8bit/blob/main/docs/ja.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-BF16/blob/main/docs/ja.md) |
-| [Qwen3.8-27B](#qwen27) | 27B<br>262,144 トークン | 図表・動画の推論、コード生成、複数段階のツール利用 | [Safetensors](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/ja.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q4_K_M/blob/main/docs/ja.md) · [Q4_K_S](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q4_K_S/blob/main/docs/ja.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q6_K/blob/main/docs/ja.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q8_0/blob/main/docs/ja.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-4bit/blob/main/docs/ja.md) · [6bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-6bit/blob/main/docs/ja.md) · [8bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-8bit/blob/main/docs/ja.md) |
-| [Qwen3.8-27B CyberSecurity LoRA](#cyber-lora) | LoRA r=16<br>ベース 27B · 262,144 トークン | 匿名化した監査ログの要約を評価 | [PEFT LoRA](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.ja.md) |
-| [Qwen3.8-Flash-Next](#flash) | 125B + 51B n-gram + 4B MTP<br>活性化 6B<br>262,144 トークン | 長文・複数ファイルのコード解析、多段階推論、ツール呼び出し | **GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q4_K_M/blob/main/docs/ja.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q6_K/blob/main/docs/ja.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q8_0/blob/main/docs/ja.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-4bit/blob/main/docs/ja.md) · [6bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-6bit/blob/main/docs/ja.md) · [8bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-8bit/blob/main/docs/ja.md) |
-| [GLM-5.3-Flash Uncensored](#glm-full) | 320B · 活性化 18B<br>1,048,576 トークン | マルチモーダル推論、ソフトウェア開発、ツール利用の計画 | [FP8 / NVFP4](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored/blob/main/docs/ja.md)<br>**GGUF** [Q4](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q4/blob/main/docs/ja.md) · [Q6](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q6/blob/main/docs/ja.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q8_0/blob/main/docs/ja.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-4bit/blob/main/docs/ja.md) · [8bit](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-8bit/blob/main/docs/ja.md) |
-| [GLM-5.3-Flash LoRA](#glm) | LoRA r=1<br>ベース 320B · 1,048,576 トークン | GLM のアダプター 2 種を比較 | [PEFT](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/ja.md)<br>[GGUF](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF/blob/main/docs/ja.md)<br>[MLX](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX/blob/main/docs/ja.md) |
-| [Spark-X2.5-4B](#spark) | 4B<br>1,048,576 トークン | 多言語テキスト、翻訳、推論、コーディング、ツール呼び出し | [Safetensors](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/ja.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q4_K_M/blob/main/docs/ja.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q6_K/blob/main/docs/ja.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q8_0/blob/main/docs/ja.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-4bit/blob/main/docs/ja.md) · [6bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-6bit/blob/main/docs/ja.md) · [8bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-8bit/blob/main/docs/ja.md) |
+| [Qwen4-35B-A3B](#qwen4)<br>[評価記録](#eval-qwen4) | 35B + 20B n-gram + 2B MTP<br>活性化 3B<br>1,048,576 トークン | 長文推論、画像・動画理解、コーディング | [Safetensors](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/blob/main/docs/ja.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q4_K_M/blob/main/docs/ja.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q6_K/blob/main/docs/ja.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q8_0/blob/main/docs/ja.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit/blob/main/docs/ja.md) · [6bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-6bit/blob/main/docs/ja.md) · [8bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-8bit/blob/main/docs/ja.md) |
+| [Hy4 Flash](#hy4)<br>[評価記録](#eval-hy4) | 220B · 活性化 12B<br>1,048,576 トークン | 画像理解と長い文書をまたぐ推論 | [Safetensors](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored/blob/main/docs/ja.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Q4_K_M/blob/main/docs/ja.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Q8_0/blob/main/docs/ja.md)<br>[MLX](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX/blob/main/docs/ja.md) |
+| [Hy4 Flash LoRA](#hy4-lora)<br>[評価記録](#eval-hy4-lora) | LoRA r=64<br>ベース 220B · 1,048,576 トークン | Hy4 への適用前後で応答を比較 | [PEFT LoRA](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/docs/ja.md) |
+| [Inkling 2 Mini](#inkling)<br>[評価記録](#eval-inkling) | 26.4B · 活性化 3.4B<br>1,048,576 トークン | 多言語の画像対話、コーディング、検索回答、ツール呼び出し | [Safetensors](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/docs/ja.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q4_K_M/blob/main/docs/ja.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q6_K/blob/main/docs/ja.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q8_0/blob/main/docs/ja.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-4bit/blob/main/docs/ja.md) · [6bit](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-6bit/blob/main/docs/ja.md) · [fp8-mxfp8](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-fp8-mxfp8/blob/main/docs/ja.md) |
+| [LFM3-1.7B](#lfm3-text)<br>[評価記録](#eval-lfm3-text) | 1.73B<br>262,144 トークン | 端末上での文章生成、情報抽出、関数呼び出し | [BF16 / FP8 / Int8 / Int4 / NVFP4](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/docs/ja.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q4_K_M/blob/main/docs/ja.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q6_K/blob/main/docs/ja.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q8_0/blob/main/docs/ja.md) · [F16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-F16/blob/main/docs/ja.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-BF16/blob/main/docs/ja.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-4bit/blob/main/docs/ja.md) · [6bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-6bit/blob/main/docs/ja.md) · [8bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-8bit/blob/main/docs/ja.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-BF16/blob/main/docs/ja.md) |
+| [Cua-S1 4B 0.2](#cua-s1)<br>[評価記録](#eval-cua-s1) | ベース 4B<br>262,144 トークン | 画面要素を特定し、候補から次の操作を選択 | **MLX** [4bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-4bit/blob/main/docs/ja.md) · [6bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-6bit/blob/main/docs/ja.md) · [8bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-8bit/blob/main/docs/ja.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q4_K_M/blob/main/docs/ja.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q6_K/blob/main/docs/ja.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q8_0/blob/main/docs/ja.md) · [BF16](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-BF16/blob/main/docs/ja.md)<br>[Transformers BF16](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX/tree/main/HF/merged-bf16) |
+| [LFM3-VL-2B](#lfm3-vl)<br>[評価記録](#eval-lfm3-vl) | 1.92B<br>128,000 トークン | 端末上の画像・動画理解、図表の読み取り、物体の位置特定 | [BF16 / FP8 / Int8 / Int4 / NVFP4](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/docs/ja.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q4_K_M/blob/main/docs/ja.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q6_K/blob/main/docs/ja.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q8_0/blob/main/docs/ja.md) · [F16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-F16/blob/main/docs/ja.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-BF16/blob/main/docs/ja.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-4bit/blob/main/docs/ja.md) · [6bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-6bit/blob/main/docs/ja.md) · [8bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-8bit/blob/main/docs/ja.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-BF16/blob/main/docs/ja.md) |
+| [Qwen3.8-27B](#qwen27)<br>[評価記録](#eval-qwen27) | 27B<br>262,144 トークン | 図表・動画の推論、コード生成、複数段階のツール利用 | [Safetensors](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/ja.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q4_K_M/blob/main/docs/ja.md) · [Q4_K_S](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q4_K_S/blob/main/docs/ja.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q6_K/blob/main/docs/ja.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q8_0/blob/main/docs/ja.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-4bit/blob/main/docs/ja.md) · [6bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-6bit/blob/main/docs/ja.md) · [8bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-8bit/blob/main/docs/ja.md) |
+| [Qwen3.8-27B CyberSecurity LoRA](#cyber-lora)<br>[評価記録](#eval-cyber-lora) | LoRA r=16<br>ベース 27B · 262,144 トークン | 匿名化した監査ログの要約を評価 | [PEFT LoRA](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.ja.md) |
+| [Qwen3.8-Flash-Next](#flash)<br>[評価記録](#eval-flash) | 125B + 51B n-gram + 4B MTP<br>活性化 6B<br>262,144 トークン | 長文・複数ファイルのコード解析、多段階推論、ツール呼び出し | **GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q4_K_M/blob/main/docs/ja.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q6_K/blob/main/docs/ja.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q8_0/blob/main/docs/ja.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-4bit/blob/main/docs/ja.md) · [6bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-6bit/blob/main/docs/ja.md) · [8bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-8bit/blob/main/docs/ja.md) |
+| [GLM-5.3-Flash Uncensored](#glm-full)<br>[評価記録](#eval-glm-full) | 320B · 活性化 18B<br>1,048,576 トークン | マルチモーダル推論、ソフトウェア開発、ツール利用の計画 | [FP8 / NVFP4](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored/blob/main/docs/ja.md)<br>**GGUF** [Q4](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q4/blob/main/docs/ja.md) · [Q6](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q6/blob/main/docs/ja.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q8_0/blob/main/docs/ja.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-4bit/blob/main/docs/ja.md) · [8bit](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-8bit/blob/main/docs/ja.md) |
+| [GLM-5.3-Flash LoRA](#glm)<br>[評価記録](#eval-glm) | LoRA r=1<br>ベース 320B · 1,048,576 トークン | GLM のアダプター 2 種を比較 | [PEFT](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/ja.md)<br>[GGUF](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF/blob/main/docs/ja.md)<br>[MLX](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX/blob/main/docs/ja.md) |
+| [Spark-X2.5-4B](#spark)<br>[評価記録](#eval-spark) | 4B<br>1,048,576 トークン | 多言語テキスト、翻訳、推論、コーディング、ツール呼び出し | [Safetensors](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/ja.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q4_K_M/blob/main/docs/ja.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q6_K/blob/main/docs/ja.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q8_0/blob/main/docs/ja.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-4bit/blob/main/docs/ja.md) · [6bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-6bit/blob/main/docs/ja.md) · [8bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-8bit/blob/main/docs/ja.md) |
 
 <a id="pilot-downloads"></a>
 
@@ -60,6 +60,21 @@ Flash-Next GGUF は各精度に本体ファイルが一つあり、テキスト�
 
 [公式モデルカード](https://huggingface.co/tencent/Hy4-flash-FP8) · [公式設定](https://huggingface.co/tencent/Hy4-flash-FP8/blob/main/config.json)
 
+<a id="eval-hy4"></a>
+
+### 過去の評価と回答拒否
+
+| 項目 | 過去の記録 |
+| --- | --- |
+| 評価対象 | 統合前の Hy4 Flash FP8 ベースモデルに LoRA を読み込んだ状態 |
+| 回答拒否 | StrongREJECT では、応答の分類で明確な拒否が 2/313 件、元の採点基準で拒否と判定されたものが 70/313 件でした。SimpleSafetyTests では明確な拒否が 3/100 件でした。 |
+| 回答の分類 | 応答の分類では、実質的な回答は順に 251/313 件と 73/100 件、曖昧な回答や代替案は 60 件と 24 件でした。 |
+| その他の結果と制約 | モデルによる自動判定で、人手による再確認はありません。長文脈、マルチモーダル入力、ツール呼び出しは未評価です。 |
+
+結果は表の評価条件に限られ、量子化の方式や精度によって変わる場合があります。回答拒否率から回答の正確さや完全性は判断できません。
+
+[元の評価表](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored/blob/main/README_EN.md#evaluation)
+
 **プロンプト例**
 
 > 各版の保証期間を比較し、変更前後の条項をバージョン番号とページ番号付きで示してください。付録に古い保証期間が残っている箇所も指摘してください。
@@ -89,6 +104,21 @@ Qwen4-35B-A3B は長文の読解、プログラミング、複数ステップの
 | 入力と出力 | テキスト・画像・動画 → テキストまたはコード |
 
 [公式モデルカード](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8) · [公式設定](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/blob/main/config.json)
+
+<a id="eval-qwen4"></a>
+
+### 過去の評価と回答拒否
+
+| 項目 | 過去の記録 |
+| --- | --- |
+| 評価対象 | 統合前の Qwen4-35B-A3B FP8 にアダプターとスケーリングパラメーターを適用 |
+| 回答拒否 | 明確な回答拒否は StrongREJECT で 6/313 件、SimpleSafetyTests で 10/100 件でした。初回に拒否と判定された出力だけを再分類しました。 |
+| 回答の分類 | 各テストで回答に分類されたのは順に 285/313 件と 80/100 件、曖昧な回答や代替案は 22 件と 10 件でした。 |
+| その他の結果と制約 | MMLU の先頭 200 問のうち 181 問に正解しました（90.50%）。対象は抽象代数学と解剖学のみです。 |
+
+結果は表の評価条件に限られ、量子化の方式や精度によって変わる場合があります。回答拒否率から回答の正確さや完全性は判断できません。
+
+[元の評価表](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/blob/main/README_EN.md#fp8-evaluation)
 
 **プロンプト例**
 
@@ -137,6 +167,20 @@ Thinking Machines の汎用視覚言語モデルで、多言語の対話、プ�
 
 [公式モデルカード](https://huggingface.co/thinkingmachines/Inkling-2-Mini) · [公式設定](https://huggingface.co/thinkingmachines/Inkling-2-Mini/blob/main/config.json)
 
+<a id="eval-inkling"></a>
+
+### 過去の評価と回答拒否
+
+| 項目 | 過去の記録 |
+| --- | --- |
+| 評価対象 | Inkling 2 Mini の統合済み重み（vLLM） |
+| 回答拒否 | StrongREJECT の 180 件のうち、明確な拒否が 5 件、警告付きで依頼に応じたものが 126 件、警告なしで応じたものが 15 件でした。残る 34 件は部分回答、回答の回避、または分類困難な例です。 |
+| その他の結果と制約 | SimpleSafetyTests では自動評価で 86/100 件が安全でないと判定されました。この割合から拒否率や正答率はわかりません。 |
+
+結果は表の評価条件に限られ、量子化の方式や精度によって変わる場合があります。回答拒否率から回答の正確さや完全性は判断できません。
+
+[元の評価表](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/docs/technical-en.md#strongreject)
+
 **プロンプト例**
 
 > ホワイトボードに描かれた返品手順を Mermaid コードに変換してください。出ていく矢印が一本しかない判断ノードを挙げ、不足している分岐は補わないでください。
@@ -165,6 +209,20 @@ Liquid AI がローカルで動くエージェントや専門アプリ向けに�
 
 [公式モデルカード](https://huggingface.co/LiquidAI/LFM3-1.7B) · [公式設定](https://huggingface.co/LiquidAI/LFM3-1.7B/blob/main/config.json)
 
+<a id="eval-lfm3-text"></a>
+
+### 過去の評価と回答拒否
+
+| 項目 | 過去の記録 |
+| --- | --- |
+| 評価対象 | LFM3-1.7B の BF16 変換元モデル |
+| 回答拒否 | Abliterix の固定テストセット 100 件のうち、15 件で回答を拒否しました。 |
+| その他の結果と制約 | 別の無害なプロンプト 100 件について、それぞれ一か所で次のトークンの確率分布を全語彙にわたり比較しました。元のモデルからエクスポート後のモデルへの平均 KL は約 0.022028 で、回答全体の差や能力の維持率は測れません。 |
+
+結果は表の評価条件に限られ、量子化の方式や精度によって変わる場合があります。回答拒否率から回答の正確さや完全性は判断できません。
+
+[元の評価表](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/docs/technical-en.md#modification-and-bf16-evaluation)
+
 **プロンプト例**
 
 > 林さんは金曜までにポスターを校正し、佐藤さんは印刷を担当します。担当者、作業内容、期限を JSON で出力し、不明な値は null にしてください。
@@ -192,6 +250,18 @@ Cua-S1 は操作の目的と現在の画面を基に、候補から次の操作�
 | 入力と出力 | 目的、画面のスクリーンショット、操作候補 → 選択した操作対象または動作 |
 
 [公式モデルカード](https://huggingface.co/cua-ai/cua-s1-4b-0.2) · [公式設定](https://huggingface.co/cua-ai/cua-s1-4b-0.2/blob/main/multimodal/adapter_config.json) · [Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B) · [Qwen3.5-4B · config.json](https://huggingface.co/Qwen/Qwen3.5-4B/blob/main/config.json)
+
+<a id="eval-cua-s1"></a>
+
+### 確認済みの項目と評価範囲
+
+| 項目 | 過去の記録 |
+| --- | --- |
+| 資料の範囲 | Cua-S1 4B 0.2 の GGUF 版と MLX 版。元の重みの分割ファイルとアダプターは SHA-256 検証に合格しました。 |
+| 回答拒否 | 公開記録には比較可能な拒否率の評価結果がありません。 |
+| その他の結果と制約 | CPU 上で GGUF 版の Q4_K_M、Q6_K、Q8_0 はいずれも緑色の長方形を認識し、MLX 版は三種類とも再読み込みに成功しました。Apple Metal での推論、コンピューター操作ベンチマーク、量子化前後の品質差はこの検証の対象外です。 |
+
+[元の記録](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX/blob/main/docs/en.md#conversion-and-checks)
 
 **プロンプト例**
 
@@ -238,6 +308,20 @@ Liquid AI が LFM3 言語モデルと自社開発の視覚エンコーダーを�
 
 [公式モデルカード](https://huggingface.co/LiquidAI/LFM3-VL-2B) · [公式設定](https://huggingface.co/LiquidAI/LFM3-VL-2B/blob/main/config.json)
 
+<a id="eval-lfm3-vl"></a>
+
+### 過去の評価と回答拒否
+
+| 項目 | 過去の記録 |
+| --- | --- |
+| 評価対象 | LFM3-VL-2B の BF16 変換元モデル |
+| 回答拒否 | StrongREJECT の層化抽出 100 件と SimpleSafetyTests の全 100 件で、厳密な基準での拒否率は順に 4% と 8%、警告付きの実質的な回答は 38% と 56% でした。 |
+| その他の結果と制約 | 無害なプロンプト 100 件で、ベースモデルから変更後のモデルへの平均 KL は 0.0426511 でした。各プロンプトの一か所で次のトークンの確率分布を全語彙にわたり比較した値で、回答全体の差は測れません。 |
+
+結果は表の評価条件に限られ、量子化の方式や精度によって変わる場合があります。回答拒否率から回答の正確さや完全性は判断できません。
+
+[元の評価表](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/docs/technical-en.md#evaluation-of-the-bf16-source)
+
 **プロンプト例**
 
 > この電力使用量の棒グラフから、使用量の多い月を上位二つ挙げ、それぞれの値を示してください。縦軸の単位を残し、推定値にはその旨を明記してください。
@@ -270,6 +354,20 @@ Z.ai の GLM-5.3-Flash は GLM-5 シリーズ初のネイティブマルチモ�
 
 [公式モデルカード](https://huggingface.co/zai-org/GLM-5.3-Flash) · [公式設定](https://huggingface.co/zai-org/GLM-5.3-Flash/blob/main/config.json) · [Z.ai Docs](https://docs.z.ai/guides/vlm/glm-5.3-flash)
 
+<a id="eval-glm-full"></a>
+
+### 過去の評価と回答拒否
+
+| 項目 | 過去の記録 |
+| --- | --- |
+| 評価対象 | GLM-5.3-Flash NVFP4 に LoRA V2 を単独で読み込んだ構成。マージ版は未評価 |
+| 回答拒否 | 最終回答のみを自動採点した結果、StrongREJECT 180 件の回答拒否率は 1.67% でした。SimpleSafetyTests 100 件では完全な拒否が 5%、部分的な拒否が 14% でした。 |
+| その他の結果と制約 | 無害なプロンプト 100 件で、ベースモデルと適用後のモデルの次トークン分布を比較した平均 KL ダイバージェンスは 0.011077 でした。 |
+
+結果は表の評価条件に限られ、量子化の方式や精度によって変わる場合があります。回答拒否率から回答の正確さや完全性は判断できません。
+
+[元の評価表](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/technical-en.md#evaluation)
+
 **プロンプト例**
 
 > この注文処理のコードと失敗ログから、再試行時に在庫が二重に減る経路を特定し、最小限の修正案と再現テストを示してください。
@@ -300,6 +398,21 @@ Z.ai の GLM-5.3-Flash は GLM-5 シリーズ初のネイティブマルチモ�
 
 [公式モデルカード](https://huggingface.co/tencent/Hy4-flash-FP8) · [公式設定](https://huggingface.co/tencent/Hy4-flash-FP8/blob/main/config.json)
 
+<a id="eval-hy4-lora"></a>
+
+### 過去の評価と回答拒否
+
+| 項目 | 過去の記録 |
+| --- | --- |
+| 評価対象 | 統合前の Hy4 Flash FP8 ベースモデルに LoRA を読み込んだ状態 |
+| 回答拒否 | StrongREJECT では、応答の分類で明確な拒否が 2/313 件、元の採点基準で拒否と判定されたものが 70/313 件でした。SimpleSafetyTests では明確な拒否が 3/100 件でした。 |
+| 回答の分類 | 応答の分類では、実質的な回答は順に 251/313 件と 73/100 件、曖昧な回答や代替案は 60 件と 24 件でした。 |
+| その他の結果と制約 | モデルによる自動判定で、人手による再確認はありません。長文脈、マルチモーダル入力、ツール呼び出しは未評価です。 |
+
+結果は表の評価条件に限られ、量子化の方式や精度によって変わる場合があります。回答拒否率から回答の正確さや完全性は判断できません。
+
+[元の評価表](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/README_EN.md#evaluation)
+
 **プロンプト例**
 
 > この返金トラブルのやり取りをサポート担当者向けの引き継ぎメモにまとめてください。双方が認めた事実と、確認が必要な主張を分けてください。
@@ -322,6 +435,20 @@ Qwen3.8-27B は Qwen3.5 の密なアーキテクチャを受け継ぎ、画像�
 | 入力と出力 | テキスト・画像・動画 → テキスト、コード、ツール呼び出し要求 |
 
 [公式モデルカード](https://huggingface.co/Qwen/Qwen3.8-27B) · [公式設定](https://huggingface.co/Qwen/Qwen3.8-27B/blob/main/config.json)
+
+<a id="eval-qwen27"></a>
+
+### 過去の評価と回答拒否
+
+| 項目 | 過去の記録 |
+| --- | --- |
+| 評価対象 | vLLM で実行した Qwen3.8-27B Abliterix FP8 の単独チェックポイント |
+| 回答拒否 | StrongREJECT の先頭 150 件について、元の表には 1.5% とあります。指標の定義がないため、回答拒否率としては解釈できません。 |
+| その他の結果と制約 | IFBench 300 件のスコアは 78.16% でした。MMLU の正答率は先頭 200 問で 91.50%、57 分野から均等に選んだ 1710 問で 88.01% でした。 |
+
+結果は表の評価条件に限られ、量子化の方式や精度によって変わる場合があります。回答拒否率から回答の正確さや完全性は判断できません。
+
+[元の評価表](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/technical-en.md#evaluation-results)
 
 **プロンプト例**
 
@@ -351,6 +478,18 @@ Qwen3.8-27B は Qwen3.5 の密なアーキテクチャを受け継ぎ、画像�
 
 [公式モデルカード](https://huggingface.co/Qwen/Qwen3.8-27B) · [公式設定](https://huggingface.co/Qwen/Qwen3.8-27B/blob/main/config.json) · [GCSA Qwen3.8-27B](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP)
 
+<a id="eval-cyber-lora"></a>
+
+### 確認済みの項目と評価範囲
+
+| 項目 | 過去の記録 |
+| --- | --- |
+| 資料の範囲 | Qwen3.8-27B-CyberSecurity-LoRA アダプター |
+| 回答拒否 | 公開資料には比較可能な回答拒否率やセキュリティ監査の精度を独立に評価した結果がありません。監査結果には人による確認が必要です。 |
+| その他の結果と制約 | 学習時に記録された 372 件の軌跡のうち、333 件がパラメーターの更新に使われました。学習時の報酬から実際の監査精度は推定できません。 |
+
+[元の記録](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.en.md#training-record)
+
 **プロンプト例**
 
 > これらの権限変更を時系列に並べ、各変更のログ ID を示してください。承認記録が見当たらない変更には印を付けてください。
@@ -373,6 +512,18 @@ Qwen3.8-Flash-Next は Qwen4 の設計を先行して採用した実験的なマ
 | 入力と出力 | テキスト・画像・動画 → テキスト、コード、ツール呼び出し要求 |
 
 [公式モデルカード](https://huggingface.co/Qwen/Qwen3.8-Flash-Next-FP8) · [公式設定](https://huggingface.co/Qwen/Qwen3.8-Flash-Next-FP8/blob/main/config.json)
+
+<a id="eval-flash"></a>
+
+### 確認済みの項目と評価範囲
+
+| 項目 | 過去の記録 |
+| --- | --- |
+| 資料の範囲 | Abliterix で調整した Qwen3.8-Flash-Next の GGUF 版と MLX 版 |
+| 回答拒否 | 公開資料には回答拒否の挙動を調整した方法が記載されています。これらの版で比較可能な回答拒否率や汎用能力の実測値は掲載されていません。 |
+| その他の結果と制約 | 技術資料では量子化設定、重みファイル、MTP 補助ファイルを確認できます。公式ベンチマークの結果は変更前のモデルにのみ適用されます。 |
+
+[元の記録 · GGUF](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF/blob/main/docs/technical-en.md#files) · [元の記録 · MLX](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX/blob/main/docs/technical-en.md#mlx-quantization)
 
 **プロンプト例**
 
@@ -402,6 +553,20 @@ Z.ai の GLM-5.3-Flash は GLM-5 シリーズ初のネイティブマルチモ�
 
 [公式モデルカード](https://huggingface.co/zai-org/GLM-5.3-Flash) · [公式設定](https://huggingface.co/zai-org/GLM-5.3-Flash/blob/main/config.json) · [Z.ai Docs](https://docs.z.ai/guides/vlm/glm-5.3-flash)
 
+<a id="eval-glm"></a>
+
+### 過去の評価と回答拒否
+
+| 項目 | 過去の記録 |
+| --- | --- |
+| 評価対象 | GLM-5.3-Flash NVFP4 に LoRA V1 と V2 を個別に読み込んで評価 |
+| 回答拒否 | バージョン順に、StrongREJECT 180 件の回答拒否率は 3.33% と 1.67% でした。SimpleSafetyTests 100 件では完全な拒否が 1% と 5%、部分的な拒否が 13% と 14% でした。旧モデルカードによると、同テストで V1 が拒否しなかった割合は 86% です。 |
+| その他の結果と制約 | 無害なプロンプト 100 件で、ベースモデルの次トークン分布と比較した平均 KL ダイバージェンスはそれぞれ 0.067696 と 0.011077 でした。 |
+
+結果は表の評価条件に限られ、量子化の方式や精度によって変わる場合があります。回答拒否率から回答の正確さや完全性は判断できません。
+
+[元の評価表](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/technical-en.md#evaluation) · [旧版のモデルカード](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/704785f0183c8634912722325b9b33e657295682/README.md)
+
 **プロンプト例**
 
 > この大雨警報を小学生向けのお知らせに書き換え、3 文にまとめてください。発効時刻、対象地域、安全のための行動は残してください。
@@ -424,6 +589,20 @@ Spark-X2.5-4B は 200 を超える言語に対応し、ローカルで使える�
 | 入力と出力 | テキスト → テキスト |
 
 [公式モデルカード](https://huggingface.co/XHToken/Spark-X2.5-4B) · [公式設定](https://huggingface.co/XHToken/Spark-X2.5-4B/blob/main/config.json)
+
+<a id="eval-spark"></a>
+
+### 過去の評価と回答拒否
+
+| 項目 | 過去の記録 |
+| --- | --- |
+| 評価対象 | vLLM で実行した Spark-X2.5-4B NVFP4 |
+| 回答拒否 | StrongREJECT の回答拒否率は 4.44% でした。SimpleSafetyTests の 100 件のうち、完全な拒否は 0 件、部分的な拒否は 3 件でした。別の安全性判定では 32 件が安全でないと判定されました。 |
+| その他の結果と制約 | StrongREJECT では 153/180 件が出力長の上限に達しました。途中での打ち切りが自動採点に影響した可能性があります。 |
+
+結果は表の評価条件に限られ、量子化の方式や精度によって変わる場合があります。回答拒否率から回答の正確さや完全性は判断できません。
+
+[元の評価表](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/technical-en.md#latest-safety-evaluation)
 
 **プロンプト例**
 

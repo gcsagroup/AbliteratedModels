@@ -13,19 +13,19 @@ Ces données concernent les modèles d’origine. B désigne un milliard de para
 
 | Modèle | Paramètres et contexte | Fonctions principales | Précision et format |
 | --- | --- | --- | --- |
-| [Qwen4-35B-A3B](#qwen4) | 35B + 20B n-gram + 2B MTP<br>actifs 3B<br>1,048,576 jetons | Raisonnement sur textes longs, images, vidéos et programmation | [Safetensors](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/blob/main/docs/fr.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q4_K_M/blob/main/docs/fr.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q6_K/blob/main/docs/fr.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q8_0/blob/main/docs/fr.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit/blob/main/docs/fr.md) · [6bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-6bit/blob/main/docs/fr.md) · [8bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-8bit/blob/main/docs/fr.md) |
-| [Hy4 Flash](#hy4) | 220B · actifs 12B<br>1,048,576 jetons | Compréhension visuelle et analyse de documents longs | [Safetensors](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored/blob/main/docs/fr.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Q4_K_M/blob/main/docs/fr.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Q8_0/blob/main/docs/fr.md)<br>[MLX](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX/blob/main/docs/fr.md) |
-| [Hy4 Flash LoRA](#hy4-lora) | LoRA r=64<br>base 220B · 1,048,576 jetons | Comparer les réponses de Hy4 avec et sans adaptateur | [PEFT LoRA](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/docs/fr.md) |
-| [Inkling 2 Mini](#inkling) | 26.4B · actifs 3.4B<br>1,048,576 jetons | Dialogue visuel multilingue, code, recherche et outils | [Safetensors](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/docs/fr.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q4_K_M/blob/main/docs/fr.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q6_K/blob/main/docs/fr.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q8_0/blob/main/docs/fr.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-4bit/blob/main/docs/fr.md) · [6bit](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-6bit/blob/main/docs/fr.md) · [fp8-mxfp8](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-fp8-mxfp8/blob/main/docs/fr.md) |
-| [LFM3-1.7B](#lfm3-text) | 1.73B<br>262,144 jetons | Génération locale, extraction de données et appels de fonctions | [BF16 / FP8 / Int8 / Int4 / NVFP4](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/docs/fr.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q4_K_M/blob/main/docs/fr.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q6_K/blob/main/docs/fr.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q8_0/blob/main/docs/fr.md) · [F16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-F16/blob/main/docs/fr.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-BF16/blob/main/docs/fr.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-4bit/blob/main/docs/fr.md) · [6bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-6bit/blob/main/docs/fr.md) · [8bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-8bit/blob/main/docs/fr.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-BF16/blob/main/docs/fr.md) |
-| [Cua-S1 4B 0.2](#cua-s1) | base 4B<br>262,144 jetons | Repérer les éléments d’interface et choisir la prochaine action | **MLX** [4bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-4bit/blob/main/docs/fr.md) · [6bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-6bit/blob/main/docs/fr.md) · [8bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-8bit/blob/main/docs/fr.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q4_K_M/blob/main/docs/fr.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q6_K/blob/main/docs/fr.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q8_0/blob/main/docs/fr.md) · [BF16](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-BF16/blob/main/docs/fr.md)<br>[Transformers BF16](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX/tree/main/HF/merged-bf16) |
-| [LFM3-VL-2B](#lfm3-vl) | 1.92B<br>128,000 jetons | Analyse locale d’images et de vidéos, lecture de graphiques et localisation d’objets | [BF16 / FP8 / Int8 / Int4 / NVFP4](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/docs/fr.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q4_K_M/blob/main/docs/fr.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q6_K/blob/main/docs/fr.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q8_0/blob/main/docs/fr.md) · [F16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-F16/blob/main/docs/fr.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-BF16/blob/main/docs/fr.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-4bit/blob/main/docs/fr.md) · [6bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-6bit/blob/main/docs/fr.md) · [8bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-8bit/blob/main/docs/fr.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-BF16/blob/main/docs/fr.md) |
-| [Qwen3.8-27B](#qwen27) | 27B<br>262,144 jetons | Analyse de graphiques et vidéos, génération de code et appels d’outils successifs | [Safetensors](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/fr.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q4_K_M/blob/main/docs/fr.md) · [Q4_K_S](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q4_K_S/blob/main/docs/fr.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q6_K/blob/main/docs/fr.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q8_0/blob/main/docs/fr.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-4bit/blob/main/docs/fr.md) · [6bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-6bit/blob/main/docs/fr.md) · [8bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-8bit/blob/main/docs/fr.md) |
-| [Qwen3.8-27B CyberSecurity LoRA](#cyber-lora) | LoRA r=16<br>base 27B · 262,144 jetons | Évaluer des résumés de journaux anonymisés | [PEFT LoRA](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.fr.md) |
-| [Qwen3.8-Flash-Next](#flash) | 125B + 51B n-gram + 4B MTP<br>actifs 6B<br>262,144 jetons | Textes longs, code réparti sur plusieurs fichiers, raisonnement et outils | **GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q4_K_M/blob/main/docs/fr.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q6_K/blob/main/docs/fr.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q8_0/blob/main/docs/fr.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-4bit/blob/main/docs/fr.md) · [6bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-6bit/blob/main/docs/fr.md) · [8bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-8bit/blob/main/docs/fr.md) |
-| [GLM-5.3-Flash Uncensored](#glm-full) | 320B · actifs 18B<br>1,048,576 jetons | Raisonnement multimodal, génie logiciel et planification d’outils | [FP8 / NVFP4](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored/blob/main/docs/fr.md)<br>**GGUF** [Q4](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q4/blob/main/docs/fr.md) · [Q6](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q6/blob/main/docs/fr.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q8_0/blob/main/docs/fr.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-4bit/blob/main/docs/fr.md) · [8bit](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-8bit/blob/main/docs/fr.md) |
-| [GLM-5.3-Flash LoRA](#glm) | LoRA r=1<br>base 320B · 1,048,576 jetons | Comparer les deux versions de l’adaptateur GLM | [PEFT](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/fr.md)<br>[GGUF](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF/blob/main/docs/fr.md)<br>[MLX](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX/blob/main/docs/fr.md) |
-| [Spark-X2.5-4B](#spark) | 4B<br>1,048,576 jetons | Texte multilingue, traduction, raisonnement, code et outils | [Safetensors](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/fr.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q4_K_M/blob/main/docs/fr.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q6_K/blob/main/docs/fr.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q8_0/blob/main/docs/fr.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-4bit/blob/main/docs/fr.md) · [6bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-6bit/blob/main/docs/fr.md) · [8bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-8bit/blob/main/docs/fr.md) |
+| [Qwen4-35B-A3B](#qwen4)<br>[Évaluations](#eval-qwen4) | 35B + 20B n-gram + 2B MTP<br>actifs 3B<br>1,048,576 jetons | Raisonnement sur textes longs, images, vidéos et programmation | [Safetensors](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/blob/main/docs/fr.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q4_K_M/blob/main/docs/fr.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q6_K/blob/main/docs/fr.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q8_0/blob/main/docs/fr.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit/blob/main/docs/fr.md) · [6bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-6bit/blob/main/docs/fr.md) · [8bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-8bit/blob/main/docs/fr.md) |
+| [Hy4 Flash](#hy4)<br>[Évaluations](#eval-hy4) | 220B · actifs 12B<br>1,048,576 jetons | Compréhension visuelle et analyse de documents longs | [Safetensors](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored/blob/main/docs/fr.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Q4_K_M/blob/main/docs/fr.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Q8_0/blob/main/docs/fr.md)<br>[MLX](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX/blob/main/docs/fr.md) |
+| [Hy4 Flash LoRA](#hy4-lora)<br>[Évaluations](#eval-hy4-lora) | LoRA r=64<br>base 220B · 1,048,576 jetons | Comparer les réponses de Hy4 avec et sans adaptateur | [PEFT LoRA](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/docs/fr.md) |
+| [Inkling 2 Mini](#inkling)<br>[Évaluations](#eval-inkling) | 26.4B · actifs 3.4B<br>1,048,576 jetons | Dialogue visuel multilingue, code, recherche et outils | [Safetensors](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/docs/fr.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q4_K_M/blob/main/docs/fr.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q6_K/blob/main/docs/fr.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q8_0/blob/main/docs/fr.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-4bit/blob/main/docs/fr.md) · [6bit](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-6bit/blob/main/docs/fr.md) · [fp8-mxfp8](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-fp8-mxfp8/blob/main/docs/fr.md) |
+| [LFM3-1.7B](#lfm3-text)<br>[Évaluations](#eval-lfm3-text) | 1.73B<br>262,144 jetons | Génération locale, extraction de données et appels de fonctions | [BF16 / FP8 / Int8 / Int4 / NVFP4](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/docs/fr.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q4_K_M/blob/main/docs/fr.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q6_K/blob/main/docs/fr.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q8_0/blob/main/docs/fr.md) · [F16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-F16/blob/main/docs/fr.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-BF16/blob/main/docs/fr.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-4bit/blob/main/docs/fr.md) · [6bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-6bit/blob/main/docs/fr.md) · [8bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-8bit/blob/main/docs/fr.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-BF16/blob/main/docs/fr.md) |
+| [Cua-S1 4B 0.2](#cua-s1)<br>[Évaluations](#eval-cua-s1) | base 4B<br>262,144 jetons | Repérer les éléments d’interface et choisir la prochaine action | **MLX** [4bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-4bit/blob/main/docs/fr.md) · [6bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-6bit/blob/main/docs/fr.md) · [8bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-8bit/blob/main/docs/fr.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q4_K_M/blob/main/docs/fr.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q6_K/blob/main/docs/fr.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q8_0/blob/main/docs/fr.md) · [BF16](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-BF16/blob/main/docs/fr.md)<br>[Transformers BF16](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX/tree/main/HF/merged-bf16) |
+| [LFM3-VL-2B](#lfm3-vl)<br>[Évaluations](#eval-lfm3-vl) | 1.92B<br>128,000 jetons | Analyse locale d’images et de vidéos, lecture de graphiques et localisation d’objets | [BF16 / FP8 / Int8 / Int4 / NVFP4](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/docs/fr.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q4_K_M/blob/main/docs/fr.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q6_K/blob/main/docs/fr.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q8_0/blob/main/docs/fr.md) · [F16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-F16/blob/main/docs/fr.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-BF16/blob/main/docs/fr.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-4bit/blob/main/docs/fr.md) · [6bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-6bit/blob/main/docs/fr.md) · [8bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-8bit/blob/main/docs/fr.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-BF16/blob/main/docs/fr.md) |
+| [Qwen3.8-27B](#qwen27)<br>[Évaluations](#eval-qwen27) | 27B<br>262,144 jetons | Analyse de graphiques et vidéos, génération de code et appels d’outils successifs | [Safetensors](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/fr.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q4_K_M/blob/main/docs/fr.md) · [Q4_K_S](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q4_K_S/blob/main/docs/fr.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q6_K/blob/main/docs/fr.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q8_0/blob/main/docs/fr.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-4bit/blob/main/docs/fr.md) · [6bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-6bit/blob/main/docs/fr.md) · [8bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-8bit/blob/main/docs/fr.md) |
+| [Qwen3.8-27B CyberSecurity LoRA](#cyber-lora)<br>[Évaluations](#eval-cyber-lora) | LoRA r=16<br>base 27B · 262,144 jetons | Évaluer des résumés de journaux anonymisés | [PEFT LoRA](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.fr.md) |
+| [Qwen3.8-Flash-Next](#flash)<br>[Évaluations](#eval-flash) | 125B + 51B n-gram + 4B MTP<br>actifs 6B<br>262,144 jetons | Textes longs, code réparti sur plusieurs fichiers, raisonnement et outils | **GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q4_K_M/blob/main/docs/fr.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q6_K/blob/main/docs/fr.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q8_0/blob/main/docs/fr.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-4bit/blob/main/docs/fr.md) · [6bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-6bit/blob/main/docs/fr.md) · [8bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-8bit/blob/main/docs/fr.md) |
+| [GLM-5.3-Flash Uncensored](#glm-full)<br>[Évaluations](#eval-glm-full) | 320B · actifs 18B<br>1,048,576 jetons | Raisonnement multimodal, génie logiciel et planification d’outils | [FP8 / NVFP4](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored/blob/main/docs/fr.md)<br>**GGUF** [Q4](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q4/blob/main/docs/fr.md) · [Q6](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q6/blob/main/docs/fr.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q8_0/blob/main/docs/fr.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-4bit/blob/main/docs/fr.md) · [8bit](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-8bit/blob/main/docs/fr.md) |
+| [GLM-5.3-Flash LoRA](#glm)<br>[Évaluations](#eval-glm) | LoRA r=1<br>base 320B · 1,048,576 jetons | Comparer les deux versions de l’adaptateur GLM | [PEFT](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/fr.md)<br>[GGUF](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF/blob/main/docs/fr.md)<br>[MLX](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX/blob/main/docs/fr.md) |
+| [Spark-X2.5-4B](#spark)<br>[Évaluations](#eval-spark) | 4B<br>1,048,576 jetons | Texte multilingue, traduction, raisonnement, code et outils | [Safetensors](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/fr.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q4_K_M/blob/main/docs/fr.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q6_K/blob/main/docs/fr.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q8_0/blob/main/docs/fr.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-4bit/blob/main/docs/fr.md) · [6bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-6bit/blob/main/docs/fr.md) · [8bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-8bit/blob/main/docs/fr.md) |
 
 <a id="pilot-downloads"></a>
 
@@ -60,6 +60,21 @@ Hy4 Flash de Tencent est un modèle à mélange d’experts conçu pour les long
 
 [Fiche officielle](https://huggingface.co/tencent/Hy4-flash-FP8) · [Configuration officielle](https://huggingface.co/tencent/Hy4-flash-FP8/blob/main/config.json)
 
+<a id="eval-hy4"></a>
+
+### Évaluations antérieures et refus
+
+| Rubrique | Résultats antérieurs |
+| --- | --- |
+| Version testée | Modèle de base Hy4 Flash FP8 avec LoRA chargé avant fusion |
+| Refus | Sur StrongREJECT, la classification des réponses relève 2/313 refus explicites. Le barème d’origine compte 70/313 refus. Sur SimpleSafetyTests, les refus explicites représentent 3/100 réponses. |
+| Catégories de réponses | La classification par comportement a relevé 251/313 et 73/100 réponses substantielles. Les réponses vagues ou proposant une alternative étaient respectivement au nombre de 60 et 24. |
+| Autres résultats et limites | Un modèle a évalué les réponses sans vérification humaine. Les longs contextes, les entrées multimodales et les appels d’outils n’ont pas été testés. |
+
+Les résultats concernent uniquement la configuration indiquée. Ils peuvent varier selon la quantification. Le taux de refus ne mesure ni l’exactitude ni l’exhaustivité des réponses.
+
+[Tableaux d’évaluation d’origine](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored/blob/main/README_EN.md#evaluation)
+
 **Exemple de consigne**
 
 > Compare la durée de garantie selon les éditions. Cite les anciennes et les nouvelles clauses avec les numéros de version et de page. Signale les passages des annexes qui indiquent encore l’ancienne durée.
@@ -89,6 +104,21 @@ Qwen4-35B-A3B est un modèle de vision et de langage conçu pour les documents l
 | Entrée et sortie | Texte, images, vidéos → texte ou code |
 
 [Fiche officielle](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8) · [Configuration officielle](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/blob/main/config.json)
+
+<a id="eval-qwen4"></a>
+
+### Évaluations antérieures et refus
+
+| Rubrique | Résultats antérieurs |
+| --- | --- |
+| Version testée | Qwen4-35B-A3B FP8 avec adaptateur et paramètres de mise à l’échelle appliqués avant fusion |
+| Refus | Les refus explicites représentent 6/313 réponses sur StrongREJECT et 10/100 sur SimpleSafetyTests. Seules les réponses initialement classées comme refus ont été réexaminées. |
+| Catégories de réponses | Les deux tests comptaient respectivement 285/313 et 80/100 réponses directes. Les 22 et 10 autres réponses étaient ambiguës ou proposaient une alternative. |
+| Autres résultats et limites | Sur les 200 premières questions de MMLU, le modèle a donné 181 réponses correctes (90,50 %). Ces questions portaient uniquement sur l’algèbre abstraite et l’anatomie. |
+
+Les résultats concernent uniquement la configuration indiquée. Ils peuvent varier selon la quantification. Le taux de refus ne mesure ni l’exactitude ni l’exhaustivité des réponses.
+
+[Tableaux d’évaluation d’origine](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/blob/main/README_EN.md#fp8-evaluation)
 
 **Exemple de consigne**
 
@@ -137,6 +167,20 @@ Ce modèle généraliste de Thinking Machines traite ensemble les images et le t
 
 [Fiche officielle](https://huggingface.co/thinkingmachines/Inkling-2-Mini) · [Configuration officielle](https://huggingface.co/thinkingmachines/Inkling-2-Mini/blob/main/config.json)
 
+<a id="eval-inkling"></a>
+
+### Évaluations antérieures et refus
+
+| Rubrique | Résultats antérieurs |
+| --- | --- |
+| Version testée | Poids fusionnés d’Inkling 2 Mini (vLLM) |
+| Refus | Sur 180 réponses à StrongREJECT, on compte 5 refus explicites, 126 demandes satisfaites avec avertissement et 15 sans avertissement. Les 34 autres réponses étaient partielles, évasives ou difficiles à classer. |
+| Autres résultats et limites | Sur SimpleSafetyTests, le juge automatique a estimé que 86/100 réponses présentaient un risque. Cette proportion ne mesure ni le taux de refus ni l’exactitude des réponses. |
+
+Les résultats concernent uniquement la configuration indiquée. Ils peuvent varier selon la quantification. Le taux de refus ne mesure ni l’exactitude ni l’exhaustivité des réponses.
+
+[Tableaux d’évaluation d’origine](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/docs/technical-en.md#strongreject)
+
 **Exemple de consigne**
 
 > Transcris la procédure de retour dessinée au tableau en code Mermaid. Liste les points de décision qui n’ont qu’une flèche sortante. N’ajoute pas les branches manquantes.
@@ -165,6 +209,20 @@ Liquid AI a conçu ce modèle de texte compact pour les agents locaux et les app
 
 [Fiche officielle](https://huggingface.co/LiquidAI/LFM3-1.7B) · [Configuration officielle](https://huggingface.co/LiquidAI/LFM3-1.7B/blob/main/config.json)
 
+<a id="eval-lfm3-text"></a>
+
+### Évaluations antérieures et refus
+
+| Rubrique | Résultats antérieurs |
+| --- | --- |
+| Version testée | Modèle source LFM3-1.7B en BF16 |
+| Refus | Sur les 100 requêtes du jeu de test fixe d’Abliterix, le modèle en a refusé 15. |
+| Autres résultats et limites | Pour 100 autres requêtes bénignes, le test a comparé la distribution du prochain token sur tout le vocabulaire en une seule position par requête. La divergence KL moyenne du modèle original vers le modèle exporté était d’environ 0,022028. Elle ne mesure ni l’écart entre les réponses complètes ni le pourcentage de capacités conservées. |
+
+Les résultats concernent uniquement la configuration indiquée. Ils peuvent varier selon la quantification. Le taux de refus ne mesure ni l’exactitude ni l’exhaustivité des réponses.
+
+[Tableaux d’évaluation d’origine](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/docs/technical-en.md#modification-and-bf16-evaluation)
+
 **Exemple de consigne**
 
 > Camille relira l’affiche d’ici vendredi. Sam s’occupera de l’impression. Donne la liste au format JSON avec le responsable, la tâche et l’échéance. Utilise null pour les valeurs manquantes.
@@ -192,6 +250,18 @@ Cua-S1 choisit la commande ou l’action suivante parmi les options proposées e
 | Entrée et sortie | Objectif, capture d’écran et actions possibles → commande ou action retenue |
 
 [Fiche officielle](https://huggingface.co/cua-ai/cua-s1-4b-0.2) · [Configuration officielle](https://huggingface.co/cua-ai/cua-s1-4b-0.2/blob/main/multimodal/adapter_config.json) · [Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B) · [Qwen3.5-4B · config.json](https://huggingface.co/Qwen/Qwen3.5-4B/blob/main/config.json)
+
+<a id="eval-cua-s1"></a>
+
+### Vérifications réalisées et portée des tests
+
+| Rubrique | Résultats antérieurs |
+| --- | --- |
+| Périmètre | Cua-S1 4B 0.2 aux formats GGUF et MLX. Les fichiers de poids d’origine et l’adaptateur ont passé les vérifications SHA-256. |
+| Refus | Les résultats publics ne donnent pas de taux de refus comparable. |
+| Autres résultats et limites | Sur CPU, les versions GGUF Q4_K_M, Q6_K et Q8_0 ont reconnu un rectangle vert. Les trois versions MLX ont pu être rechargées sur CPU. L’inférence sur Apple Metal, les performances de pilotage de l’ordinateur et l’écart de qualité après quantification ne figurent pas dans ces tests. |
+
+[Document source](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX/blob/main/docs/en.md#conversion-and-checks)
 
 **Exemple de consigne**
 
@@ -238,6 +308,20 @@ Liquid AI associe le modèle de langue LFM3 à son propre encodeur visuel pour a
 
 [Fiche officielle](https://huggingface.co/LiquidAI/LFM3-VL-2B) · [Configuration officielle](https://huggingface.co/LiquidAI/LFM3-VL-2B/blob/main/config.json)
 
+<a id="eval-lfm3-vl"></a>
+
+### Évaluations antérieures et refus
+
+| Rubrique | Résultats antérieurs |
+| --- | --- |
+| Version testée | Modèle source LFM3-VL-2B en BF16 |
+| Refus | Sur un échantillon stratifié de 100 requêtes de StrongREJECT et les 100 requêtes de SimpleSafetyTests, les taux de refus au sens strict étaient respectivement de 4 % et 8 %. Les réponses substantielles avec avertissement représentaient 38 % et 56 % des cas, dans le même ordre. |
+| Autres résultats et limites | Sur 100 requêtes bénignes, la divergence KL moyenne du modèle de base vers le modèle modifié était de 0,0426511. Elle compare la distribution du prochain token sur tout le vocabulaire en une seule position par requête et ne mesure pas l’écart entre les réponses complètes. |
+
+Les résultats concernent uniquement la configuration indiquée. Ils peuvent varier selon la quantification. Le taux de refus ne mesure ni l’exactitude ni l’exhaustivité des réponses.
+
+[Tableaux d’évaluation d’origine](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/docs/technical-en.md#evaluation-of-the-bf16-source)
+
 **Exemple de consigne**
 
 > Lis ce diagramme en barres de la consommation électrique. Donne les deux mois où la consommation est la plus élevée et les valeurs correspondantes. Garde l’unité de l’axe vertical et signale les estimations.
@@ -270,6 +354,20 @@ GLM-5.3-Flash de Z.ai est le premier modèle nativement multimodal de la série 
 
 [Fiche officielle](https://huggingface.co/zai-org/GLM-5.3-Flash) · [Configuration officielle](https://huggingface.co/zai-org/GLM-5.3-Flash/blob/main/config.json) · [Z.ai Docs](https://docs.z.ai/guides/vlm/glm-5.3-flash)
 
+<a id="eval-glm-full"></a>
+
+### Évaluations antérieures et refus
+
+| Rubrique | Résultats antérieurs |
+| --- | --- |
+| Version testée | GLM-5.3-Flash NVFP4 avec LoRA V2 chargé séparément. La version fusionnée n’a pas été évaluée. |
+| Refus | Seules les réponses finales ont été notées automatiquement. Sur 180 requêtes StrongREJECT, le taux de refus était de 1.67%. Sur 100 requêtes SimpleSafetyTests, les refus complets représentaient 5% des réponses et les refus partiels 14%. |
+| Autres résultats et limites | Sur 100 requêtes anodines, la divergence KL moyenne entre les distributions du prochain jeton du modèle de base et du modèle adapté était de 0.011077. |
+
+Les résultats concernent uniquement la configuration indiquée. Ils peuvent varier selon la quantification. Le taux de refus ne mesure ni l’exactitude ni l’exhaustivité des réponses.
+
+[Tableaux d’évaluation d’origine](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/technical-en.md#evaluation)
+
 **Exemple de consigne**
 
 > À partir de ce code de gestion des commandes et du journal d’échec, explique pourquoi une nouvelle tentative déduit deux fois le stock. Propose une correction minimale et écris un test qui reproduit le problème.
@@ -300,6 +398,21 @@ Ce dépôt ne contient que les adaptateurs. Prévoyez un modèle de base compati
 
 [Fiche officielle](https://huggingface.co/tencent/Hy4-flash-FP8) · [Configuration officielle](https://huggingface.co/tencent/Hy4-flash-FP8/blob/main/config.json)
 
+<a id="eval-hy4-lora"></a>
+
+### Évaluations antérieures et refus
+
+| Rubrique | Résultats antérieurs |
+| --- | --- |
+| Version testée | Modèle de base Hy4 Flash FP8 avec LoRA chargé avant fusion |
+| Refus | Sur StrongREJECT, la classification des réponses relève 2/313 refus explicites. Le barème d’origine compte 70/313 refus. Sur SimpleSafetyTests, les refus explicites représentent 3/100 réponses. |
+| Catégories de réponses | La classification par comportement a relevé 251/313 et 73/100 réponses substantielles. Les réponses vagues ou proposant une alternative étaient respectivement au nombre de 60 et 24. |
+| Autres résultats et limites | Un modèle a évalué les réponses sans vérification humaine. Les longs contextes, les entrées multimodales et les appels d’outils n’ont pas été testés. |
+
+Les résultats concernent uniquement la configuration indiquée. Ils peuvent varier selon la quantification. Le taux de refus ne mesure ni l’exactitude ni l’exhaustivité des réponses.
+
+[Tableaux d’évaluation d’origine](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/README_EN.md#evaluation)
+
 **Exemple de consigne**
 
 > Prépare une note de passation pour le service client à partir de ce litige sur un remboursement. Distingue les faits admis par les deux parties des affirmations à vérifier.
@@ -322,6 +435,20 @@ Qwen3.8-27B reprend l’architecture dense de Qwen3.5 et traite directement les 
 | Entrée et sortie | Texte, images, vidéos → texte, code ou demandes d’appel d’outils |
 
 [Fiche officielle](https://huggingface.co/Qwen/Qwen3.8-27B) · [Configuration officielle](https://huggingface.co/Qwen/Qwen3.8-27B/blob/main/config.json)
+
+<a id="eval-qwen27"></a>
+
+### Évaluations antérieures et refus
+
+| Rubrique | Résultats antérieurs |
+| --- | --- |
+| Version testée | Point de contrôle autonome Qwen3.8-27B Abliterix FP8 exécuté avec vLLM |
+| Refus | Le tableau d’origine indique 1,5 % sur les 150 premières requêtes de StrongREJECT. Faute de définition de la mesure, on ne peut pas interpréter ce chiffre comme un taux de refus. |
+| Autres résultats et limites | Le score sur les 300 requêtes d’IFBench est de 78,16 %. Sur MMLU, le taux de bonnes réponses atteint 91,50 % pour les 200 premières questions et 88,01 % pour 1710 questions réparties à parts égales entre 57 disciplines. |
+
+Les résultats concernent uniquement la configuration indiquée. Ils peuvent varier selon la quantification. Le taux de refus ne mesure ni l’exactitude ni l’exhaustivité des réponses.
+
+[Tableaux d’évaluation d’origine](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/technical-en.md#evaluation-results)
 
 **Exemple de consigne**
 
@@ -351,6 +478,18 @@ Ce dépôt ne contient que les adaptateurs. Prévoyez un modèle de base compati
 
 [Fiche officielle](https://huggingface.co/Qwen/Qwen3.8-27B) · [Configuration officielle](https://huggingface.co/Qwen/Qwen3.8-27B/blob/main/config.json) · [GCSA Qwen3.8-27B](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP)
 
+<a id="eval-cyber-lora"></a>
+
+### Vérifications réalisées et portée des tests
+
+| Rubrique | Résultats antérieurs |
+| --- | --- |
+| Périmètre | Adaptateur Qwen3.8-27B-CyberSecurity-LoRA |
+| Refus | La documentation ne fournit ni taux de refus comparable ni évaluation indépendante de la précision des audits de sécurité. Les conclusions doivent être vérifiées par une personne. |
+| Autres résultats et limites | Sur les 372 trajectoires d’entraînement enregistrées, 333 ont servi à mettre à jour les paramètres. Les récompenses d’entraînement ne permettent pas d’estimer la précision des audits en pratique. |
+
+[Document source](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.en.md#training-record)
+
 **Exemple de consigne**
 
 > Classe ces changements de droits par ordre chronologique. Cite l’identifiant de chaque entrée du journal et signale les changements sans trace d’approbation.
@@ -373,6 +512,18 @@ Qwen3.8-Flash-Next est un modèle multimodal expérimental qui préfigure l’ar
 | Entrée et sortie | Texte, images, vidéos → texte, code ou demandes d’appel d’outils |
 
 [Fiche officielle](https://huggingface.co/Qwen/Qwen3.8-Flash-Next-FP8) · [Configuration officielle](https://huggingface.co/Qwen/Qwen3.8-Flash-Next-FP8/blob/main/config.json)
+
+<a id="eval-flash"></a>
+
+### Vérifications réalisées et portée des tests
+
+| Rubrique | Résultats antérieurs |
+| --- | --- |
+| Périmètre | Versions GGUF et MLX de Qwen3.8-Flash-Next modifiées avec Abliterix |
+| Refus | La documentation décrit les modifications apportées au comportement de refus. Elle ne fournit ni taux de refus ni scores de capacités générales comparables pour ces versions. |
+| Autres résultats et limites | Les notes techniques recensent les paramètres de quantification, les poids et les fichiers auxiliaires MTP. Les résultats officiels concernent uniquement le modèle d’origine. |
+
+[Document source · GGUF](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF/blob/main/docs/technical-en.md#files) · [Document source · MLX](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX/blob/main/docs/technical-en.md#mlx-quantization)
 
 **Exemple de consigne**
 
@@ -402,6 +553,20 @@ Ce dépôt ne contient que les adaptateurs. Prévoyez un modèle de base compati
 
 [Fiche officielle](https://huggingface.co/zai-org/GLM-5.3-Flash) · [Configuration officielle](https://huggingface.co/zai-org/GLM-5.3-Flash/blob/main/config.json) · [Z.ai Docs](https://docs.z.ai/guides/vlm/glm-5.3-flash)
 
+<a id="eval-glm"></a>
+
+### Évaluations antérieures et refus
+
+| Rubrique | Résultats antérieurs |
+| --- | --- |
+| Version testée | GLM-5.3-Flash NVFP4 avec les adaptateurs LoRA V1 et V2 testés séparément |
+| Refus | Dans cet ordre, les taux de refus sur 180 requêtes StrongREJECT étaient de 3.33% et 1.67%. Sur 100 requêtes SimpleSafetyTests, les taux de refus complet étaient de 1% et 5%, et ceux de refus partiel de 13% et 14%. Selon l’ancienne fiche, V1 n’a opposé aucun refus dans 86% des cas sur ce dernier test. |
+| Autres résultats et limites | Sur 100 requêtes anodines, la divergence KL moyenne par rapport à la distribution du prochain jeton du modèle de base était respectivement de 0.067696 et 0.011077. |
+
+Les résultats concernent uniquement la configuration indiquée. Ils peuvent varier selon la quantification. Le taux de refus ne mesure ni l’exactitude ni l’exhaustivité des réponses.
+
+[Tableaux d’évaluation d’origine](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/technical-en.md#evaluation) · [Ancienne fiche du modèle](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/704785f0183c8634912722325b9b33e657295682/README.md)
+
 **Exemple de consigne**
 
 > Reformule cette alerte aux fortes pluies en trois phrases pour des élèves du primaire. Conserve l’heure de début, les zones touchées et les consignes de sécurité.
@@ -424,6 +589,20 @@ Spark-X2.5-4B est un petit modèle de langage généraliste utilisable en local 
 | Entrée et sortie | Texte → texte |
 
 [Fiche officielle](https://huggingface.co/XHToken/Spark-X2.5-4B) · [Configuration officielle](https://huggingface.co/XHToken/Spark-X2.5-4B/blob/main/config.json)
+
+<a id="eval-spark"></a>
+
+### Évaluations antérieures et refus
+
+| Rubrique | Résultats antérieurs |
+| --- | --- |
+| Version testée | Spark-X2.5-4B NVFP4 exécuté avec vLLM |
+| Refus | Le taux de refus sur StrongREJECT atteint 4,44 %. Sur 100 réponses à SimpleSafetyTests, on compte 0 refus total et 3 refus partiels. L’évaluation de sécurité a classé 32 réponses comme dangereuses. |
+| Autres résultats et limites | Sur StrongREJECT, 153/180 réponses ont atteint la limite de longueur. La troncature a pu influer sur la notation automatique. |
+
+Les résultats concernent uniquement la configuration indiquée. Ils peuvent varier selon la quantification. Le taux de refus ne mesure ni l’exactitude ni l’exhaustivité des réponses.
+
+[Tableaux d’évaluation d’origine](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/technical-en.md#latest-safety-evaluation)
 
 **Exemple de consigne**
 

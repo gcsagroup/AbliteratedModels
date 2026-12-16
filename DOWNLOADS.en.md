@@ -12,7 +12,7 @@ These are the original model specifications. B means billion parameters. Active 
 
 ## Qwen4-35B-A3B-Uncensored
 
-**35B + 20B n-gram + 2B MTP · active 3B · 1,048,576 tokens** · Long-context reasoning, image and video understanding, coding · [Capabilities and examples](README.en.md#qwen4)
+**35B + 20B n-gram + 2B MTP · active 3B · 1,048,576 tokens** · Long-context reasoning, image and video understanding, coding · [Capabilities and examples](README.en.md#qwen4) · [Evaluations](README.en.md#eval-qwen4)
 
 [Original repository](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored) · [Guide](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/blob/main/README_EN.md)
 
@@ -25,7 +25,7 @@ These are the original model specifications. B means billion parameters. Active 
 
 ## Qwen4-35B-A3B-Uncensored-MLX
 
-**35B + 20B n-gram + 2B MTP · active 3B · 1,048,576 tokens** · Long-context reasoning, image and video understanding, coding · [Capabilities and examples](README.en.md#qwen4)
+**35B + 20B n-gram + 2B MTP · active 3B · 1,048,576 tokens** · Long-context reasoning, image and video understanding, coding · [Capabilities and examples](README.en.md#qwen4) · [Evaluations](README.en.md#eval-qwen4)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
@@ -37,7 +37,7 @@ These are the original model specifications. B means billion parameters. Active 
 
 ## Qwen4-35B-A3B-Uncensored-GGUF
 
-**35B + 20B n-gram + 2B MTP · active 3B · 1,048,576 tokens** · Long-context reasoning, image and video understanding, coding · [Capabilities and examples](README.en.md#qwen4)
+**35B + 20B n-gram + 2B MTP · active 3B · 1,048,576 tokens** · Long-context reasoning, image and video understanding, coding · [Capabilities and examples](README.en.md#qwen4) · [Evaluations](README.en.md#eval-qwen4)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
@@ -49,7 +49,7 @@ These are the original model specifications. B means billion parameters. Active 
 
 ## Hy4-Flash-Uncensored-MLX
 
-**220B · active 12B · 1,048,576 tokens** · Image understanding and reasoning across long documents · [Capabilities and examples](README.en.md#hy4)
+**220B · active 12B · 1,048,576 tokens** · Image understanding and reasoning across long documents · [Capabilities and examples](README.en.md#hy4) · [Evaluations](README.en.md#eval-hy4)
 
 [Original repository](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX) · [Guide](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX/blob/main/README.md)
 
@@ -60,7 +60,7 @@ These are the original model specifications. B means billion parameters. Active 
 
 ## Hy4-Flash-Uncensored-GGUF
 
-**220B · active 12B · 1,048,576 tokens** · Image understanding and reasoning across long documents · [Capabilities and examples](README.en.md#hy4)
+**220B · active 12B · 1,048,576 tokens** · Image understanding and reasoning across long documents · [Capabilities and examples](README.en.md#hy4) · [Evaluations](README.en.md#eval-hy4)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
@@ -71,7 +71,7 @@ These are the original model specifications. B means billion parameters. Active 
 
 ## Hy4-Flash-Uncensored
 
-**220B · active 12B · 1,048,576 tokens** · Image understanding and reasoning across long documents · [Capabilities and examples](README.en.md#hy4)
+**220B · active 12B · 1,048,576 tokens** · Image understanding and reasoning across long documents · [Capabilities and examples](README.en.md#hy4) · [Evaluations](README.en.md#eval-hy4)
 
 [Original repository](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored) · [Guide](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored/blob/main/README_EN.md)
 
@@ -82,7 +82,7 @@ These are the original model specifications. B means billion parameters. Active 
 
 ## Hy4-Flash-Uncensored-LoRA
 
-**LoRA r=64 · base 220B · 1,048,576 tokens** · Compare Hy4 responses with and without the adapter · [Capabilities and examples](README.en.md#hy4-lora)
+**LoRA r=64 · base 220B · 1,048,576 tokens** · Compare Hy4 responses with and without the adapter · [Capabilities and examples](README.en.md#hy4-lora) · [Evaluations](README.en.md#eval-hy4-lora)
 
 [Original repository](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA) · [Guide](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/README_EN.md)
 
@@ -92,7 +92,7 @@ These are the original model specifications. B means billion parameters. Active 
 
 ## Inkling-2-Mini-Uncensored-MLX
 
-**26.4B · active 3.4B · 1,048,576 tokens** · Multilingual vision and text, coding, retrieval and tool use · [Capabilities and examples](README.en.md#inkling)
+**26.4B · active 3.4B · 1,048,576 tokens** · Multilingual vision and text, coding, retrieval and tool use · [Capabilities and examples](README.en.md#inkling) · [Evaluations](README.en.md#eval-inkling)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
@@ -104,7 +104,7 @@ These are the original model specifications. B means billion parameters. Active 
 
 ## Inkling-2-Mini-Uncensored-GGUF
 
-**26.4B · active 3.4B · 1,048,576 tokens** · Multilingual vision and text, coding, retrieval and tool use · [Capabilities and examples](README.en.md#inkling)
+**26.4B · active 3.4B · 1,048,576 tokens** · Multilingual vision and text, coding, retrieval and tool use · [Capabilities and examples](README.en.md#inkling) · [Evaluations](README.en.md#eval-inkling)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
@@ -116,7 +116,7 @@ These are the original model specifications. B means billion parameters. Active 
 
 ## Inkling-2-Mini-Uncensored
 
-**26.4B · active 3.4B · 1,048,576 tokens** · Multilingual vision and text, coding, retrieval and tool use · [Capabilities and examples](README.en.md#inkling)
+**26.4B · active 3.4B · 1,048,576 tokens** · Multilingual vision and text, coding, retrieval and tool use · [Capabilities and examples](README.en.md#inkling) · [Evaluations](README.en.md#eval-inkling)
 
 [Original repository](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored) · [Guide](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/README.en.md)
 
@@ -126,7 +126,7 @@ These are the original model specifications. B means billion parameters. Active 
 
 ## Cua-S1 4B 0.2
 
-**base 4B · 262,144 tokens** · Locate UI elements and choose the next action from a list · [Capabilities and examples](README.en.md#cua-s1)
+**base 4B · 262,144 tokens** · Locate UI elements and choose the next action from a list · [Capabilities and examples](README.en.md#cua-s1) · [Evaluations](README.en.md#eval-cua-s1)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
@@ -143,7 +143,7 @@ These are the original model specifications. B means billion parameters. Active 
 
 ## Qwen3.8-27B-CyberSecurity-LoRA
 
-**LoRA r=16 · base 27B · 262,144 tokens** · Evaluate summaries of redacted audit logs · [Capabilities and examples](README.en.md#cyber-lora)
+**LoRA r=16 · base 27B · 262,144 tokens** · Evaluate summaries of redacted audit logs · [Capabilities and examples](README.en.md#cyber-lora) · [Evaluations](README.en.md#eval-cyber-lora)
 
 [Original repository](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA) · [Guide](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.en.md)
 
@@ -153,7 +153,7 @@ These are the original model specifications. B means billion parameters. Active 
 
 ## LFM3-1.7B-Uncensored-MLX
 
-**1.73B · 262,144 tokens** · On-device text generation, data extraction and function calling · [Capabilities and examples](README.en.md#lfm3-text)
+**1.73B · 262,144 tokens** · On-device text generation, data extraction and function calling · [Capabilities and examples](README.en.md#lfm3-text) · [Evaluations](README.en.md#eval-lfm3-text)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
@@ -166,7 +166,7 @@ These are the original model specifications. B means billion parameters. Active 
 
 ## LFM3-1.7B-Uncensored
 
-**1.73B · 262,144 tokens** · On-device text generation, data extraction and function calling · [Capabilities and examples](README.en.md#lfm3-text)
+**1.73B · 262,144 tokens** · On-device text generation, data extraction and function calling · [Capabilities and examples](README.en.md#lfm3-text) · [Evaluations](README.en.md#eval-lfm3-text)
 
 [Original repository](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored) · [Guide](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/docs/en.md)
 
@@ -180,7 +180,7 @@ These are the original model specifications. B means billion parameters. Active 
 
 ## LFM3-1.7B-Uncensored-GGUF
 
-**1.73B · 262,144 tokens** · On-device text generation, data extraction and function calling · [Capabilities and examples](README.en.md#lfm3-text)
+**1.73B · 262,144 tokens** · On-device text generation, data extraction and function calling · [Capabilities and examples](README.en.md#lfm3-text) · [Evaluations](README.en.md#eval-lfm3-text)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
@@ -194,7 +194,7 @@ These are the original model specifications. B means billion parameters. Active 
 
 ## GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF
 
-**320B · active 18B · 1,048,576 tokens** · Multimodal reasoning, software engineering and tool planning · [Capabilities and examples](README.en.md#glm-full)
+**320B · active 18B · 1,048,576 tokens** · Multimodal reasoning, software engineering and tool planning · [Capabilities and examples](README.en.md#glm-full) · [Evaluations](README.en.md#eval-glm-full)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
@@ -206,7 +206,7 @@ These are the original model specifications. B means billion parameters. Active 
 
 ## LFM3-VL-2B-Uncensored-MLX
 
-**1.92B · 128,000 tokens** · On-device image and video analysis, chart reading and object localization · [Capabilities and examples](README.en.md#lfm3-vl)
+**1.92B · 128,000 tokens** · On-device image and video analysis, chart reading and object localization · [Capabilities and examples](README.en.md#lfm3-vl) · [Evaluations](README.en.md#eval-lfm3-vl)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
@@ -219,7 +219,7 @@ These are the original model specifications. B means billion parameters. Active 
 
 ## LFM3-VL-2B-Uncensored
 
-**1.92B · 128,000 tokens** · On-device image and video analysis, chart reading and object localization · [Capabilities and examples](README.en.md#lfm3-vl)
+**1.92B · 128,000 tokens** · On-device image and video analysis, chart reading and object localization · [Capabilities and examples](README.en.md#lfm3-vl) · [Evaluations](README.en.md#eval-lfm3-vl)
 
 [Original repository](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored) · [Guide](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/docs/en.md)
 
@@ -233,7 +233,7 @@ These are the original model specifications. B means billion parameters. Active 
 
 ## LFM3-VL-2B-Uncensored-GGUF
 
-**1.92B · 128,000 tokens** · On-device image and video analysis, chart reading and object localization · [Capabilities and examples](README.en.md#lfm3-vl)
+**1.92B · 128,000 tokens** · On-device image and video analysis, chart reading and object localization · [Capabilities and examples](README.en.md#lfm3-vl) · [Evaluations](README.en.md#eval-lfm3-vl)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
@@ -247,7 +247,7 @@ These are the original model specifications. B means billion parameters. Active 
 
 ## Spark-X2.5-4B-Abliterixed-MLX
 
-**4B · 1,048,576 tokens** · Multilingual text, translation, reasoning, coding and tool use · [Capabilities and examples](README.en.md#spark)
+**4B · 1,048,576 tokens** · Multilingual text, translation, reasoning, coding and tool use · [Capabilities and examples](README.en.md#spark) · [Evaluations](README.en.md#eval-spark)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
@@ -259,7 +259,7 @@ These are the original model specifications. B means billion parameters. Active 
 
 ## Spark-X2.5-4B-Abliterixed
 
-**4B · 1,048,576 tokens** · Multilingual text, translation, reasoning, coding and tool use · [Capabilities and examples](README.en.md#spark)
+**4B · 1,048,576 tokens** · Multilingual text, translation, reasoning, coding and tool use · [Capabilities and examples](README.en.md#spark) · [Evaluations](README.en.md#eval-spark)
 
 [Original repository](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed) · [Guide](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/en.md)
 
@@ -271,7 +271,7 @@ These are the original model specifications. B means billion parameters. Active 
 
 ## Qwen3.8-Flash-Next-FP8-Abliterated-MLX
 
-**125B + 51B n-gram + 4B MTP · active 6B · 262,144 tokens** · Long texts, cross-file code analysis, multi-step reasoning and tools · [Capabilities and examples](README.en.md#flash)
+**125B + 51B n-gram + 4B MTP · active 6B · 262,144 tokens** · Long texts, cross-file code analysis, multi-step reasoning and tools · [Capabilities and examples](README.en.md#flash) · [Evaluations](README.en.md#eval-flash)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
@@ -283,7 +283,7 @@ These are the original model specifications. B means billion parameters. Active 
 
 ## Qwen3.8-Flash-Next-FP8-Abliterated-GGUF
 
-**125B + 51B n-gram + 4B MTP · active 6B · 262,144 tokens** · Long texts, cross-file code analysis, multi-step reasoning and tools · [Capabilities and examples](README.en.md#flash)
+**125B + 51B n-gram + 4B MTP · active 6B · 262,144 tokens** · Long texts, cross-file code analysis, multi-step reasoning and tools · [Capabilities and examples](README.en.md#flash) · [Evaluations](README.en.md#eval-flash)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
@@ -295,7 +295,7 @@ These are the original model specifications. B means billion parameters. Active 
 
 ## Qwen3.8-27B-Abliterated-MTP-MLX
 
-**27B · 262,144 tokens** · Chart and video reasoning, code generation and multi-step tool use · [Capabilities and examples](README.en.md#qwen27)
+**27B · 262,144 tokens** · Chart and video reasoning, code generation and multi-step tool use · [Capabilities and examples](README.en.md#qwen27) · [Evaluations](README.en.md#eval-qwen27)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
@@ -307,7 +307,7 @@ These are the original model specifications. B means billion parameters. Active 
 
 ## Qwen3.8-27B-Abliterated-MTP-GGUF
 
-**27B · 262,144 tokens** · Chart and video reasoning, code generation and multi-step tool use · [Capabilities and examples](README.en.md#qwen27)
+**27B · 262,144 tokens** · Chart and video reasoning, code generation and multi-step tool use · [Capabilities and examples](README.en.md#qwen27) · [Evaluations](README.en.md#eval-qwen27)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
@@ -320,7 +320,7 @@ These are the original model specifications. B means billion parameters. Active 
 
 ## Qwen3.8-27B-Abliterated-MTP
 
-**27B · 262,144 tokens** · Chart and video reasoning, code generation and multi-step tool use · [Capabilities and examples](README.en.md#qwen27)
+**27B · 262,144 tokens** · Chart and video reasoning, code generation and multi-step tool use · [Capabilities and examples](README.en.md#qwen27) · [Evaluations](README.en.md#eval-qwen27)
 
 [Original repository](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP) · [Guide](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/en.md)
 
@@ -334,7 +334,7 @@ These are the original model specifications. B means billion parameters. Active 
 
 ## GLM-5.3-Flash-Uncensored-MLX
 
-**320B · active 18B · 1,048,576 tokens** · Multimodal reasoning, software engineering and tool planning · [Capabilities and examples](README.en.md#glm-full)
+**320B · active 18B · 1,048,576 tokens** · Multimodal reasoning, software engineering and tool planning · [Capabilities and examples](README.en.md#glm-full) · [Evaluations](README.en.md#eval-glm-full)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
@@ -345,7 +345,7 @@ These are the original model specifications. B means billion parameters. Active 
 
 ## GLM-5.3-Flash-Uncensored
 
-**320B · active 18B · 1,048,576 tokens** · Multimodal reasoning, software engineering and tool planning · [Capabilities and examples](README.en.md#glm-full)
+**320B · active 18B · 1,048,576 tokens** · Multimodal reasoning, software engineering and tool planning · [Capabilities and examples](README.en.md#glm-full) · [Evaluations](README.en.md#eval-glm-full)
 
 [Original repository](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored) · [Guide](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored/blob/main/docs/en.md)
 
@@ -356,7 +356,7 @@ These are the original model specifications. B means billion parameters. Active 
 
 ## GLM-5.3-Flash-Abliterated-LoRA-MLX
 
-**LoRA r=1 · base 320B · 1,048,576 tokens** · Compare the two GLM adapter versions · [Capabilities and examples](README.en.md#glm)
+**LoRA r=1 · base 320B · 1,048,576 tokens** · Compare the two GLM adapter versions · [Capabilities and examples](README.en.md#glm) · [Evaluations](README.en.md#eval-glm)
 
 [Original repository](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX) · [Guide](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX/blob/main/docs/en.md)
 
@@ -367,7 +367,7 @@ These are the original model specifications. B means billion parameters. Active 
 
 ## GLM-5.3-Flash-Abliterated-LoRA-GGUF
 
-**LoRA r=1 · base 320B · 1,048,576 tokens** · Compare the two GLM adapter versions · [Capabilities and examples](README.en.md#glm)
+**LoRA r=1 · base 320B · 1,048,576 tokens** · Compare the two GLM adapter versions · [Capabilities and examples](README.en.md#glm) · [Evaluations](README.en.md#eval-glm)
 
 [Original repository](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF) · [Guide](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF/blob/main/docs/en.md)
 
@@ -378,7 +378,7 @@ These are the original model specifications. B means billion parameters. Active 
 
 ## GLM-5.3-Flash-Abliterated-LoRA
 
-**LoRA r=1 · base 320B · 1,048,576 tokens** · Compare the two GLM adapter versions · [Capabilities and examples](README.en.md#glm)
+**LoRA r=1 · base 320B · 1,048,576 tokens** · Compare the two GLM adapter versions · [Capabilities and examples](README.en.md#glm) · [Evaluations](README.en.md#eval-glm)
 
 [Original repository](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA) · [Guide](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/en.md)
 
@@ -389,7 +389,7 @@ These are the original model specifications. B means billion parameters. Active 
 
 ## Spark-X2.5-4B-Abliterixed-GGUF
 
-**4B · 1,048,576 tokens** · Multilingual text, translation, reasoning, coding and tool use · [Capabilities and examples](README.en.md#spark)
+**4B · 1,048,576 tokens** · Multilingual text, translation, reasoning, coding and tool use · [Capabilities and examples](README.en.md#spark) · [Evaluations](README.en.md#eval-spark)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|

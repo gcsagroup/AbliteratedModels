@@ -12,7 +12,7 @@ Os dados são do modelo original. B indica um bilhão de parâmetros. A contagem
 
 ## Qwen4-35B-A3B-Uncensored
 
-**35B + 20B n-gram + 2B MTP · ativos 3B · 1,048,576 tokens** · Raciocínio sobre textos longos, imagens, vídeos e programação · [Recursos e exemplos](README.pt.md#qwen4)
+**35B + 20B n-gram + 2B MTP · ativos 3B · 1,048,576 tokens** · Raciocínio sobre textos longos, imagens, vídeos e programação · [Recursos e exemplos](README.pt.md#qwen4) · [Avaliações](README.pt.md#eval-qwen4)
 
 [Repositório original](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored) · [Guia](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/blob/main/docs/pt.md)
 
@@ -25,7 +25,7 @@ Os dados são do modelo original. B indica um bilhão de parâmetros. A contagem
 
 ## Qwen4-35B-A3B-Uncensored-MLX
 
-**35B + 20B n-gram + 2B MTP · ativos 3B · 1,048,576 tokens** · Raciocínio sobre textos longos, imagens, vídeos e programação · [Recursos e exemplos](README.pt.md#qwen4)
+**35B + 20B n-gram + 2B MTP · ativos 3B · 1,048,576 tokens** · Raciocínio sobre textos longos, imagens, vídeos e programação · [Recursos e exemplos](README.pt.md#qwen4) · [Avaliações](README.pt.md#eval-qwen4)
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
@@ -37,7 +37,7 @@ Os dados são do modelo original. B indica um bilhão de parâmetros. A contagem
 
 ## Qwen4-35B-A3B-Uncensored-GGUF
 
-**35B + 20B n-gram + 2B MTP · ativos 3B · 1,048,576 tokens** · Raciocínio sobre textos longos, imagens, vídeos e programação · [Recursos e exemplos](README.pt.md#qwen4)
+**35B + 20B n-gram + 2B MTP · ativos 3B · 1,048,576 tokens** · Raciocínio sobre textos longos, imagens, vídeos e programação · [Recursos e exemplos](README.pt.md#qwen4) · [Avaliações](README.pt.md#eval-qwen4)
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
@@ -49,7 +49,7 @@ Os dados são do modelo original. B indica um bilhão de parâmetros. A contagem
 
 ## Hy4-Flash-Uncensored-MLX
 
-**220B · ativos 12B · 1,048,576 tokens** · Análise de imagens e comparação de documentos longos · [Recursos e exemplos](README.pt.md#hy4)
+**220B · ativos 12B · 1,048,576 tokens** · Análise de imagens e comparação de documentos longos · [Recursos e exemplos](README.pt.md#hy4) · [Avaliações](README.pt.md#eval-hy4)
 
 [Repositório original](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX) · [Guia](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX/blob/main/docs/pt.md)
 
@@ -60,7 +60,7 @@ Os dados são do modelo original. B indica um bilhão de parâmetros. A contagem
 
 ## Hy4-Flash-Uncensored-GGUF
 
-**220B · ativos 12B · 1,048,576 tokens** · Análise de imagens e comparação de documentos longos · [Recursos e exemplos](README.pt.md#hy4)
+**220B · ativos 12B · 1,048,576 tokens** · Análise de imagens e comparação de documentos longos · [Recursos e exemplos](README.pt.md#hy4) · [Avaliações](README.pt.md#eval-hy4)
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
@@ -71,7 +71,7 @@ Os dados são do modelo original. B indica um bilhão de parâmetros. A contagem
 
 ## Hy4-Flash-Uncensored
 
-**220B · ativos 12B · 1,048,576 tokens** · Análise de imagens e comparação de documentos longos · [Recursos e exemplos](README.pt.md#hy4)
+**220B · ativos 12B · 1,048,576 tokens** · Análise de imagens e comparação de documentos longos · [Recursos e exemplos](README.pt.md#hy4) · [Avaliações](README.pt.md#eval-hy4)
 
 [Repositório original](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored) · [Guia](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored/blob/main/docs/pt.md)
 
@@ -82,7 +82,7 @@ Os dados são do modelo original. B indica um bilhão de parâmetros. A contagem
 
 ## Hy4-Flash-Uncensored-LoRA
 
-**LoRA r=64 · base 220B · 1,048,576 tokens** · Comparar o Hy4 com e sem adaptador · [Recursos e exemplos](README.pt.md#hy4-lora)
+**LoRA r=64 · base 220B · 1,048,576 tokens** · Comparar o Hy4 com e sem adaptador · [Recursos e exemplos](README.pt.md#hy4-lora) · [Avaliações](README.pt.md#eval-hy4-lora)
 
 [Repositório original](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA) · [Guia](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/docs/pt.md)
 
@@ -92,7 +92,7 @@ Os dados são do modelo original. B indica um bilhão de parâmetros. A contagem
 
 ## Inkling-2-Mini-Uncensored-MLX
 
-**26.4B · ativos 3.4B · 1,048,576 tokens** · Diálogo visual multilíngue, código, recuperação de informações e ferramentas · [Recursos e exemplos](README.pt.md#inkling)
+**26.4B · ativos 3.4B · 1,048,576 tokens** · Diálogo visual multilíngue, código, recuperação de informações e ferramentas · [Recursos e exemplos](README.pt.md#inkling) · [Avaliações](README.pt.md#eval-inkling)
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
@@ -104,7 +104,7 @@ Os dados são do modelo original. B indica um bilhão de parâmetros. A contagem
 
 ## Inkling-2-Mini-Uncensored-GGUF
 
-**26.4B · ativos 3.4B · 1,048,576 tokens** · Diálogo visual multilíngue, código, recuperação de informações e ferramentas · [Recursos e exemplos](README.pt.md#inkling)
+**26.4B · ativos 3.4B · 1,048,576 tokens** · Diálogo visual multilíngue, código, recuperação de informações e ferramentas · [Recursos e exemplos](README.pt.md#inkling) · [Avaliações](README.pt.md#eval-inkling)
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
@@ -116,7 +116,7 @@ Os dados são do modelo original. B indica um bilhão de parâmetros. A contagem
 
 ## Inkling-2-Mini-Uncensored
 
-**26.4B · ativos 3.4B · 1,048,576 tokens** · Diálogo visual multilíngue, código, recuperação de informações e ferramentas · [Recursos e exemplos](README.pt.md#inkling)
+**26.4B · ativos 3.4B · 1,048,576 tokens** · Diálogo visual multilíngue, código, recuperação de informações e ferramentas · [Recursos e exemplos](README.pt.md#inkling) · [Avaliações](README.pt.md#eval-inkling)
 
 [Repositório original](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored) · [Guia](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/docs/pt.md)
 
@@ -126,7 +126,7 @@ Os dados são do modelo original. B indica um bilhão de parâmetros. A contagem
 
 ## Cua-S1 4B 0.2
 
-**base 4B · 262,144 tokens** · Identificar elementos da interface e escolher a próxima ação · [Recursos e exemplos](README.pt.md#cua-s1)
+**base 4B · 262,144 tokens** · Identificar elementos da interface e escolher a próxima ação · [Recursos e exemplos](README.pt.md#cua-s1) · [Avaliações](README.pt.md#eval-cua-s1)
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
@@ -143,7 +143,7 @@ Os dados são do modelo original. B indica um bilhão de parâmetros. A contagem
 
 ## Qwen3.8-27B-CyberSecurity-LoRA
 
-**LoRA r=16 · base 27B · 262,144 tokens** · Avaliar resumos de registros de auditoria anonimizados · [Recursos e exemplos](README.pt.md#cyber-lora)
+**LoRA r=16 · base 27B · 262,144 tokens** · Avaliar resumos de registros de auditoria anonimizados · [Recursos e exemplos](README.pt.md#cyber-lora) · [Avaliações](README.pt.md#eval-cyber-lora)
 
 [Repositório original](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA) · [Guia](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.pt.md)
 
@@ -153,7 +153,7 @@ Os dados são do modelo original. B indica um bilhão de parâmetros. A contagem
 
 ## LFM3-1.7B-Uncensored-MLX
 
-**1.73B · 262,144 tokens** · Geração local de texto, extração de dados e chamadas de funções · [Recursos e exemplos](README.pt.md#lfm3-text)
+**1.73B · 262,144 tokens** · Geração local de texto, extração de dados e chamadas de funções · [Recursos e exemplos](README.pt.md#lfm3-text) · [Avaliações](README.pt.md#eval-lfm3-text)
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
@@ -166,7 +166,7 @@ Os dados são do modelo original. B indica um bilhão de parâmetros. A contagem
 
 ## LFM3-1.7B-Uncensored
 
-**1.73B · 262,144 tokens** · Geração local de texto, extração de dados e chamadas de funções · [Recursos e exemplos](README.pt.md#lfm3-text)
+**1.73B · 262,144 tokens** · Geração local de texto, extração de dados e chamadas de funções · [Recursos e exemplos](README.pt.md#lfm3-text) · [Avaliações](README.pt.md#eval-lfm3-text)
 
 [Repositório original](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored) · [Guia](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/docs/pt.md)
 
@@ -180,7 +180,7 @@ Os dados são do modelo original. B indica um bilhão de parâmetros. A contagem
 
 ## LFM3-1.7B-Uncensored-GGUF
 
-**1.73B · 262,144 tokens** · Geração local de texto, extração de dados e chamadas de funções · [Recursos e exemplos](README.pt.md#lfm3-text)
+**1.73B · 262,144 tokens** · Geração local de texto, extração de dados e chamadas de funções · [Recursos e exemplos](README.pt.md#lfm3-text) · [Avaliações](README.pt.md#eval-lfm3-text)
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
@@ -194,7 +194,7 @@ Os dados são do modelo original. B indica um bilhão de parâmetros. A contagem
 
 ## GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF
 
-**320B · ativos 18B · 1,048,576 tokens** · Raciocínio multimodal, engenharia de software e planejamento de ferramentas · [Recursos e exemplos](README.pt.md#glm-full)
+**320B · ativos 18B · 1,048,576 tokens** · Raciocínio multimodal, engenharia de software e planejamento de ferramentas · [Recursos e exemplos](README.pt.md#glm-full) · [Avaliações](README.pt.md#eval-glm-full)
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
@@ -206,7 +206,7 @@ Os dados são do modelo original. B indica um bilhão de parâmetros. A contagem
 
 ## LFM3-VL-2B-Uncensored-MLX
 
-**1.92B · 128,000 tokens** · Análise local de imagens e vídeos, leitura de gráficos e localização de objetos · [Recursos e exemplos](README.pt.md#lfm3-vl)
+**1.92B · 128,000 tokens** · Análise local de imagens e vídeos, leitura de gráficos e localização de objetos · [Recursos e exemplos](README.pt.md#lfm3-vl) · [Avaliações](README.pt.md#eval-lfm3-vl)
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
@@ -219,7 +219,7 @@ Os dados são do modelo original. B indica um bilhão de parâmetros. A contagem
 
 ## LFM3-VL-2B-Uncensored
 
-**1.92B · 128,000 tokens** · Análise local de imagens e vídeos, leitura de gráficos e localização de objetos · [Recursos e exemplos](README.pt.md#lfm3-vl)
+**1.92B · 128,000 tokens** · Análise local de imagens e vídeos, leitura de gráficos e localização de objetos · [Recursos e exemplos](README.pt.md#lfm3-vl) · [Avaliações](README.pt.md#eval-lfm3-vl)
 
 [Repositório original](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored) · [Guia](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/docs/pt.md)
 
@@ -233,7 +233,7 @@ Os dados são do modelo original. B indica um bilhão de parâmetros. A contagem
 
 ## LFM3-VL-2B-Uncensored-GGUF
 
-**1.92B · 128,000 tokens** · Análise local de imagens e vídeos, leitura de gráficos e localização de objetos · [Recursos e exemplos](README.pt.md#lfm3-vl)
+**1.92B · 128,000 tokens** · Análise local de imagens e vídeos, leitura de gráficos e localização de objetos · [Recursos e exemplos](README.pt.md#lfm3-vl) · [Avaliações](README.pt.md#eval-lfm3-vl)
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
@@ -247,7 +247,7 @@ Os dados são do modelo original. B indica um bilhão de parâmetros. A contagem
 
 ## Spark-X2.5-4B-Abliterixed-MLX
 
-**4B · 1,048,576 tokens** · Texto multilíngue, tradução, raciocínio, código e ferramentas · [Recursos e exemplos](README.pt.md#spark)
+**4B · 1,048,576 tokens** · Texto multilíngue, tradução, raciocínio, código e ferramentas · [Recursos e exemplos](README.pt.md#spark) · [Avaliações](README.pt.md#eval-spark)
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
@@ -259,7 +259,7 @@ Os dados são do modelo original. B indica um bilhão de parâmetros. A contagem
 
 ## Spark-X2.5-4B-Abliterixed
 
-**4B · 1,048,576 tokens** · Texto multilíngue, tradução, raciocínio, código e ferramentas · [Recursos e exemplos](README.pt.md#spark)
+**4B · 1,048,576 tokens** · Texto multilíngue, tradução, raciocínio, código e ferramentas · [Recursos e exemplos](README.pt.md#spark) · [Avaliações](README.pt.md#eval-spark)
 
 [Repositório original](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed) · [Guia](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/pt.md)
 
@@ -271,7 +271,7 @@ Os dados são do modelo original. B indica um bilhão de parâmetros. A contagem
 
 ## Qwen3.8-Flash-Next-FP8-Abliterated-MLX
 
-**125B + 51B n-gram + 4B MTP · ativos 6B · 262,144 tokens** · Textos longos, análise de código em vários arquivos, raciocínio e ferramentas · [Recursos e exemplos](README.pt.md#flash)
+**125B + 51B n-gram + 4B MTP · ativos 6B · 262,144 tokens** · Textos longos, análise de código em vários arquivos, raciocínio e ferramentas · [Recursos e exemplos](README.pt.md#flash) · [Avaliações](README.pt.md#eval-flash)
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
@@ -283,7 +283,7 @@ Os dados são do modelo original. B indica um bilhão de parâmetros. A contagem
 
 ## Qwen3.8-Flash-Next-FP8-Abliterated-GGUF
 
-**125B + 51B n-gram + 4B MTP · ativos 6B · 262,144 tokens** · Textos longos, análise de código em vários arquivos, raciocínio e ferramentas · [Recursos e exemplos](README.pt.md#flash)
+**125B + 51B n-gram + 4B MTP · ativos 6B · 262,144 tokens** · Textos longos, análise de código em vários arquivos, raciocínio e ferramentas · [Recursos e exemplos](README.pt.md#flash) · [Avaliações](README.pt.md#eval-flash)
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
@@ -295,7 +295,7 @@ Os dados são do modelo original. B indica um bilhão de parâmetros. A contagem
 
 ## Qwen3.8-27B-Abliterated-MTP-MLX
 
-**27B · 262,144 tokens** · Análise de gráficos e vídeos, geração de código e uso de ferramentas em etapas · [Recursos e exemplos](README.pt.md#qwen27)
+**27B · 262,144 tokens** · Análise de gráficos e vídeos, geração de código e uso de ferramentas em etapas · [Recursos e exemplos](README.pt.md#qwen27) · [Avaliações](README.pt.md#eval-qwen27)
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
@@ -307,7 +307,7 @@ Os dados são do modelo original. B indica um bilhão de parâmetros. A contagem
 
 ## Qwen3.8-27B-Abliterated-MTP-GGUF
 
-**27B · 262,144 tokens** · Análise de gráficos e vídeos, geração de código e uso de ferramentas em etapas · [Recursos e exemplos](README.pt.md#qwen27)
+**27B · 262,144 tokens** · Análise de gráficos e vídeos, geração de código e uso de ferramentas em etapas · [Recursos e exemplos](README.pt.md#qwen27) · [Avaliações](README.pt.md#eval-qwen27)
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
@@ -320,7 +320,7 @@ Os dados são do modelo original. B indica um bilhão de parâmetros. A contagem
 
 ## Qwen3.8-27B-Abliterated-MTP
 
-**27B · 262,144 tokens** · Análise de gráficos e vídeos, geração de código e uso de ferramentas em etapas · [Recursos e exemplos](README.pt.md#qwen27)
+**27B · 262,144 tokens** · Análise de gráficos e vídeos, geração de código e uso de ferramentas em etapas · [Recursos e exemplos](README.pt.md#qwen27) · [Avaliações](README.pt.md#eval-qwen27)
 
 [Repositório original](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP) · [Guia](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/pt.md)
 
@@ -334,7 +334,7 @@ Os dados são do modelo original. B indica um bilhão de parâmetros. A contagem
 
 ## GLM-5.3-Flash-Uncensored-MLX
 
-**320B · ativos 18B · 1,048,576 tokens** · Raciocínio multimodal, engenharia de software e planejamento de ferramentas · [Recursos e exemplos](README.pt.md#glm-full)
+**320B · ativos 18B · 1,048,576 tokens** · Raciocínio multimodal, engenharia de software e planejamento de ferramentas · [Recursos e exemplos](README.pt.md#glm-full) · [Avaliações](README.pt.md#eval-glm-full)
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
@@ -345,7 +345,7 @@ Os dados são do modelo original. B indica um bilhão de parâmetros. A contagem
 
 ## GLM-5.3-Flash-Uncensored
 
-**320B · ativos 18B · 1,048,576 tokens** · Raciocínio multimodal, engenharia de software e planejamento de ferramentas · [Recursos e exemplos](README.pt.md#glm-full)
+**320B · ativos 18B · 1,048,576 tokens** · Raciocínio multimodal, engenharia de software e planejamento de ferramentas · [Recursos e exemplos](README.pt.md#glm-full) · [Avaliações](README.pt.md#eval-glm-full)
 
 [Repositório original](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored) · [Guia](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored/blob/main/docs/pt.md)
 
@@ -356,7 +356,7 @@ Os dados são do modelo original. B indica um bilhão de parâmetros. A contagem
 
 ## GLM-5.3-Flash-Abliterated-LoRA-MLX
 
-**LoRA r=1 · base 320B · 1,048,576 tokens** · Comparar os dois adaptadores do GLM · [Recursos e exemplos](README.pt.md#glm)
+**LoRA r=1 · base 320B · 1,048,576 tokens** · Comparar os dois adaptadores do GLM · [Recursos e exemplos](README.pt.md#glm) · [Avaliações](README.pt.md#eval-glm)
 
 [Repositório original](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX) · [Guia](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX/blob/main/docs/pt.md)
 
@@ -367,7 +367,7 @@ Os dados são do modelo original. B indica um bilhão de parâmetros. A contagem
 
 ## GLM-5.3-Flash-Abliterated-LoRA-GGUF
 
-**LoRA r=1 · base 320B · 1,048,576 tokens** · Comparar os dois adaptadores do GLM · [Recursos e exemplos](README.pt.md#glm)
+**LoRA r=1 · base 320B · 1,048,576 tokens** · Comparar os dois adaptadores do GLM · [Recursos e exemplos](README.pt.md#glm) · [Avaliações](README.pt.md#eval-glm)
 
 [Repositório original](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF) · [Guia](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF/blob/main/docs/pt.md)
 
@@ -378,7 +378,7 @@ Os dados são do modelo original. B indica um bilhão de parâmetros. A contagem
 
 ## GLM-5.3-Flash-Abliterated-LoRA
 
-**LoRA r=1 · base 320B · 1,048,576 tokens** · Comparar os dois adaptadores do GLM · [Recursos e exemplos](README.pt.md#glm)
+**LoRA r=1 · base 320B · 1,048,576 tokens** · Comparar os dois adaptadores do GLM · [Recursos e exemplos](README.pt.md#glm) · [Avaliações](README.pt.md#eval-glm)
 
 [Repositório original](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA) · [Guia](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/pt.md)
 
@@ -389,7 +389,7 @@ Os dados são do modelo original. B indica um bilhão de parâmetros. A contagem
 
 ## Spark-X2.5-4B-Abliterixed-GGUF
 
-**4B · 1,048,576 tokens** · Texto multilíngue, tradução, raciocínio, código e ferramentas · [Recursos e exemplos](README.pt.md#spark)
+**4B · 1,048,576 tokens** · Texto multilíngue, tradução, raciocínio, código e ferramentas · [Recursos e exemplos](README.pt.md#spark) · [Avaliações](README.pt.md#eval-spark)
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|

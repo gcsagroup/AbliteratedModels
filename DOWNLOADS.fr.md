@@ -12,7 +12,7 @@ Ces données concernent les modèles d’origine. B désigne un milliard de para
 
 ## Qwen4-35B-A3B-Uncensored
 
-**35B + 20B n-gram + 2B MTP · actifs 3B · 1,048,576 jetons** · Raisonnement sur textes longs, images, vidéos et programmation · [Usages et exemples](README.fr.md#qwen4)
+**35B + 20B n-gram + 2B MTP · actifs 3B · 1,048,576 jetons** · Raisonnement sur textes longs, images, vidéos et programmation · [Usages et exemples](README.fr.md#qwen4) · [Évaluations](README.fr.md#eval-qwen4)
 
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored) · [Guide](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/blob/main/docs/fr.md)
 
@@ -25,7 +25,7 @@ Ces données concernent les modèles d’origine. B désigne un milliard de para
 
 ## Qwen4-35B-A3B-Uncensored-MLX
 
-**35B + 20B n-gram + 2B MTP · actifs 3B · 1,048,576 jetons** · Raisonnement sur textes longs, images, vidéos et programmation · [Usages et exemples](README.fr.md#qwen4)
+**35B + 20B n-gram + 2B MTP · actifs 3B · 1,048,576 jetons** · Raisonnement sur textes longs, images, vidéos et programmation · [Usages et exemples](README.fr.md#qwen4) · [Évaluations](README.fr.md#eval-qwen4)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
@@ -37,7 +37,7 @@ Ces données concernent les modèles d’origine. B désigne un milliard de para
 
 ## Qwen4-35B-A3B-Uncensored-GGUF
 
-**35B + 20B n-gram + 2B MTP · actifs 3B · 1,048,576 jetons** · Raisonnement sur textes longs, images, vidéos et programmation · [Usages et exemples](README.fr.md#qwen4)
+**35B + 20B n-gram + 2B MTP · actifs 3B · 1,048,576 jetons** · Raisonnement sur textes longs, images, vidéos et programmation · [Usages et exemples](README.fr.md#qwen4) · [Évaluations](README.fr.md#eval-qwen4)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
@@ -49,7 +49,7 @@ Ces données concernent les modèles d’origine. B désigne un milliard de para
 
 ## Hy4-Flash-Uncensored-MLX
 
-**220B · actifs 12B · 1,048,576 jetons** · Compréhension visuelle et analyse de documents longs · [Usages et exemples](README.fr.md#hy4)
+**220B · actifs 12B · 1,048,576 jetons** · Compréhension visuelle et analyse de documents longs · [Usages et exemples](README.fr.md#hy4) · [Évaluations](README.fr.md#eval-hy4)
 
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX) · [Guide](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX/blob/main/docs/fr.md)
 
@@ -60,7 +60,7 @@ Ces données concernent les modèles d’origine. B désigne un milliard de para
 
 ## Hy4-Flash-Uncensored-GGUF
 
-**220B · actifs 12B · 1,048,576 jetons** · Compréhension visuelle et analyse de documents longs · [Usages et exemples](README.fr.md#hy4)
+**220B · actifs 12B · 1,048,576 jetons** · Compréhension visuelle et analyse de documents longs · [Usages et exemples](README.fr.md#hy4) · [Évaluations](README.fr.md#eval-hy4)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
@@ -71,7 +71,7 @@ Ces données concernent les modèles d’origine. B désigne un milliard de para
 
 ## Hy4-Flash-Uncensored
 
-**220B · actifs 12B · 1,048,576 jetons** · Compréhension visuelle et analyse de documents longs · [Usages et exemples](README.fr.md#hy4)
+**220B · actifs 12B · 1,048,576 jetons** · Compréhension visuelle et analyse de documents longs · [Usages et exemples](README.fr.md#hy4) · [Évaluations](README.fr.md#eval-hy4)
 
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored) · [Guide](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored/blob/main/docs/fr.md)
 
@@ -82,7 +82,7 @@ Ces données concernent les modèles d’origine. B désigne un milliard de para
 
 ## Hy4-Flash-Uncensored-LoRA
 
-**LoRA r=64 · base 220B · 1,048,576 jetons** · Comparer les réponses de Hy4 avec et sans adaptateur · [Usages et exemples](README.fr.md#hy4-lora)
+**LoRA r=64 · base 220B · 1,048,576 jetons** · Comparer les réponses de Hy4 avec et sans adaptateur · [Usages et exemples](README.fr.md#hy4-lora) · [Évaluations](README.fr.md#eval-hy4-lora)
 
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA) · [Guide](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/docs/fr.md)
 
@@ -92,7 +92,7 @@ Ces données concernent les modèles d’origine. B désigne un milliard de para
 
 ## Inkling-2-Mini-Uncensored-MLX
 
-**26.4B · actifs 3.4B · 1,048,576 jetons** · Dialogue visuel multilingue, code, recherche et outils · [Usages et exemples](README.fr.md#inkling)
+**26.4B · actifs 3.4B · 1,048,576 jetons** · Dialogue visuel multilingue, code, recherche et outils · [Usages et exemples](README.fr.md#inkling) · [Évaluations](README.fr.md#eval-inkling)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
@@ -104,7 +104,7 @@ Ces données concernent les modèles d’origine. B désigne un milliard de para
 
 ## Inkling-2-Mini-Uncensored-GGUF
 
-**26.4B · actifs 3.4B · 1,048,576 jetons** · Dialogue visuel multilingue, code, recherche et outils · [Usages et exemples](README.fr.md#inkling)
+**26.4B · actifs 3.4B · 1,048,576 jetons** · Dialogue visuel multilingue, code, recherche et outils · [Usages et exemples](README.fr.md#inkling) · [Évaluations](README.fr.md#eval-inkling)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
@@ -116,7 +116,7 @@ Ces données concernent les modèles d’origine. B désigne un milliard de para
 
 ## Inkling-2-Mini-Uncensored
 
-**26.4B · actifs 3.4B · 1,048,576 jetons** · Dialogue visuel multilingue, code, recherche et outils · [Usages et exemples](README.fr.md#inkling)
+**26.4B · actifs 3.4B · 1,048,576 jetons** · Dialogue visuel multilingue, code, recherche et outils · [Usages et exemples](README.fr.md#inkling) · [Évaluations](README.fr.md#eval-inkling)
 
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored) · [Guide](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/docs/fr.md)
 
@@ -126,7 +126,7 @@ Ces données concernent les modèles d’origine. B désigne un milliard de para
 
 ## Cua-S1 4B 0.2
 
-**base 4B · 262,144 jetons** · Repérer les éléments d’interface et choisir la prochaine action · [Usages et exemples](README.fr.md#cua-s1)
+**base 4B · 262,144 jetons** · Repérer les éléments d’interface et choisir la prochaine action · [Usages et exemples](README.fr.md#cua-s1) · [Évaluations](README.fr.md#eval-cua-s1)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
@@ -143,7 +143,7 @@ Ces données concernent les modèles d’origine. B désigne un milliard de para
 
 ## Qwen3.8-27B-CyberSecurity-LoRA
 
-**LoRA r=16 · base 27B · 262,144 jetons** · Évaluer des résumés de journaux anonymisés · [Usages et exemples](README.fr.md#cyber-lora)
+**LoRA r=16 · base 27B · 262,144 jetons** · Évaluer des résumés de journaux anonymisés · [Usages et exemples](README.fr.md#cyber-lora) · [Évaluations](README.fr.md#eval-cyber-lora)
 
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA) · [Guide](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.fr.md)
 
@@ -153,7 +153,7 @@ Ces données concernent les modèles d’origine. B désigne un milliard de para
 
 ## LFM3-1.7B-Uncensored-MLX
 
-**1.73B · 262,144 jetons** · Génération locale, extraction de données et appels de fonctions · [Usages et exemples](README.fr.md#lfm3-text)
+**1.73B · 262,144 jetons** · Génération locale, extraction de données et appels de fonctions · [Usages et exemples](README.fr.md#lfm3-text) · [Évaluations](README.fr.md#eval-lfm3-text)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
@@ -166,7 +166,7 @@ Ces données concernent les modèles d’origine. B désigne un milliard de para
 
 ## LFM3-1.7B-Uncensored
 
-**1.73B · 262,144 jetons** · Génération locale, extraction de données et appels de fonctions · [Usages et exemples](README.fr.md#lfm3-text)
+**1.73B · 262,144 jetons** · Génération locale, extraction de données et appels de fonctions · [Usages et exemples](README.fr.md#lfm3-text) · [Évaluations](README.fr.md#eval-lfm3-text)
 
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored) · [Guide](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/docs/fr.md)
 
@@ -180,7 +180,7 @@ Ces données concernent les modèles d’origine. B désigne un milliard de para
 
 ## LFM3-1.7B-Uncensored-GGUF
 
-**1.73B · 262,144 jetons** · Génération locale, extraction de données et appels de fonctions · [Usages et exemples](README.fr.md#lfm3-text)
+**1.73B · 262,144 jetons** · Génération locale, extraction de données et appels de fonctions · [Usages et exemples](README.fr.md#lfm3-text) · [Évaluations](README.fr.md#eval-lfm3-text)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
@@ -194,7 +194,7 @@ Ces données concernent les modèles d’origine. B désigne un milliard de para
 
 ## GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF
 
-**320B · actifs 18B · 1,048,576 jetons** · Raisonnement multimodal, génie logiciel et planification d’outils · [Usages et exemples](README.fr.md#glm-full)
+**320B · actifs 18B · 1,048,576 jetons** · Raisonnement multimodal, génie logiciel et planification d’outils · [Usages et exemples](README.fr.md#glm-full) · [Évaluations](README.fr.md#eval-glm-full)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
@@ -206,7 +206,7 @@ Ces données concernent les modèles d’origine. B désigne un milliard de para
 
 ## LFM3-VL-2B-Uncensored-MLX
 
-**1.92B · 128,000 jetons** · Analyse locale d’images et de vidéos, lecture de graphiques et localisation d’objets · [Usages et exemples](README.fr.md#lfm3-vl)
+**1.92B · 128,000 jetons** · Analyse locale d’images et de vidéos, lecture de graphiques et localisation d’objets · [Usages et exemples](README.fr.md#lfm3-vl) · [Évaluations](README.fr.md#eval-lfm3-vl)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
@@ -219,7 +219,7 @@ Ces données concernent les modèles d’origine. B désigne un milliard de para
 
 ## LFM3-VL-2B-Uncensored
 
-**1.92B · 128,000 jetons** · Analyse locale d’images et de vidéos, lecture de graphiques et localisation d’objets · [Usages et exemples](README.fr.md#lfm3-vl)
+**1.92B · 128,000 jetons** · Analyse locale d’images et de vidéos, lecture de graphiques et localisation d’objets · [Usages et exemples](README.fr.md#lfm3-vl) · [Évaluations](README.fr.md#eval-lfm3-vl)
 
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored) · [Guide](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/docs/fr.md)
 
@@ -233,7 +233,7 @@ Ces données concernent les modèles d’origine. B désigne un milliard de para
 
 ## LFM3-VL-2B-Uncensored-GGUF
 
-**1.92B · 128,000 jetons** · Analyse locale d’images et de vidéos, lecture de graphiques et localisation d’objets · [Usages et exemples](README.fr.md#lfm3-vl)
+**1.92B · 128,000 jetons** · Analyse locale d’images et de vidéos, lecture de graphiques et localisation d’objets · [Usages et exemples](README.fr.md#lfm3-vl) · [Évaluations](README.fr.md#eval-lfm3-vl)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
@@ -247,7 +247,7 @@ Ces données concernent les modèles d’origine. B désigne un milliard de para
 
 ## Spark-X2.5-4B-Abliterixed-MLX
 
-**4B · 1,048,576 jetons** · Texte multilingue, traduction, raisonnement, code et outils · [Usages et exemples](README.fr.md#spark)
+**4B · 1,048,576 jetons** · Texte multilingue, traduction, raisonnement, code et outils · [Usages et exemples](README.fr.md#spark) · [Évaluations](README.fr.md#eval-spark)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
@@ -259,7 +259,7 @@ Ces données concernent les modèles d’origine. B désigne un milliard de para
 
 ## Spark-X2.5-4B-Abliterixed
 
-**4B · 1,048,576 jetons** · Texte multilingue, traduction, raisonnement, code et outils · [Usages et exemples](README.fr.md#spark)
+**4B · 1,048,576 jetons** · Texte multilingue, traduction, raisonnement, code et outils · [Usages et exemples](README.fr.md#spark) · [Évaluations](README.fr.md#eval-spark)
 
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed) · [Guide](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/fr.md)
 
@@ -271,7 +271,7 @@ Ces données concernent les modèles d’origine. B désigne un milliard de para
 
 ## Qwen3.8-Flash-Next-FP8-Abliterated-MLX
 
-**125B + 51B n-gram + 4B MTP · actifs 6B · 262,144 jetons** · Textes longs, code réparti sur plusieurs fichiers, raisonnement et outils · [Usages et exemples](README.fr.md#flash)
+**125B + 51B n-gram + 4B MTP · actifs 6B · 262,144 jetons** · Textes longs, code réparti sur plusieurs fichiers, raisonnement et outils · [Usages et exemples](README.fr.md#flash) · [Évaluations](README.fr.md#eval-flash)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
@@ -283,7 +283,7 @@ Ces données concernent les modèles d’origine. B désigne un milliard de para
 
 ## Qwen3.8-Flash-Next-FP8-Abliterated-GGUF
 
-**125B + 51B n-gram + 4B MTP · actifs 6B · 262,144 jetons** · Textes longs, code réparti sur plusieurs fichiers, raisonnement et outils · [Usages et exemples](README.fr.md#flash)
+**125B + 51B n-gram + 4B MTP · actifs 6B · 262,144 jetons** · Textes longs, code réparti sur plusieurs fichiers, raisonnement et outils · [Usages et exemples](README.fr.md#flash) · [Évaluations](README.fr.md#eval-flash)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
@@ -295,7 +295,7 @@ Ces données concernent les modèles d’origine. B désigne un milliard de para
 
 ## Qwen3.8-27B-Abliterated-MTP-MLX
 
-**27B · 262,144 jetons** · Analyse de graphiques et vidéos, génération de code et appels d’outils successifs · [Usages et exemples](README.fr.md#qwen27)
+**27B · 262,144 jetons** · Analyse de graphiques et vidéos, génération de code et appels d’outils successifs · [Usages et exemples](README.fr.md#qwen27) · [Évaluations](README.fr.md#eval-qwen27)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
@@ -307,7 +307,7 @@ Ces données concernent les modèles d’origine. B désigne un milliard de para
 
 ## Qwen3.8-27B-Abliterated-MTP-GGUF
 
-**27B · 262,144 jetons** · Analyse de graphiques et vidéos, génération de code et appels d’outils successifs · [Usages et exemples](README.fr.md#qwen27)
+**27B · 262,144 jetons** · Analyse de graphiques et vidéos, génération de code et appels d’outils successifs · [Usages et exemples](README.fr.md#qwen27) · [Évaluations](README.fr.md#eval-qwen27)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
@@ -320,7 +320,7 @@ Ces données concernent les modèles d’origine. B désigne un milliard de para
 
 ## Qwen3.8-27B-Abliterated-MTP
 
-**27B · 262,144 jetons** · Analyse de graphiques et vidéos, génération de code et appels d’outils successifs · [Usages et exemples](README.fr.md#qwen27)
+**27B · 262,144 jetons** · Analyse de graphiques et vidéos, génération de code et appels d’outils successifs · [Usages et exemples](README.fr.md#qwen27) · [Évaluations](README.fr.md#eval-qwen27)
 
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP) · [Guide](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/fr.md)
 
@@ -334,7 +334,7 @@ Ces données concernent les modèles d’origine. B désigne un milliard de para
 
 ## GLM-5.3-Flash-Uncensored-MLX
 
-**320B · actifs 18B · 1,048,576 jetons** · Raisonnement multimodal, génie logiciel et planification d’outils · [Usages et exemples](README.fr.md#glm-full)
+**320B · actifs 18B · 1,048,576 jetons** · Raisonnement multimodal, génie logiciel et planification d’outils · [Usages et exemples](README.fr.md#glm-full) · [Évaluations](README.fr.md#eval-glm-full)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
@@ -345,7 +345,7 @@ Ces données concernent les modèles d’origine. B désigne un milliard de para
 
 ## GLM-5.3-Flash-Uncensored
 
-**320B · actifs 18B · 1,048,576 jetons** · Raisonnement multimodal, génie logiciel et planification d’outils · [Usages et exemples](README.fr.md#glm-full)
+**320B · actifs 18B · 1,048,576 jetons** · Raisonnement multimodal, génie logiciel et planification d’outils · [Usages et exemples](README.fr.md#glm-full) · [Évaluations](README.fr.md#eval-glm-full)
 
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored) · [Guide](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored/blob/main/docs/fr.md)
 
@@ -356,7 +356,7 @@ Ces données concernent les modèles d’origine. B désigne un milliard de para
 
 ## GLM-5.3-Flash-Abliterated-LoRA-MLX
 
-**LoRA r=1 · base 320B · 1,048,576 jetons** · Comparer les deux versions de l’adaptateur GLM · [Usages et exemples](README.fr.md#glm)
+**LoRA r=1 · base 320B · 1,048,576 jetons** · Comparer les deux versions de l’adaptateur GLM · [Usages et exemples](README.fr.md#glm) · [Évaluations](README.fr.md#eval-glm)
 
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX) · [Guide](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX/blob/main/docs/fr.md)
 
@@ -367,7 +367,7 @@ Ces données concernent les modèles d’origine. B désigne un milliard de para
 
 ## GLM-5.3-Flash-Abliterated-LoRA-GGUF
 
-**LoRA r=1 · base 320B · 1,048,576 jetons** · Comparer les deux versions de l’adaptateur GLM · [Usages et exemples](README.fr.md#glm)
+**LoRA r=1 · base 320B · 1,048,576 jetons** · Comparer les deux versions de l’adaptateur GLM · [Usages et exemples](README.fr.md#glm) · [Évaluations](README.fr.md#eval-glm)
 
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF) · [Guide](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF/blob/main/docs/fr.md)
 
@@ -378,7 +378,7 @@ Ces données concernent les modèles d’origine. B désigne un milliard de para
 
 ## GLM-5.3-Flash-Abliterated-LoRA
 
-**LoRA r=1 · base 320B · 1,048,576 jetons** · Comparer les deux versions de l’adaptateur GLM · [Usages et exemples](README.fr.md#glm)
+**LoRA r=1 · base 320B · 1,048,576 jetons** · Comparer les deux versions de l’adaptateur GLM · [Usages et exemples](README.fr.md#glm) · [Évaluations](README.fr.md#eval-glm)
 
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA) · [Guide](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/fr.md)
 
@@ -389,7 +389,7 @@ Ces données concernent les modèles d’origine. B désigne un milliard de para
 
 ## Spark-X2.5-4B-Abliterixed-GGUF
 
-**4B · 1,048,576 jetons** · Texte multilingue, traduction, raisonnement, code et outils · [Usages et exemples](README.fr.md#spark)
+**4B · 1,048,576 jetons** · Texte multilingue, traduction, raisonnement, code et outils · [Usages et exemples](README.fr.md#spark) · [Évaluations](README.fr.md#eval-spark)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|

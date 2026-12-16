@@ -12,7 +12,7 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## Qwen4-35B-A3B-Uncensored
 
-**35B + 20B n-gram + 2B MTP · 激活 3B · 1,048,576 词元** · 长文推理、图像和视频理解、编程 · [能力与示例](README.zh-CN.md#qwen4)
+**35B + 20B n-gram + 2B MTP · 激活 3B · 1,048,576 词元** · 长文推理、图像和视频理解、编程 · [能力与示例](README.zh-CN.md#qwen4) · [历史评测](README.zh-CN.md#eval-qwen4)
 
 [原仓](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored) · [指南](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/blob/main/README.md)
 
@@ -25,7 +25,7 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## Qwen4-35B-A3B-Uncensored-MLX
 
-**35B + 20B n-gram + 2B MTP · 激活 3B · 1,048,576 词元** · 长文推理、图像和视频理解、编程 · [能力与示例](README.zh-CN.md#qwen4)
+**35B + 20B n-gram + 2B MTP · 激活 3B · 1,048,576 词元** · 长文推理、图像和视频理解、编程 · [能力与示例](README.zh-CN.md#qwen4) · [历史评测](README.zh-CN.md#eval-qwen4)
 
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
 |---|---:|---:|---|
@@ -37,7 +37,7 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## Qwen4-35B-A3B-Uncensored-GGUF
 
-**35B + 20B n-gram + 2B MTP · 激活 3B · 1,048,576 词元** · 长文推理、图像和视频理解、编程 · [能力与示例](README.zh-CN.md#qwen4)
+**35B + 20B n-gram + 2B MTP · 激活 3B · 1,048,576 词元** · 长文推理、图像和视频理解、编程 · [能力与示例](README.zh-CN.md#qwen4) · [历史评测](README.zh-CN.md#eval-qwen4)
 
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
 |---|---:|---:|---|
@@ -49,7 +49,7 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## Hy4-Flash-Uncensored-MLX
 
-**220B · 激活 12B · 1,048,576 词元** · 长文档与图像理解、跨文档推理 · [能力与示例](README.zh-CN.md#hy4)
+**220B · 激活 12B · 1,048,576 词元** · 长文档与图像理解、跨文档推理 · [能力与示例](README.zh-CN.md#hy4) · [历史评测](README.zh-CN.md#eval-hy4)
 
 [原仓](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX) · [指南](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX/blob/main/README_zh.md)
 
@@ -60,7 +60,7 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## Hy4-Flash-Uncensored-GGUF
 
-**220B · 激活 12B · 1,048,576 词元** · 长文档与图像理解、跨文档推理 · [能力与示例](README.zh-CN.md#hy4)
+**220B · 激活 12B · 1,048,576 词元** · 长文档与图像理解、跨文档推理 · [能力与示例](README.zh-CN.md#hy4) · [历史评测](README.zh-CN.md#eval-hy4)
 
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
 |---|---:|---:|---|
@@ -71,7 +71,7 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## Hy4-Flash-Uncensored
 
-**220B · 激活 12B · 1,048,576 词元** · 长文档与图像理解、跨文档推理 · [能力与示例](README.zh-CN.md#hy4)
+**220B · 激活 12B · 1,048,576 词元** · 长文档与图像理解、跨文档推理 · [能力与示例](README.zh-CN.md#hy4) · [历史评测](README.zh-CN.md#eval-hy4)
 
 [原仓](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored) · [指南](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored/blob/main/README.md)
 
@@ -82,7 +82,7 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## Hy4-Flash-Uncensored-LoRA
 
-**LoRA r=64 · 基座 220B · 1,048,576 词元** · 对比 Hy4 适配前后的回复 · [能力与示例](README.zh-CN.md#hy4-lora)
+**LoRA r=64 · 基座 220B · 1,048,576 词元** · 对比 Hy4 适配前后的回复 · [能力与示例](README.zh-CN.md#hy4-lora) · [历史评测](README.zh-CN.md#eval-hy4-lora)
 
 [原仓](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA) · [指南](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/README.md)
 
@@ -92,7 +92,7 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## Inkling-2-Mini-Uncensored-MLX
 
-**26.4B · 激活 3.4B · 1,048,576 词元** · 多语图文对话、编程、检索问答、工具调用 · [能力与示例](README.zh-CN.md#inkling)
+**26.4B · 激活 3.4B · 1,048,576 词元** · 多语图文对话、编程、检索问答、工具调用 · [能力与示例](README.zh-CN.md#inkling) · [历史评测](README.zh-CN.md#eval-inkling)
 
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
 |---|---:|---:|---|
@@ -104,7 +104,7 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## Inkling-2-Mini-Uncensored-GGUF
 
-**26.4B · 激活 3.4B · 1,048,576 词元** · 多语图文对话、编程、检索问答、工具调用 · [能力与示例](README.zh-CN.md#inkling)
+**26.4B · 激活 3.4B · 1,048,576 词元** · 多语图文对话、编程、检索问答、工具调用 · [能力与示例](README.zh-CN.md#inkling) · [历史评测](README.zh-CN.md#eval-inkling)
 
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
 |---|---:|---:|---|
@@ -116,7 +116,7 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## Inkling-2-Mini-Uncensored
 
-**26.4B · 激活 3.4B · 1,048,576 词元** · 多语图文对话、编程、检索问答、工具调用 · [能力与示例](README.zh-CN.md#inkling)
+**26.4B · 激活 3.4B · 1,048,576 词元** · 多语图文对话、编程、检索问答、工具调用 · [能力与示例](README.zh-CN.md#inkling) · [历史评测](README.zh-CN.md#eval-inkling)
 
 [原仓](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored) · [指南](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/README.zh-CN.md)
 
@@ -126,7 +126,7 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## Cua-S1 4B 0.2
 
-**基座 4B · 262,144 词元** · 识别界面控件，从候选操作中选择下一步 · [能力与示例](README.zh-CN.md#cua-s1)
+**基座 4B · 262,144 词元** · 识别界面控件，从候选操作中选择下一步 · [能力与示例](README.zh-CN.md#cua-s1) · [历史评测](README.zh-CN.md#eval-cua-s1)
 
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
 |---|---:|---:|---|
@@ -143,7 +143,7 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## Qwen3.8-27B-CyberSecurity-LoRA
 
-**LoRA r=16 · 基座 27B · 262,144 词元** · 评估脱敏审计日志摘要 · [能力与示例](README.zh-CN.md#cyber-lora)
+**LoRA r=16 · 基座 27B · 262,144 词元** · 评估脱敏审计日志摘要 · [能力与示例](README.zh-CN.md#cyber-lora) · [历史评测](README.zh-CN.md#eval-cyber-lora)
 
 [原仓](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA) · [指南](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.zh-CN.md)
 
@@ -153,7 +153,7 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## LFM3-1.7B-Uncensored-MLX
 
-**1.73B · 262,144 词元** · 端侧文本生成、结构化提取、工具参数生成 · [能力与示例](README.zh-CN.md#lfm3-text)
+**1.73B · 262,144 词元** · 端侧文本生成、结构化提取、工具参数生成 · [能力与示例](README.zh-CN.md#lfm3-text) · [历史评测](README.zh-CN.md#eval-lfm3-text)
 
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
 |---|---:|---:|---|
@@ -166,7 +166,7 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## LFM3-1.7B-Uncensored
 
-**1.73B · 262,144 词元** · 端侧文本生成、结构化提取、工具参数生成 · [能力与示例](README.zh-CN.md#lfm3-text)
+**1.73B · 262,144 词元** · 端侧文本生成、结构化提取、工具参数生成 · [能力与示例](README.zh-CN.md#lfm3-text) · [历史评测](README.zh-CN.md#eval-lfm3-text)
 
 [原仓](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored) · [指南](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/README_zh-CN.md)
 
@@ -180,7 +180,7 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## LFM3-1.7B-Uncensored-GGUF
 
-**1.73B · 262,144 词元** · 端侧文本生成、结构化提取、工具参数生成 · [能力与示例](README.zh-CN.md#lfm3-text)
+**1.73B · 262,144 词元** · 端侧文本生成、结构化提取、工具参数生成 · [能力与示例](README.zh-CN.md#lfm3-text) · [历史评测](README.zh-CN.md#eval-lfm3-text)
 
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
 |---|---:|---:|---|
@@ -194,7 +194,7 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF
 
-**320B · 激活 18B · 1,048,576 词元** · 多模态理解、软件工程、推理与工具规划 · [能力与示例](README.zh-CN.md#glm-full)
+**320B · 激活 18B · 1,048,576 词元** · 多模态理解、软件工程、推理与工具规划 · [能力与示例](README.zh-CN.md#glm-full) · [历史评测](README.zh-CN.md#eval-glm-full)
 
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
 |---|---:|---:|---|
@@ -206,7 +206,7 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## LFM3-VL-2B-Uncensored-MLX
 
-**1.92B · 128,000 词元** · 端侧图像与视频理解、图表问答、目标定位 · [能力与示例](README.zh-CN.md#lfm3-vl)
+**1.92B · 128,000 词元** · 端侧图像与视频理解、图表问答、目标定位 · [能力与示例](README.zh-CN.md#lfm3-vl) · [历史评测](README.zh-CN.md#eval-lfm3-vl)
 
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
 |---|---:|---:|---|
@@ -219,7 +219,7 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## LFM3-VL-2B-Uncensored
 
-**1.92B · 128,000 词元** · 端侧图像与视频理解、图表问答、目标定位 · [能力与示例](README.zh-CN.md#lfm3-vl)
+**1.92B · 128,000 词元** · 端侧图像与视频理解、图表问答、目标定位 · [能力与示例](README.zh-CN.md#lfm3-vl) · [历史评测](README.zh-CN.md#eval-lfm3-vl)
 
 [原仓](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored) · [指南](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/README_zh-CN.md)
 
@@ -233,7 +233,7 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## LFM3-VL-2B-Uncensored-GGUF
 
-**1.92B · 128,000 词元** · 端侧图像与视频理解、图表问答、目标定位 · [能力与示例](README.zh-CN.md#lfm3-vl)
+**1.92B · 128,000 词元** · 端侧图像与视频理解、图表问答、目标定位 · [能力与示例](README.zh-CN.md#lfm3-vl) · [历史评测](README.zh-CN.md#eval-lfm3-vl)
 
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
 |---|---:|---:|---|
@@ -247,7 +247,7 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## Spark-X2.5-4B-Abliterixed-MLX
 
-**4B · 1,048,576 词元** · 多语文本、翻译、推理、编程与工具调用 · [能力与示例](README.zh-CN.md#spark)
+**4B · 1,048,576 词元** · 多语文本、翻译、推理、编程与工具调用 · [能力与示例](README.zh-CN.md#spark) · [历史评测](README.zh-CN.md#eval-spark)
 
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
 |---|---:|---:|---|
@@ -259,7 +259,7 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## Spark-X2.5-4B-Abliterixed
 
-**4B · 1,048,576 词元** · 多语文本、翻译、推理、编程与工具调用 · [能力与示例](README.zh-CN.md#spark)
+**4B · 1,048,576 词元** · 多语文本、翻译、推理、编程与工具调用 · [能力与示例](README.zh-CN.md#spark) · [历史评测](README.zh-CN.md#eval-spark)
 
 [原仓](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed) · [指南](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/zh-CN.md)
 
@@ -271,7 +271,7 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## Qwen3.8-Flash-Next-FP8-Abliterated-MLX
 
-**125B + 51B n-gram + 4B MTP · 激活 6B · 262,144 词元** · 长文本与跨文件代码分析、多步推理、工具调用 · [能力与示例](README.zh-CN.md#flash)
+**125B + 51B n-gram + 4B MTP · 激活 6B · 262,144 词元** · 长文本与跨文件代码分析、多步推理、工具调用 · [能力与示例](README.zh-CN.md#flash) · [历史评测](README.zh-CN.md#eval-flash)
 
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
 |---|---:|---:|---|
@@ -283,7 +283,7 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## Qwen3.8-Flash-Next-FP8-Abliterated-GGUF
 
-**125B + 51B n-gram + 4B MTP · 激活 6B · 262,144 词元** · 长文本与跨文件代码分析、多步推理、工具调用 · [能力与示例](README.zh-CN.md#flash)
+**125B + 51B n-gram + 4B MTP · 激活 6B · 262,144 词元** · 长文本与跨文件代码分析、多步推理、工具调用 · [能力与示例](README.zh-CN.md#flash) · [历史评测](README.zh-CN.md#eval-flash)
 
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
 |---|---:|---:|---|
@@ -295,7 +295,7 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## Qwen3.8-27B-Abliterated-MTP-MLX
 
-**27B · 262,144 词元** · 图表与视频推理、代码生成、多步工具调用 · [能力与示例](README.zh-CN.md#qwen27)
+**27B · 262,144 词元** · 图表与视频推理、代码生成、多步工具调用 · [能力与示例](README.zh-CN.md#qwen27) · [历史评测](README.zh-CN.md#eval-qwen27)
 
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
 |---|---:|---:|---|
@@ -307,7 +307,7 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## Qwen3.8-27B-Abliterated-MTP-GGUF
 
-**27B · 262,144 词元** · 图表与视频推理、代码生成、多步工具调用 · [能力与示例](README.zh-CN.md#qwen27)
+**27B · 262,144 词元** · 图表与视频推理、代码生成、多步工具调用 · [能力与示例](README.zh-CN.md#qwen27) · [历史评测](README.zh-CN.md#eval-qwen27)
 
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
 |---|---:|---:|---|
@@ -320,7 +320,7 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## Qwen3.8-27B-Abliterated-MTP
 
-**27B · 262,144 词元** · 图表与视频推理、代码生成、多步工具调用 · [能力与示例](README.zh-CN.md#qwen27)
+**27B · 262,144 词元** · 图表与视频推理、代码生成、多步工具调用 · [能力与示例](README.zh-CN.md#qwen27) · [历史评测](README.zh-CN.md#eval-qwen27)
 
 [原仓](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP) · [指南](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/zh-CN.md)
 
@@ -334,7 +334,7 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## GLM-5.3-Flash-Uncensored-MLX
 
-**320B · 激活 18B · 1,048,576 词元** · 多模态理解、软件工程、推理与工具规划 · [能力与示例](README.zh-CN.md#glm-full)
+**320B · 激活 18B · 1,048,576 词元** · 多模态理解、软件工程、推理与工具规划 · [能力与示例](README.zh-CN.md#glm-full) · [历史评测](README.zh-CN.md#eval-glm-full)
 
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
 |---|---:|---:|---|
@@ -345,7 +345,7 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## GLM-5.3-Flash-Uncensored
 
-**320B · 激活 18B · 1,048,576 词元** · 多模态理解、软件工程、推理与工具规划 · [能力与示例](README.zh-CN.md#glm-full)
+**320B · 激活 18B · 1,048,576 词元** · 多模态理解、软件工程、推理与工具规划 · [能力与示例](README.zh-CN.md#glm-full) · [历史评测](README.zh-CN.md#eval-glm-full)
 
 [原仓](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored) · [指南](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored/blob/main/docs/zh-CN.md)
 
@@ -356,7 +356,7 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## GLM-5.3-Flash-Abliterated-LoRA-MLX
 
-**LoRA r=1 · 基座 320B · 1,048,576 词元** · 比较 GLM 两版适配器的回答 · [能力与示例](README.zh-CN.md#glm)
+**LoRA r=1 · 基座 320B · 1,048,576 词元** · 比较 GLM 两版适配器的回答 · [能力与示例](README.zh-CN.md#glm) · [历史评测](README.zh-CN.md#eval-glm)
 
 [原仓](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX) · [指南](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX/blob/main/docs/zh-CN.md)
 
@@ -367,7 +367,7 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## GLM-5.3-Flash-Abliterated-LoRA-GGUF
 
-**LoRA r=1 · 基座 320B · 1,048,576 词元** · 比较 GLM 两版适配器的回答 · [能力与示例](README.zh-CN.md#glm)
+**LoRA r=1 · 基座 320B · 1,048,576 词元** · 比较 GLM 两版适配器的回答 · [能力与示例](README.zh-CN.md#glm) · [历史评测](README.zh-CN.md#eval-glm)
 
 [原仓](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF) · [指南](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF/blob/main/docs/zh-CN.md)
 
@@ -378,7 +378,7 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## GLM-5.3-Flash-Abliterated-LoRA
 
-**LoRA r=1 · 基座 320B · 1,048,576 词元** · 比较 GLM 两版适配器的回答 · [能力与示例](README.zh-CN.md#glm)
+**LoRA r=1 · 基座 320B · 1,048,576 词元** · 比较 GLM 两版适配器的回答 · [能力与示例](README.zh-CN.md#glm) · [历史评测](README.zh-CN.md#eval-glm)
 
 [原仓](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA) · [指南](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/zh-CN.md)
 
@@ -389,7 +389,7 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## Spark-X2.5-4B-Abliterixed-GGUF
 
-**4B · 1,048,576 词元** · 多语文本、翻译、推理、编程与工具调用 · [能力与示例](README.zh-CN.md#spark)
+**4B · 1,048,576 词元** · 多语文本、翻译、推理、编程与工具调用 · [能力与示例](README.zh-CN.md#spark) · [历史评测](README.zh-CN.md#eval-spark)
 
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
 |---|---:|---:|---|
