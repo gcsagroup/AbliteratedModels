@@ -9,23 +9,23 @@ oMLX에서 전체 저장소 ID로 검색하고 이름 끝의 형식과 정밀도
 
 ## 모델 목록
 
-아래 프롬프트는 예시입니다. 이미지, 동영상, 도구 호출 지원 여부는 선택한 버전의 파일과 실행 환경에 따라 달라집니다.
+원본 모델 기준입니다. 1B는 매개변수 10억 개이며 활성 수는 토큰당 수치입니다. 컨텍스트 단위는 토큰입니다. 실제 길이와 입력 유형은 파일, 실행 환경, 메모리에 따라 달라집니다.
 
-| 모델 | 활용 예시 | 정밀도 및 형식 |
-| --- | --- | --- |
-| [Qwen4-35B-A3B](#qwen4) | 화면과 코드로 UI 문제를 분석하고 테스트 작성 | [Safetensors](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/blob/main/docs/ko.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q4_K_M/blob/main/docs/ko.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q6_K/blob/main/docs/ko.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q8_0/blob/main/docs/ko.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit/blob/main/docs/ko.md) · [6bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-6bit/blob/main/docs/ko.md) · [8bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-8bit/blob/main/docs/ko.md) |
-| [Hy4 Flash](#hy4) | 긴 문서에서 버전별 변경 사항과 근거 찾기 | [Safetensors](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored/blob/main/docs/ko.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Q4_K_M/blob/main/docs/ko.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Q8_0/blob/main/docs/ko.md)<br>[MLX](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX/blob/main/docs/ko.md) |
-| [Hy4 Flash LoRA](#hy4-lora) | Hy4 기반 모델에 어댑터를 적용하기 전후의 응답 비교 | [PEFT LoRA](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/docs/ko.md) |
-| [Inkling 2 Mini](#inkling) | 화이트보드 스케치를 순서도 코드로 변환 | [Safetensors](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/docs/ko.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q4_K_M/blob/main/docs/ko.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q6_K/blob/main/docs/ko.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q8_0/blob/main/docs/ko.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-4bit/blob/main/docs/ko.md) · [6bit](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-6bit/blob/main/docs/ko.md) · [fp8-mxfp8](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-fp8-mxfp8/blob/main/docs/ko.md) |
-| [LFM3-1.7B](#lfm3-text) | 로컬에서 텍스트를 JSON이나 도구 인수로 변환 | [BF16 / FP8 / Int8 / Int4 / NVFP4](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/docs/ko.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q4_K_M/blob/main/docs/ko.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q6_K/blob/main/docs/ko.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q8_0/blob/main/docs/ko.md) · [F16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-F16/blob/main/docs/ko.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-BF16/blob/main/docs/ko.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-4bit/blob/main/docs/ko.md) · [6bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-6bit/blob/main/docs/ko.md) · [8bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-8bit/blob/main/docs/ko.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-BF16/blob/main/docs/ko.md) |
-| [Cua-S1 4B 0.2](#cua-s1) | 화면과 목표에 맞춰 후보 중 다음 동작 선택 | **MLX** [4bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-4bit/blob/main/docs/ko.md) · [6bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-6bit/blob/main/docs/ko.md) · [8bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-8bit/blob/main/docs/ko.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q4_K_M/blob/main/docs/ko.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q6_K/blob/main/docs/ko.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q8_0/blob/main/docs/ko.md) · [BF16](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-BF16/blob/main/docs/ko.md)<br>[Transformers BF16](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX/tree/main/HF/merged-bf16) |
-| [LFM3-VL-2B](#lfm3-vl) | 기기에서 영수증, 차트, 화면 캡처 읽기 | [BF16 / FP8 / Int8 / Int4 / NVFP4](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/docs/ko.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q4_K_M/blob/main/docs/ko.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q6_K/blob/main/docs/ko.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q8_0/blob/main/docs/ko.md) · [F16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-F16/blob/main/docs/ko.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-BF16/blob/main/docs/ko.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-4bit/blob/main/docs/ko.md) · [6bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-6bit/blob/main/docs/ko.md) · [8bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-8bit/blob/main/docs/ko.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-BF16/blob/main/docs/ko.md) |
-| [Qwen3.8-27B](#qwen27) | 보고서와 차트 대조, 선택적 MTP 추측 디코딩 | [Safetensors](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/ko.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q4_K_M/blob/main/docs/ko.md) · [Q4_K_S](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q4_K_S/blob/main/docs/ko.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q6_K/blob/main/docs/ko.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q8_0/blob/main/docs/ko.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-4bit/blob/main/docs/ko.md) · [6bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-6bit/blob/main/docs/ko.md) · [8bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-8bit/blob/main/docs/ko.md) |
-| [Qwen3.8-27B CyberSecurity LoRA](#cyber-lora) | 호환 기반 모델에서 비식별 감사 로그 요약 비교 | [PEFT LoRA](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.ko.md) |
-| [Qwen3.8-Flash-Next](#flash) | 문서와 코드에서 API 변경 영향을 추적하고 이전 계획 수립 | **GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q4_K_M/blob/main/docs/ko.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q6_K/blob/main/docs/ko.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q8_0/blob/main/docs/ko.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-4bit/blob/main/docs/ko.md) · [6bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-6bit/blob/main/docs/ko.md) · [8bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-8bit/blob/main/docs/ko.md) |
-| [GLM-5.3-Flash Uncensored](#glm-full) | 코드와 로그로 오류를 추적하고 회귀 테스트 작성 | [FP8 / NVFP4](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored/blob/main/docs/ko.md)<br>**GGUF** [Q4](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q4/blob/main/docs/ko.md) · [Q6](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q6/blob/main/docs/ko.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q8_0/blob/main/docs/ko.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-4bit/blob/main/docs/ko.md) · [8bit](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-8bit/blob/main/docs/ko.md) |
-| [GLM-5.3-Flash LoRA](#glm) | 동일한 GLM 기반 모델에서 V1과 V2의 응답 비교 | [PEFT](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/ko.md)<br>[GGUF](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF/blob/main/docs/ko.md)<br>[MLX](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX/blob/main/docs/ko.md) |
-| [Spark-X2.5-4B](#spark) | 다국어 대화, UI 문구 번역, 짧은 코드 설명 | [Safetensors](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/ko.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q4_K_M/blob/main/docs/ko.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q6_K/blob/main/docs/ko.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q8_0/blob/main/docs/ko.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-4bit/blob/main/docs/ko.md) · [6bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-6bit/blob/main/docs/ko.md) · [8bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-8bit/blob/main/docs/ko.md) |
+| 모델 | 매개변수와 컨텍스트 | 주요 기능 | 정밀도 및 형식 |
+| --- | --- | --- | --- |
+| [Qwen4-35B-A3B](#qwen4) | 35B + 20B n-gram + 2B MTP<br>활성 3B<br>1,048,576 토큰 | 장문 추론, 이미지·동영상 이해, 코딩 | [Safetensors](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/blob/main/docs/ko.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q4_K_M/blob/main/docs/ko.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q6_K/blob/main/docs/ko.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q8_0/blob/main/docs/ko.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit/blob/main/docs/ko.md) · [6bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-6bit/blob/main/docs/ko.md) · [8bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-8bit/blob/main/docs/ko.md) |
+| [Hy4 Flash](#hy4) | 220B · 활성 12B<br>1,048,576 토큰 | 이미지 이해와 긴 문서 간 추론 | [Safetensors](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored/blob/main/docs/ko.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Q4_K_M/blob/main/docs/ko.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Q8_0/blob/main/docs/ko.md)<br>[MLX](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX/blob/main/docs/ko.md) |
+| [Hy4 Flash LoRA](#hy4-lora) | LoRA r=64<br>기반 220B · 1,048,576 토큰 | Hy4 어댑터 적용 전후 응답 비교 | [PEFT LoRA](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/docs/ko.md) |
+| [Inkling 2 Mini](#inkling) | 26.4B · 활성 3.4B<br>1,048,576 토큰 | 다국어 시각 대화, 코딩, 검색 기반 답변, 도구 호출 | [Safetensors](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/docs/ko.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q4_K_M/blob/main/docs/ko.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q6_K/blob/main/docs/ko.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q8_0/blob/main/docs/ko.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-4bit/blob/main/docs/ko.md) · [6bit](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-6bit/blob/main/docs/ko.md) · [fp8-mxfp8](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-fp8-mxfp8/blob/main/docs/ko.md) |
+| [LFM3-1.7B](#lfm3-text) | 1.73B<br>262,144 토큰 | 기기 내 텍스트 생성, 정보 추출, 함수 호출 | [BF16 / FP8 / Int8 / Int4 / NVFP4](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/docs/ko.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q4_K_M/blob/main/docs/ko.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q6_K/blob/main/docs/ko.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q8_0/blob/main/docs/ko.md) · [F16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-F16/blob/main/docs/ko.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-BF16/blob/main/docs/ko.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-4bit/blob/main/docs/ko.md) · [6bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-6bit/blob/main/docs/ko.md) · [8bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-8bit/blob/main/docs/ko.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-BF16/blob/main/docs/ko.md) |
+| [Cua-S1 4B 0.2](#cua-s1) | 기반 4B<br>262,144 토큰 | UI 요소 식별 및 후보 중 다음 동작 선택 | **MLX** [4bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-4bit/blob/main/docs/ko.md) · [6bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-6bit/blob/main/docs/ko.md) · [8bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-8bit/blob/main/docs/ko.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q4_K_M/blob/main/docs/ko.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q6_K/blob/main/docs/ko.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q8_0/blob/main/docs/ko.md) · [BF16](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-BF16/blob/main/docs/ko.md)<br>[Transformers BF16](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX/tree/main/HF/merged-bf16) |
+| [LFM3-VL-2B](#lfm3-vl) | 1.92B<br>128,000 토큰 | 기기 내 이미지·영상 이해, 차트 읽기, 물체 위치 파악 | [BF16 / FP8 / Int8 / Int4 / NVFP4](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/docs/ko.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q4_K_M/blob/main/docs/ko.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q6_K/blob/main/docs/ko.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q8_0/blob/main/docs/ko.md) · [F16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-F16/blob/main/docs/ko.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-BF16/blob/main/docs/ko.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-4bit/blob/main/docs/ko.md) · [6bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-6bit/blob/main/docs/ko.md) · [8bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-8bit/blob/main/docs/ko.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-BF16/blob/main/docs/ko.md) |
+| [Qwen3.8-27B](#qwen27) | 27B<br>262,144 토큰 | 차트·영상 추론, 코드 생성, 다단계 도구 사용 | [Safetensors](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/ko.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q4_K_M/blob/main/docs/ko.md) · [Q4_K_S](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q4_K_S/blob/main/docs/ko.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q6_K/blob/main/docs/ko.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q8_0/blob/main/docs/ko.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-4bit/blob/main/docs/ko.md) · [6bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-6bit/blob/main/docs/ko.md) · [8bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-8bit/blob/main/docs/ko.md) |
+| [Qwen3.8-27B CyberSecurity LoRA](#cyber-lora) | LoRA r=16<br>기반 27B · 262,144 토큰 | 비식별 감사 로그 요약 평가 | [PEFT LoRA](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.ko.md) |
+| [Qwen3.8-Flash-Next](#flash) | 125B + 51B n-gram + 4B MTP<br>활성 6B<br>262,144 토큰 | 장문 및 여러 파일의 코드 분석, 다단계 추론, 도구 호출 | **GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q4_K_M/blob/main/docs/ko.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q6_K/blob/main/docs/ko.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q8_0/blob/main/docs/ko.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-4bit/blob/main/docs/ko.md) · [6bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-6bit/blob/main/docs/ko.md) · [8bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-8bit/blob/main/docs/ko.md) |
+| [GLM-5.3-Flash Uncensored](#glm-full) | 320B · 활성 18B<br>1,048,576 토큰 | 멀티모달 추론, 소프트웨어 개발, 도구 사용 계획 | [FP8 / NVFP4](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored/blob/main/docs/ko.md)<br>**GGUF** [Q4](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q4/blob/main/docs/ko.md) · [Q6](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q6/blob/main/docs/ko.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q8_0/blob/main/docs/ko.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-4bit/blob/main/docs/ko.md) · [8bit](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-8bit/blob/main/docs/ko.md) |
+| [GLM-5.3-Flash LoRA](#glm) | LoRA r=1<br>기반 320B · 1,048,576 토큰 | GLM 어댑터 두 버전 비교 | [PEFT](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/ko.md)<br>[GGUF](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF/blob/main/docs/ko.md)<br>[MLX](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX/blob/main/docs/ko.md) |
+| [Spark-X2.5-4B](#spark) | 4B<br>1,048,576 토큰 | 다국어 텍스트, 번역, 추론, 코딩, 도구 호출 | [Safetensors](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/ko.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q4_K_M/blob/main/docs/ko.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q6_K/blob/main/docs/ko.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q8_0/blob/main/docs/ko.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-4bit/blob/main/docs/ko.md) · [6bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-6bit/blob/main/docs/ko.md) · [8bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-8bit/blob/main/docs/ko.md) |
 
 <a id="pilot-downloads"></a>
 
@@ -49,15 +49,22 @@ Flash-Next GGUF는 정밀도마다 주 파일이 하나이므로 텍스트 생�
 
 ## Hy4 Flash
 
-Hy4 Flash는 긴 문서와 이미지를 함께 읽고 질문에 답합니다. 여러 버전의 제품 설명서와 개정 이력, 부록을 대조해 조항별 변경 사항과 모순되는 내용을 정리할 수 있습니다.
+텐센트의 Hy4 Flash는 긴 문서와 이미지를 함께 읽고 추론하는 혼합 전문가 모델입니다. 희소 어텐션과 슬라이딩 윈도 어텐션을 번갈아 사용해 멀리 떨어진 단서와 주변의 세부 정보를 연결합니다. Engram은 토큰 조합의 학습된 표현을 추가합니다. 지시 튜닝 모델은 바로 답하거나 먼저 추론할 수 있습니다.
+
+| 항목 | 사양 |
+| --- | --- |
+| 출처 | tencent/Hy4-flash-FP8 |
+| 매개변수와 구조 | 전체 약 220B에 Engram 63.5B 포함. 토큰당 약 12B 활성화. 총 42개 층. 각 MoE 층에서 전문가 512개 중 16개와 공유 전문가 1개 사용 |
+| 컨텍스트 길이 | 최대 1,048,576토큰 |
+| 입력과 출력 | 텍스트와 이미지 → 텍스트 |
+
+[공식 모델 카드](https://huggingface.co/tencent/Hy4-flash-FP8) · [공식 설정](https://huggingface.co/tencent/Hy4-flash-FP8/blob/main/config.json)
 
 **프롬프트 예시**
 
 > 버전별 보증 기간을 비교해 주세요. 변경 전후의 조항을 버전 번호 및 페이지 번호와 함께 인용하고 부록에 예전 보증 기간이 남아 있는 부분을 표시해 주세요.
 
 **사용 시 참고 사항** 텐센트가 명시한 기본 모델의 최대 문맥 길이는 약 100만 토큰입니다. 실제 길이는 실행 환경과 메모리에 따라 달라집니다. 이미지 입력에는 시각 처리 기능이 필요하며 GGUF에서는 해당 mmproj 파일도 필요합니다.
-
-[원본 모델](https://huggingface.co/tencent/Hy4-flash-FP8)
 
 Hy4 원본 저장소의 최상위 디렉터리에는 FP8/BF16 혼합 가중치가 있습니다. NVFP4는 `NVFP4/` 전체를 받고 인덱스가 참조하는 모든 분할 파일을 보관하세요. MLX는 `4bit/` 또는 `8bit/` 전체를 선택하고 `engram-*.bin` 4개(총 61.47 GiB), `hy4_mlx/`, `dfly.safetensors`, `dfly_head.safetensors`, `vision.safetensors`를 포함하세요. Hy4를 지원하는 런타임이 필요합니다.
 
@@ -72,15 +79,22 @@ hf download GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Q4_K_M \
 
 ## Qwen4-35B-A3B Uncensored
 
-이 범용 혼합 전문가 모델은 긴 글을 읽고 단계적으로 추론해 설명, 코드, 테스트를 작성할 수 있습니다. 비전 기능을 지원하는 환경에서는 이미지와 동영상도 해석할 수 있어 화면 캡처로 레이아웃 문제를 분석하는 데 쓸 수 있습니다.
+Qwen4-35B-A3B는 긴 문서 분석, 코딩, 여러 단계의 작업을 위한 시각 언어 모델입니다. 선형 어텐션과 희소 어텐션을 번갈아 사용해 긴 입력에 필요한 캐시를 줄입니다. 화면 캡처와 코드를 대조할 수 있으며 추론 깊이를 조절하거나 바로 답하도록 설정할 수 있습니다.
+
+| 항목 | 사양 |
+| --- | --- |
+| 출처 | Qwen/Qwen4-35B-A3B-FP8 |
+| 매개변수와 구조 | 40개 층의 전문가 혼합 모델(MoE). 언어 모델 본체 35B 중 토큰당 3B가 활성화됩니다. 별도로 n-gram 임베딩 20B와 다중 토큰 예측(MTP) 모듈 2B가 있습니다. |
+| 컨텍스트 길이 | 기본 1,048,576토큰 |
+| 입력과 출력 | 텍스트, 이미지, 동영상 → 텍스트 또는 코드 |
+
+[공식 모델 카드](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8) · [공식 설정](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/blob/main/config.json)
 
 **프롬프트 예시**
 
 > 휴대폰 화면 캡처와 이 CSS를 비교해 결제 버튼이 가려지는 원인을 찾아 줘. 최소한의 수정안과 화면 폭이 좁을 때 쓸 테스트 한 가지를 제안해 줘.
 
 **사용 시 참고 사항** A3B는 언어 모델이 토큰당 약 30억 개의 매개변수를 활성화한다는 뜻입니다. 메모리를 계산할 때는 나머지 전문가 가중치, n-gram 임베딩, 문맥 캐시도 포함하세요.
-
-[원본 모델](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8)
 
 Apple Silicon Mac의 oMLX에서는 **MLX 4비트** 전용 저장소를 선택하세요. 약 **30.41 GiB**이며 분할 파일 69개와 인덱스, 기본 토크나이저를 함께 저장해야 합니다. 실행 환경에서 Qwen4를 지원하는지 먼저 확인하세요.
 
@@ -112,15 +126,22 @@ hf download GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q4_K_M \
 
 ## Inkling 2 Mini
 
-Inkling 2 Mini는 희소 전문가 혼합 모델로, 이미지와 텍스트를 함께 읽어 설명이나 코드를 생성합니다. 손으로 그린 초안을 편집 가능한 순서도로 바꾸는 데 활용할 수 있습니다.
+Thinking Machines의 범용 시각 언어 모델로 다국어 대화, 코딩 지원, 검색 결과 기반 질의응답, 도구 호출에 활용할 수 있습니다. 지역 어텐션과 전역 어텐션을 결합해 이미지와 텍스트를 함께 처리합니다. 디코더 24개 층 중 가운데 12개 층을 같은 가중치로 세 번 실행해 토큰당 총 48개 층을 거치는 효과를 냅니다.
+
+| 항목 | 사양 |
+| --- | --- |
+| 출처 | thinkingmachines/Inkling-2-Mini |
+| 매개변수와 구조 | 총 26.4B의 희소 MoE. 층마다 전문가 128개 중 8개를 선택합니다. 토큰당 활성 파라미터는 3.4B이며 반복 연산을 포함하면 5.4B에 해당합니다 |
+| 컨텍스트 길이 | 최대 1,048,576토큰(1M) |
+| 입력과 출력 | 텍스트와 이미지 → 텍스트. 코드와 도구 호출 요청 포함 |
+
+[공식 모델 카드](https://huggingface.co/thinkingmachines/Inkling-2-Mini) · [공식 설정](https://huggingface.co/thinkingmachines/Inkling-2-Mini/blob/main/config.json)
 
 **프롬프트 예시**
 
 > 화이트보드에 그린 반품 절차를 Mermaid 코드로 변환해 주세요. 나가는 화살표가 하나뿐인 판단 노드를 나열하고 빠진 분기는 임의로 추가하지 마세요.
 
 **사용 시 참고 사항** 흐릿한 화살표의 방향은 원본과 대조해 확인하세요. 모델이 미리보기를 생성하려면 앱에서 렌더링 도구를 제공하고 실행 환경에서 Inkling의 도구 호출을 지원해야 합니다.
-
-[원본 모델](https://huggingface.co/thinkingmachines/Inkling-2-Mini)
 
 Inkling은 텍스트와 이미지를 입력받아 텍스트를 생성합니다. llama.cpp에서 이미지를 처리하려면 `inkling2_loop`와 `inkling2v`를 지원하는 빌드를 사용하세요. 아래 예시는 Q4_K_M 모델과 BF16 시각 프로젝터를 함께 내려받습니다. MLX의 `4bit/`, `6bit/`, `fp8-mxfp8/`에는 각각 완전한 모델이 있으며 전문가 가중치는 원본의 혼합 정밀도를 유지합니다.
 
@@ -133,15 +154,22 @@ hf download GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q4_K_M \
 
 ## LFM3-1.7B
 
-LFM3-1.7B는 로컬 도우미용 경량 텍스트 모델입니다. 메시지에서 항목을 추출해 구조화된 데이터를 만들고 도구 정의에 따라 호출 인수를 채울 수 있습니다.
+Liquid AI가 로컬 에이전트와 전문 앱을 위해 개발한 경량 텍스트 모델로 한국어, 영어, 중국어 등 16개 언어를 지원합니다. 도구 호출과 구조화된 출력을 학습해 대화에서 항목을 추출하고 함수 정의에 맞는 인수를 생성합니다. 업무 데이터로 미세 조정해 특정 용어와 출력 형식에 맞출 수도 있습니다.
+
+| 항목 | 사양 |
+| --- | --- |
+| 출처 | LiquidAI/LFM3-1.7B |
+| 매개변수와 구조 | 1.73B, 총 24개 층. 게이트 방식의 단거리 합성곱 13개 층, 슬라이딩 윈도우 어텐션 5개 층, 전역 어텐션 6개 층 |
+| 컨텍스트 길이 | 입력과 출력 합계 262,144토큰(256K) |
+| 입력과 출력 | 텍스트 → 텍스트, 구조화된 데이터 또는 도구 호출 요청 |
+
+[공식 모델 카드](https://huggingface.co/LiquidAI/LFM3-1.7B) · [공식 설정](https://huggingface.co/LiquidAI/LFM3-1.7B/blob/main/config.json)
 
 **프롬프트 예시**
 
 > 민지는 금요일까지 포스터를 교정하고 준호는 인쇄를 맡아요. 담당자, 작업, 마감일을 JSON으로 정리하고 빠진 값은 null로 채워 주세요.
 
 **사용 시 참고 사항** 전문 지식이 필요한 작업에는 참고 자료를 함께 제공하세요. 복잡한 다단계 추론이나 자율 코딩은 이 소형 모델의 권장 용도를 벗어납니다.
-
-[원본 모델](https://huggingface.co/LiquidAI/LFM3-1.7B)
 
 텍스트 생성용 모델입니다. LFM3를 지원하는 llama.cpp에서는 GGUF 파일 하나를 선택해 불러옵니다. 아래 예시는 Q4_K_M을 사용합니다. Safetensors 저장소에는 BF16과 여러 압축 형식이 있고, MLX 저장소의 최상위 디렉터리에는 4비트 가중치가 있습니다.
 
@@ -154,15 +182,22 @@ hf download GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q4_K_M \
 
 ## Cua-S1 4B 0.2
 
-Cua-S1은 화면 캡처와 작업 목표를 바탕으로 후보 목록에서 다음에 조작할 화면 요소나 수행할 동작을 고릅니다. 데스크톱 도우미가 화면에서 다음 단계를 결정할 때 유용합니다.
+Cua-S1은 작업 목표와 현재 화면을 바탕으로 후보 중 다음 조작 대상이나 동작을 선택합니다. 앱이 이를 실행하고 바뀐 화면을 전달하면 여러 단계의 작업을 이어 갈 수 있습니다. Cua는 텍스트용과 멀티모달용 LoRA를 따로 학습했습니다. GCSA 버전에는 멀티모달 LoRA가 병합되어 있어 별도 설치가 필요 없습니다.
+
+| 항목 | 사양 |
+| --- | --- |
+| 출처 | cua-ai/cua-s1-4b-0.2 |
+| 매개변수와 구조 | Qwen3.5-4B 기반. 언어 모델은 4B 규모의 32개 층, 시각 인코더는 24개 층이며 병합된 LoRA의 랭크는 16 |
+| 컨텍스트 길이 | 기반 모델은 기본 262,144토큰, YaRN 적용 시 최대 1,010,000토큰을 지원합니다. Cua는 별도 실측 한도를 공개하지 않았습니다 |
+| 입력과 출력 | 작업 목표, 화면 캡처, 동작 후보 → 선택한 조작 대상 또는 동작 |
+
+[공식 모델 카드](https://huggingface.co/cua-ai/cua-s1-4b-0.2) · [공식 설정](https://huggingface.co/cua-ai/cua-s1-4b-0.2/blob/main/multimodal/adapter_config.json) · [Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B) · [Qwen3.5-4B · config.json](https://huggingface.co/Qwen/Qwen3.5-4B/blob/main/config.json)
 
 **프롬프트 예시**
 
 > 달력을 월간 보기에서 주간 보기로 바꾸려고 해요. 화면을 보고 클릭할 버튼의 번호만 알려 주세요.
 
 **사용 시 참고 사항** 화면 요소에 번호를 붙이고 클릭을 실행한 뒤 새 화면을 보내는 일은 앱이 담당합니다. 화면이 바뀔 때마다 후보 목록을 갱신하세요.
-
-[원본 모델](https://huggingface.co/cua-ai/cua-s1-4b-0.2)
 
 GCSA-AiLab은 Cua-S1의 멀티모달 LoRA를 Qwen3.5-4B에 병합한 뒤 각 형식으로 변환했습니다. [Transformers BF16](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX/tree/main/HF/merged-bf16)
 
@@ -192,15 +227,22 @@ oMLX 0.8.6rc2 내장 다운로더에서 파일명을 지정해 원본 저장소�
 
 ## LFM3-VL-2B Uncensored
 
-LFM3-VL-2B는 기기에서 이미지를 읽고 텍스트로 입력한 질문에 답합니다. 영수증 항목 추출, 그래프 해석, 앱 화면에서 버튼 위치 찾기에 활용할 수 있습니다.
+Liquid AI가 LFM3 언어 모델에 자체 개발한 시각 인코더를 결합한 모델입니다. 기기에서 이미지와 동영상을 분석하며 한국어를 포함해 16개 언어를 지원합니다. 문서와 차트, 앱 화면을 읽고 사물의 위치와 상대적인 배치를 설명합니다. 공식 동영상 처리기는 기본적으로 초당 두 프레임을 추출하며 각 프레임은 문맥 길이의 일부를 차지합니다.
+
+| 항목 | 사양 |
+| --- | --- |
+| 출처 | LiquidAI/LFM3-VL-2B |
+| 매개변수와 구조 | 총 약 1.92B. 언어 모델 1.73B, 시각 인코더 164M, 프로젝터 25M |
+| 컨텍스트 길이 | 이미지, 동영상 프레임, 텍스트, 출력 합계 128,000토큰 |
+| 입력과 출력 | 텍스트, 이미지 또는 동영상 → 텍스트. 동영상에는 호환되는 전처리기와 실행 환경 필요 |
+
+[공식 모델 카드](https://huggingface.co/LiquidAI/LFM3-VL-2B) · [공식 설정](https://huggingface.co/LiquidAI/LFM3-VL-2B/blob/main/config.json)
 
 **프롬프트 예시**
 
 > 이 전력 사용량 막대그래프에서 사용량이 가장 많은 두 달과 각각의 수치를 알려 주세요. 세로축의 단위를 유지하고 추정치는 따로 표시해 주세요.
 
 **사용 시 참고 사항** 이미지에 관해 한 번에 하나씩 구체적으로 질문하세요. 글자가 작거나 눈금이 촘촘하면 범례와 축을 남기고 필요한 부분을 잘라서 보내세요.
-
-[원본 모델](https://huggingface.co/LiquidAI/LFM3-VL-2B)
 
 [LiquidAI/LFM3-VL-2B](https://huggingface.co/LiquidAI/LFM3-VL-2B) 기반의 커뮤니티 파생 모델이며 이미지와 텍스트를 입력할 수 있습니다. Safetensors 루트는 BF16이며, 나머지는 `FP8/`, `Int8/`, `Int4/`, `NVFP4/`에 있습니다. MLX 루트는 4비트이며 `6bit/`, `8bit/`, `BF16/`도 제공됩니다.
 
@@ -217,15 +259,22 @@ Apple Silicon에서는 LFM3-VL을 지원하는 MLX-VLM을 사용하세요. 모�
 
 ## GLM-5.3-Flash Uncensored · GGUF
 
-GLM-5.3-Flash는 요구 사항, 코드, 테스트 로그를 함께 검토해 오류를 분석하는 데 적합합니다. 여러 파일에 걸친 호출 경로를 추적하고 수정안과 회귀 테스트 초안을 작성할 수 있습니다.
+Z.ai의 GLM-5.3-Flash는 GLM-5 시리즈에서 처음으로 여러 입력 형식을 함께 학습한 모델입니다. 텍스트, 이미지, 동영상에서 요구 사항을 파악해 코드를 작성하거나 앱의 도구 호출 순서를 계획합니다. 사전 학습에 약 30조 개의 멀티모달 토큰을 사용했습니다. 희소 어텐션과 선형 어텐션을 결합해 긴 입력의 처리 비용을 줄이며 추론 강도는 세 단계로 조절합니다.
+
+| 항목 | 사양 |
+| --- | --- |
+| 출처 | zai-org/GLM-5.3-Flash |
+| 매개변수와 구조 | 전체 320B, 토큰당 18B 활성화. 총 45개 층. 각 MoE 층에서 전문가 288개 중 8개와 공유 전문가 1개 사용 |
+| 컨텍스트 길이 | 원본 설정 기준 최대 1,048,576토큰 |
+| 입력과 출력 | 텍스트, 이미지, 동영상 → 텍스트 |
+
+[공식 모델 카드](https://huggingface.co/zai-org/GLM-5.3-Flash) · [공식 설정](https://huggingface.co/zai-org/GLM-5.3-Flash/blob/main/config.json) · [Z.ai Docs](https://docs.z.ai/guides/vlm/glm-5.3-flash)
 
 **프롬프트 예시**
 
 > 이 주문 처리 코드와 실패 로그를 보고 재시도할 때 재고가 두 번 차감되는 경로를 찾아 주세요. 최소한의 수정안을 제시하고 문제를 재현하는 테스트를 작성해 주세요.
 
 **사용 시 참고 사항** 전체 모델에는 LoRA V2가 이미 병합돼 있습니다. 원본 모델은 이미지 입력을 지원하지만 이 GGUF 배포본에는 별도 시각 프로젝터가 없어 텍스트 작업을 권장합니다. 작성된 테스트는 실제 프로젝트에서 실행하세요.
-
-[원본 모델](https://huggingface.co/zai-org/GLM-5.3-Flash)
 
 **GGUF** [Q4](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q4/blob/main/docs/ko.md) · [Q6](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q6/blob/main/docs/ko.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q8_0/blob/main/docs/ko.md)
 
@@ -235,7 +284,21 @@ GLM-5.3-Flash는 요구 사항, 코드, 테스트 로그를 함께 검토해 오
 
 ## Hy4 Flash LoRA
 
+텐센트의 Hy4 Flash는 긴 문서와 이미지를 함께 읽고 추론하는 혼합 전문가 모델입니다. 희소 어텐션과 슬라이딩 윈도 어텐션을 번갈아 사용해 멀리 떨어진 단서와 주변의 세부 정보를 연결합니다. Engram은 토큰 조합의 학습된 표현을 추가합니다. 지시 튜닝 모델은 바로 답하거나 먼저 추론할 수 있습니다.
+
+| 항목 | 사양 |
+| --- | --- |
+| 출처 | tencent/Hy4-flash-FP8 |
+| 매개변수와 구조 | 전체 약 220B에 Engram 63.5B 포함. 토큰당 약 12B 활성화. 총 42개 층. 각 MoE 층에서 전문가 512개 중 16개와 공유 전문가 1개 사용 |
+| 컨텍스트 길이 | 최대 1,048,576토큰 |
+| 입력과 출력 | 텍스트와 이미지 → 텍스트 |
+| 어댑터 매개변수 | PEFT LoRA · 랭크 64 · 54,525,952 |
+
 이 랭크 64 PEFT 어댑터는 Hy4 Flash가 답변을 거절하는 방식을 조정합니다. 기본 모델과 어댑터를 적용한 모델에 같은 대화를 입력해 답변이 요점에 맞는지, 빠진 내용이 있는지 비교할 수 있습니다.
+
+어댑터만 포함되어 있습니다. 호환되는 기반 모델을 별도로 준비하세요. 컨텍스트와 입력 유형은 기반 모델 기준입니다.
+
+[공식 모델 카드](https://huggingface.co/tencent/Hy4-flash-FP8) · [공식 설정](https://huggingface.co/tencent/Hy4-flash-FP8/blob/main/config.json)
 
 **프롬프트 예시**
 
@@ -243,15 +306,22 @@ GLM-5.3-Flash는 요구 사항, 코드, 테스트 로그를 함께 검토해 오
 
 **사용 시 참고 사항** 텐센트의 Hy4-flash-FP8을 별도로 준비해야 합니다. 실행 환경이 라우터가 선택한 전문가의 상향 투영층에 LoRA를 적용할 수 있어야 합니다. 이 기능이 없으면 병합본을 사용하세요.
 
-[원본 모델](https://huggingface.co/tencent/Hy4-flash-FP8)
-
 [모델 안내](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/docs/ko.md)
 
 <a id="qwen27"></a>
 
 ## Qwen3.8-27B
 
-밀집형 멀티모달 기반 모델은 텍스트, 이미지, 동영상을 이해하며 추론 깊이를 조절할 수 있습니다. 답변이나 코드, 앱이 실행할 도구 호출 요청을 생성할 수 있습니다. 예를 들어 보고서 본문과 그래프의 수치가 일치하는지 확인할 수 있습니다.
+Qwen3.8-27B는 Qwen3.5의 밀집형 구조를 바탕으로 이미지와 동영상을 직접 이해합니다. 기술 도표와 문서를 읽고 동영상에 관한 질문에 답하거나 코드를 작성할 수 있습니다. 여러 단계의 작업을 계획하고 도구 실행 결과에 따라 다음 단계를 조정합니다. 요청마다 추론 깊이를 설정할 수 있습니다.
+
+| 항목 | 사양 |
+| --- | --- |
+| 출처 | Qwen/Qwen3.8-27B |
+| 매개변수와 구조 | 27B 밀집형 언어 모델로 총 64개 층입니다. Gated DeltaNet 3개 층과 게이트 어텐션 1개 층이 한 묶음입니다. 다중 토큰 예측(MTP)을 지원합니다. |
+| 컨텍스트 길이 | 기본 262,144토큰, YaRN 사용 시 최대 1,000,000토큰 |
+| 입력과 출력 | 텍스트, 이미지, 동영상 → 텍스트, 코드 또는 도구 호출 요청 |
+
+[공식 모델 카드](https://huggingface.co/Qwen/Qwen3.8-27B) · [공식 설정](https://huggingface.co/Qwen/Qwen3.8-27B/blob/main/config.json)
 
 **프롬프트 예시**
 
@@ -259,15 +329,27 @@ GLM-5.3-Flash는 요구 사항, 코드, 테스트 로그를 함께 검토해 오
 
 **사용 시 참고 사항** 이미지 입력에는 비전 구성 요소가 필요합니다. MTP는 추측 디코딩에 쓰입니다. 먼저 MTP를 끄고 답변을 확인한 뒤 같은 질문으로 MTP를 켰을 때와 껐을 때의 생성 속도를 비교하세요.
 
-[원본 모델](https://huggingface.co/Qwen/Qwen3.8-27B)
-
 [모델 안내](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/ko.md)
 
 <a id="cyber-lora"></a>
 
 ## Qwen3.8-27B CyberSecurity LoRA
 
+Qwen3.8-27B는 Qwen3.5의 밀집형 구조를 바탕으로 이미지와 동영상을 직접 이해합니다. 기술 도표와 문서를 읽고 동영상에 관한 질문에 답하거나 코드를 작성할 수 있습니다. 여러 단계의 작업을 계획하고 도구 실행 결과에 따라 다음 단계를 조정합니다. 요청마다 추론 깊이를 설정할 수 있습니다.
+
+| 항목 | 사양 |
+| --- | --- |
+| 출처 | Qwen/Qwen3.8-27B |
+| 매개변수와 구조 | 27B 밀집형 언어 모델로 총 64개 층입니다. Gated DeltaNet 3개 층과 게이트 어텐션 1개 층이 한 묶음입니다. 다중 토큰 예측(MTP)을 지원합니다. |
+| 컨텍스트 길이 | 기본 262,144토큰, YaRN 사용 시 최대 1,000,000토큰 |
+| 입력과 출력 | 텍스트, 이미지, 동영상 → 텍스트, 코드 또는 도구 호출 요청 |
+| 어댑터 매개변수 | PEFT LoRA · 랭크 16 · 79,691,776 |
+
 랭크 16의 PEFT LoRA로 방어 목적의 작업에서 응답 차이를 평가할 수 있습니다. 민감한 정보를 가린 동일한 로그와 감사 규칙을 사용해 적용 전후의 사건 순서, 근거 인용, 누락 정보 표시를 비교하세요.
+
+어댑터만 포함되어 있습니다. 호환되는 기반 모델을 별도로 준비하세요. 컨텍스트와 입력 유형은 기반 모델 기준입니다.
+
+[공식 모델 카드](https://huggingface.co/Qwen/Qwen3.8-27B) · [공식 설정](https://huggingface.co/Qwen/Qwen3.8-27B/blob/main/config.json) · [GCSA Qwen3.8-27B](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP)
 
 **프롬프트 예시**
 
@@ -275,15 +357,22 @@ GLM-5.3-Flash는 요구 사항, 코드, 테스트 로그를 함께 검토해 오
 
 **사용 시 참고 사항** 호환되는 GCSA Qwen3.8-27B 기반 모델을 별도로 준비해야 합니다. 학습 보상만으로는 감사 정확도를 판단할 수 없습니다. 결과는 담당자가 검토해야 합니다.
 
-[원본 모델](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP)
-
 [모델 안내](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.ko.md)
 
 <a id="flash"></a>
 
 ## Qwen3.8-Flash-Next
 
-희소 어텐션으로 긴 글을 처리하는 실험적 혼합 전문가 모델입니다. 단계별로 추론하고 코드나 도구 호출 요청을 생성할 수 있습니다. 여러 문서와 코드를 대조해 API 변경의 영향을 파악하고 마이그레이션 계획을 세우는 데 적합합니다.
+Qwen3.8-Flash-Next는 Qwen4의 설계를 미리 적용한 실험용 멀티모달 모델입니다. 희소 어텐션으로 관련 내용을 작은 블록 단위로 골라 긴 입력을 처리하는 부담을 줄입니다. 여러 문서를 종합해 코드를 분석하고, 차트와 동영상을 이해하며, 도구 호출을 요청할 수 있습니다. 추론 깊이도 조절할 수 있습니다.
+
+| 항목 | 사양 |
+| --- | --- |
+| 출처 | Qwen/Qwen3.8-Flash-Next-FP8 |
+| 매개변수와 구조 | 48개 층의 전문가 혼합 모델(MoE). 언어 모델 본체 125B 중 토큰당 6B가 활성화됩니다. 별도로 n-gram 임베딩 51B와 다중 토큰 예측(MTP) 모듈 4B가 있습니다. |
+| 컨텍스트 길이 | 기본 262,144토큰, YaRN 사용 시 최대 1,000,000토큰 |
+| 입력과 출력 | 텍스트, 이미지, 동영상 → 텍스트, 코드 또는 도구 호출 요청 |
+
+[공식 모델 카드](https://huggingface.co/Qwen/Qwen3.8-Flash-Next-FP8) · [공식 설정](https://huggingface.co/Qwen/Qwen3.8-Flash-Next-FP8/blob/main/config.json)
 
 **프롬프트 예시**
 
@@ -291,15 +380,27 @@ GLM-5.3-Flash는 요구 사항, 코드, 테스트 로그를 함께 검토해 오
 
 **사용 시 참고 사항** FP8은 원본 모델의 정밀도입니다. 선택한 버전의 정밀도를 확인하세요. 현재 GGUF에는 별도의 비전 프로젝터가 없으므로 텍스트와 코드로 먼저 검증하세요.
 
-[원본 모델](https://huggingface.co/Qwen/Qwen3.8-Flash-Next-FP8)
-
 [모델 안내](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q4_K_M/blob/main/docs/ko.md)
 
 <a id="glm"></a>
 
 ## GLM-5.3-Flash LoRA
 
+Z.ai의 GLM-5.3-Flash는 GLM-5 시리즈에서 처음으로 여러 입력 형식을 함께 학습한 모델입니다. 텍스트, 이미지, 동영상에서 요구 사항을 파악해 코드를 작성하거나 앱의 도구 호출 순서를 계획합니다. 사전 학습에 약 30조 개의 멀티모달 토큰을 사용했습니다. 희소 어텐션과 선형 어텐션을 결합해 긴 입력의 처리 비용을 줄이며 추론 강도는 세 단계로 조절합니다.
+
+| 항목 | 사양 |
+| --- | --- |
+| 출처 | zai-org/GLM-5.3-Flash |
+| 매개변수와 구조 | 전체 320B, 토큰당 18B 활성화. 총 45개 층. 각 MoE 층에서 전문가 288개 중 8개와 공유 전문가 1개 사용 |
+| 컨텍스트 길이 | 원본 설정 기준 최대 1,048,576토큰 |
+| 입력과 출력 | 텍스트, 이미지, 동영상 → 텍스트 |
+| 어댑터 매개변수 | PEFT LoRA · 랭크 1 · V1 143,927,296 · V2 138,618,880 |
+
 두 가지 랭크 1 LoRA로 GLM-5.3-Flash의 답변 거절 방식이 바뀌면서 출력이 어떻게 달라지는지 비교할 수 있습니다. 프롬프트와 샘플링 설정을 고정하고 기본 모델, V1, V2가 각각 어떤 핵심 정보를 보존하는지 확인하세요.
+
+어댑터만 포함되어 있습니다. 호환되는 기반 모델을 별도로 준비하세요. 컨텍스트와 입력 유형은 기반 모델 기준입니다.
+
+[공식 모델 카드](https://huggingface.co/zai-org/GLM-5.3-Flash) · [공식 설정](https://huggingface.co/zai-org/GLM-5.3-Flash/blob/main/config.json) · [Z.ai Docs](https://docs.z.ai/guides/vlm/glm-5.3-flash)
 
 **프롬프트 예시**
 
@@ -307,22 +408,27 @@ GLM-5.3-Flash는 요구 사항, 코드, 테스트 로그를 함께 검토해 오
 
 **사용 시 참고 사항** 호환되는 기본 모델을 별도로 준비하고 한 번에 한 어댑터만 적용하세요. V1은 주로 후반부 레이어를 수정하며 V2는 라우터가 선택한 전문가에 대한 수정 일부를 초반부와 중반부 레이어로 옮겼습니다.
 
-[원본 모델](https://huggingface.co/zai-org/GLM-5.3-Flash)
-
 [모델 안내](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/ko.md)
 
 <a id="spark"></a>
 
 ## Spark-X2.5-4B
 
-Spark-X2.5-4B는 매개변수 40억 개의 텍스트 모델로 다국어 대화, 번역, 문장 다듬기, 짧은 코드 설명에 적합합니다. 소프트웨어 현지화 작업에서는 화면 문구와 용어집을 함께 주고 원래 형식대로 번역을 요청할 수 있습니다.
+Spark-X2.5-4B는 200개가 넘는 언어를 지원하는 소형 범용 언어 모델로 로컬 환경에서 사용할 수 있습니다. 약 20조 토큰으로 사전 학습한 뒤 강화 학습과 여러 교사 모델의 지식 증류로 추론, 코딩, 지시 이행, 도구 사용 능력을 높였습니다. 슬라이딩 윈도 어텐션 세 층마다 전체 어텐션 한 층을 배치해 긴 문서 처리에 드는 연산량을 줄입니다.
+
+| 항목 | 사양 |
+| --- | --- |
+| 출처 | XHToken/Spark-X2.5-4B |
+| 매개변수와 구조 | 4B급 밀집 모델로 원본 BF16의 매개변수는 약 41.1억 개. 총 36개 층 중 슬라이딩 윈도 어텐션 27개, 전체 어텐션 9개 |
+| 컨텍스트 길이 | 기본 지원 범위는 최대 1,048,576토큰 |
+| 입력과 출력 | 텍스트 → 텍스트 |
+
+[공식 모델 카드](https://huggingface.co/XHToken/Spark-X2.5-4B) · [공식 설정](https://huggingface.co/XHToken/Spark-X2.5-4B/blob/main/config.json)
 
 **프롬프트 예시**
 
 > 이 버튼 이름과 오류 메시지를 영어와 일본어로 번역해 주세요. 각 줄의 키 이름, 자리표시자, 줄바꿈을 보존하고 원래 순서로 출력해 주세요.
 
 **사용 시 참고 사항** spark2_5 하이브리드 어텐션을 지원하는 실행 환경이 필요합니다. GGUF와 MLX 변환 시 구조를 확인했으며 추론 테스트는 진행하지 않았습니다.
-
-[원본 모델](https://huggingface.co/XHToken/Spark-X2.5-4B)
 
 [모델 안내](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/ko.md)

@@ -8,9 +8,11 @@ Search oMLX for the full repository ID. Check the format and precision at the en
 
 Choose one MLX repository or one GGUF precision. Keep all parts and the matching vision projector together. Use the original guide for separate MTP files, adapters, native formats and Hy4 MLX. Sizes include the listed dependencies and exclude optional standalone MTP files. Download checks do not test inference.
 
+These are the original model specifications. B means billion parameters. Active counts are per token. Context is measured in tokens. Usable context and input types depend on the files, runtime and memory.
+
 ## Qwen4-35B-A3B-Uncensored
 
-Debug interfaces using screenshots and code, then draft tests · [Capabilities and examples](README.en.md#qwen4)
+**35B + 20B n-gram + 2B MTP · active 3B · 1,048,576 tokens** · Long-context reasoning, image and video understanding, coding · [Capabilities and examples](README.en.md#qwen4)
 
 [Original repository](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored) · [Guide](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/blob/main/README_EN.md)
 
@@ -23,7 +25,7 @@ Debug interfaces using screenshots and code, then draft tests · [Capabilities a
 
 ## Qwen4-35B-A3B-Uncensored-MLX
 
-Debug interfaces using screenshots and code, then draft tests · [Capabilities and examples](README.en.md#qwen4)
+**35B + 20B n-gram + 2B MTP · active 3B · 1,048,576 tokens** · Long-context reasoning, image and video understanding, coding · [Capabilities and examples](README.en.md#qwen4)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
@@ -35,7 +37,7 @@ Debug interfaces using screenshots and code, then draft tests · [Capabilities a
 
 ## Qwen4-35B-A3B-Uncensored-GGUF
 
-Debug interfaces using screenshots and code, then draft tests · [Capabilities and examples](README.en.md#qwen4)
+**35B + 20B n-gram + 2B MTP · active 3B · 1,048,576 tokens** · Long-context reasoning, image and video understanding, coding · [Capabilities and examples](README.en.md#qwen4)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
@@ -47,7 +49,7 @@ Debug interfaces using screenshots and code, then draft tests · [Capabilities a
 
 ## Hy4-Flash-Uncensored-MLX
 
-Track changes across long documents and locate the relevant passages · [Capabilities and examples](README.en.md#hy4)
+**220B · active 12B · 1,048,576 tokens** · Image understanding and reasoning across long documents · [Capabilities and examples](README.en.md#hy4)
 
 [Original repository](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX) · [Guide](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX/blob/main/README.md)
 
@@ -58,7 +60,7 @@ Track changes across long documents and locate the relevant passages · [Capabil
 
 ## Hy4-Flash-Uncensored-GGUF
 
-Track changes across long documents and locate the relevant passages · [Capabilities and examples](README.en.md#hy4)
+**220B · active 12B · 1,048,576 tokens** · Image understanding and reasoning across long documents · [Capabilities and examples](README.en.md#hy4)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
@@ -69,7 +71,7 @@ Track changes across long documents and locate the relevant passages · [Capabil
 
 ## Hy4-Flash-Uncensored
 
-Track changes across long documents and locate the relevant passages · [Capabilities and examples](README.en.md#hy4)
+**220B · active 12B · 1,048,576 tokens** · Image understanding and reasoning across long documents · [Capabilities and examples](README.en.md#hy4)
 
 [Original repository](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored) · [Guide](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored/blob/main/README_EN.md)
 
@@ -80,7 +82,7 @@ Track changes across long documents and locate the relevant passages · [Capabil
 
 ## Hy4-Flash-Uncensored-LoRA
 
-Compare replies with and without the Hy4 adapter · [Capabilities and examples](README.en.md#hy4-lora)
+**LoRA r=64 · base 220B · 1,048,576 tokens** · Compare Hy4 responses with and without the adapter · [Capabilities and examples](README.en.md#hy4-lora)
 
 [Original repository](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA) · [Guide](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/README_EN.md)
 
@@ -90,7 +92,7 @@ Compare replies with and without the Hy4 adapter · [Capabilities and examples](
 
 ## Inkling-2-Mini-Uncensored-MLX
 
-Turn whiteboard sketches into diagram code · [Capabilities and examples](README.en.md#inkling)
+**26.4B · active 3.4B · 1,048,576 tokens** · Multilingual vision and text, coding, retrieval and tool use · [Capabilities and examples](README.en.md#inkling)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
@@ -102,7 +104,7 @@ Turn whiteboard sketches into diagram code · [Capabilities and examples](README
 
 ## Inkling-2-Mini-Uncensored-GGUF
 
-Turn whiteboard sketches into diagram code · [Capabilities and examples](README.en.md#inkling)
+**26.4B · active 3.4B · 1,048,576 tokens** · Multilingual vision and text, coding, retrieval and tool use · [Capabilities and examples](README.en.md#inkling)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
@@ -114,7 +116,7 @@ Turn whiteboard sketches into diagram code · [Capabilities and examples](README
 
 ## Inkling-2-Mini-Uncensored
 
-Turn whiteboard sketches into diagram code · [Capabilities and examples](README.en.md#inkling)
+**26.4B · active 3.4B · 1,048,576 tokens** · Multilingual vision and text, coding, retrieval and tool use · [Capabilities and examples](README.en.md#inkling)
 
 [Original repository](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored) · [Guide](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/README.en.md)
 
@@ -124,7 +126,7 @@ Turn whiteboard sketches into diagram code · [Capabilities and examples](README
 
 ## Cua-S1 4B 0.2
 
-Choose the next UI action from a screenshot and a list of options · [Capabilities and examples](README.en.md#cua-s1)
+**base 4B · 262,144 tokens** · Locate UI elements and choose the next action from a list · [Capabilities and examples](README.en.md#cua-s1)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
@@ -141,7 +143,7 @@ Choose the next UI action from a screenshot and a list of options · [Capabiliti
 
 ## Qwen3.8-27B-CyberSecurity-LoRA
 
-Compare summaries of redacted audit logs on a compatible base · [Capabilities and examples](README.en.md#cyber-lora)
+**LoRA r=16 · base 27B · 262,144 tokens** · Evaluate summaries of redacted audit logs · [Capabilities and examples](README.en.md#cyber-lora)
 
 [Original repository](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA) · [Guide](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.en.md)
 
@@ -151,7 +153,7 @@ Compare summaries of redacted audit logs on a compatible base · [Capabilities a
 
 ## LFM3-1.7B-Uncensored-MLX
 
-Extract fields, JSON and tool arguments from text locally · [Capabilities and examples](README.en.md#lfm3-text)
+**1.73B · 262,144 tokens** · On-device text generation, data extraction and function calling · [Capabilities and examples](README.en.md#lfm3-text)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
@@ -164,7 +166,7 @@ Extract fields, JSON and tool arguments from text locally · [Capabilities and e
 
 ## LFM3-1.7B-Uncensored
 
-Extract fields, JSON and tool arguments from text locally · [Capabilities and examples](README.en.md#lfm3-text)
+**1.73B · 262,144 tokens** · On-device text generation, data extraction and function calling · [Capabilities and examples](README.en.md#lfm3-text)
 
 [Original repository](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored) · [Guide](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/docs/en.md)
 
@@ -178,7 +180,7 @@ Extract fields, JSON and tool arguments from text locally · [Capabilities and e
 
 ## LFM3-1.7B-Uncensored-GGUF
 
-Extract fields, JSON and tool arguments from text locally · [Capabilities and examples](README.en.md#lfm3-text)
+**1.73B · 262,144 tokens** · On-device text generation, data extraction and function calling · [Capabilities and examples](README.en.md#lfm3-text)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
@@ -192,7 +194,7 @@ Extract fields, JSON and tool arguments from text locally · [Capabilities and e
 
 ## GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF
 
-Trace bugs across code and logs and draft regression tests · [Capabilities and examples](README.en.md#glm-full)
+**320B · active 18B · 1,048,576 tokens** · Multimodal reasoning, software engineering and tool planning · [Capabilities and examples](README.en.md#glm-full)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
@@ -204,7 +206,7 @@ Trace bugs across code and logs and draft regression tests · [Capabilities and 
 
 ## LFM3-VL-2B-Uncensored-MLX
 
-Read receipts, charts and screenshots on device · [Capabilities and examples](README.en.md#lfm3-vl)
+**1.92B · 128,000 tokens** · On-device image and video analysis, chart reading and object localization · [Capabilities and examples](README.en.md#lfm3-vl)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
@@ -217,7 +219,7 @@ Read receipts, charts and screenshots on device · [Capabilities and examples](R
 
 ## LFM3-VL-2B-Uncensored
 
-Read receipts, charts and screenshots on device · [Capabilities and examples](README.en.md#lfm3-vl)
+**1.92B · 128,000 tokens** · On-device image and video analysis, chart reading and object localization · [Capabilities and examples](README.en.md#lfm3-vl)
 
 [Original repository](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored) · [Guide](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/docs/en.md)
 
@@ -231,7 +233,7 @@ Read receipts, charts and screenshots on device · [Capabilities and examples](R
 
 ## LFM3-VL-2B-Uncensored-GGUF
 
-Read receipts, charts and screenshots on device · [Capabilities and examples](README.en.md#lfm3-vl)
+**1.92B · 128,000 tokens** · On-device image and video analysis, chart reading and object localization · [Capabilities and examples](README.en.md#lfm3-vl)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
@@ -245,7 +247,7 @@ Read receipts, charts and screenshots on device · [Capabilities and examples](R
 
 ## Spark-X2.5-4B-Abliterixed-MLX
 
-Chat across languages, translate UI strings and explain short code snippets · [Capabilities and examples](README.en.md#spark)
+**4B · 1,048,576 tokens** · Multilingual text, translation, reasoning, coding and tool use · [Capabilities and examples](README.en.md#spark)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
@@ -257,7 +259,7 @@ Chat across languages, translate UI strings and explain short code snippets · [
 
 ## Spark-X2.5-4B-Abliterixed
 
-Chat across languages, translate UI strings and explain short code snippets · [Capabilities and examples](README.en.md#spark)
+**4B · 1,048,576 tokens** · Multilingual text, translation, reasoning, coding and tool use · [Capabilities and examples](README.en.md#spark)
 
 [Original repository](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed) · [Guide](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/en.md)
 
@@ -269,7 +271,7 @@ Chat across languages, translate UI strings and explain short code snippets · [
 
 ## Qwen3.8-Flash-Next-FP8-Abliterated-MLX
 
-Trace API changes through docs and code to plan migrations · [Capabilities and examples](README.en.md#flash)
+**125B + 51B n-gram + 4B MTP · active 6B · 262,144 tokens** · Long texts, cross-file code analysis, multi-step reasoning and tools · [Capabilities and examples](README.en.md#flash)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
@@ -281,7 +283,7 @@ Trace API changes through docs and code to plan migrations · [Capabilities and 
 
 ## Qwen3.8-Flash-Next-FP8-Abliterated-GGUF
 
-Trace API changes through docs and code to plan migrations · [Capabilities and examples](README.en.md#flash)
+**125B + 51B n-gram + 4B MTP · active 6B · 262,144 tokens** · Long texts, cross-file code analysis, multi-step reasoning and tools · [Capabilities and examples](README.en.md#flash)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
@@ -293,7 +295,7 @@ Trace API changes through docs and code to plan migrations · [Capabilities and 
 
 ## Qwen3.8-27B-Abliterated-MTP-MLX
 
-Cross-check reports against charts, with optional MTP decoding · [Capabilities and examples](README.en.md#qwen27)
+**27B · 262,144 tokens** · Chart and video reasoning, code generation and multi-step tool use · [Capabilities and examples](README.en.md#qwen27)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
@@ -305,7 +307,7 @@ Cross-check reports against charts, with optional MTP decoding · [Capabilities 
 
 ## Qwen3.8-27B-Abliterated-MTP-GGUF
 
-Cross-check reports against charts, with optional MTP decoding · [Capabilities and examples](README.en.md#qwen27)
+**27B · 262,144 tokens** · Chart and video reasoning, code generation and multi-step tool use · [Capabilities and examples](README.en.md#qwen27)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
@@ -318,7 +320,7 @@ Cross-check reports against charts, with optional MTP decoding · [Capabilities 
 
 ## Qwen3.8-27B-Abliterated-MTP
 
-Cross-check reports against charts, with optional MTP decoding · [Capabilities and examples](README.en.md#qwen27)
+**27B · 262,144 tokens** · Chart and video reasoning, code generation and multi-step tool use · [Capabilities and examples](README.en.md#qwen27)
 
 [Original repository](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP) · [Guide](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/en.md)
 
@@ -332,7 +334,7 @@ Cross-check reports against charts, with optional MTP decoding · [Capabilities 
 
 ## GLM-5.3-Flash-Uncensored-MLX
 
-Trace bugs across code and logs and draft regression tests · [Capabilities and examples](README.en.md#glm-full)
+**320B · active 18B · 1,048,576 tokens** · Multimodal reasoning, software engineering and tool planning · [Capabilities and examples](README.en.md#glm-full)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
@@ -343,7 +345,7 @@ Trace bugs across code and logs and draft regression tests · [Capabilities and 
 
 ## GLM-5.3-Flash-Uncensored
 
-Trace bugs across code and logs and draft regression tests · [Capabilities and examples](README.en.md#glm-full)
+**320B · active 18B · 1,048,576 tokens** · Multimodal reasoning, software engineering and tool planning · [Capabilities and examples](README.en.md#glm-full)
 
 [Original repository](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored) · [Guide](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored/blob/main/docs/en.md)
 
@@ -354,7 +356,7 @@ Trace bugs across code and logs and draft regression tests · [Capabilities and 
 
 ## GLM-5.3-Flash-Abliterated-LoRA-MLX
 
-Compare V1 and V2 adapter responses on the same GLM base · [Capabilities and examples](README.en.md#glm)
+**LoRA r=1 · base 320B · 1,048,576 tokens** · Compare the two GLM adapter versions · [Capabilities and examples](README.en.md#glm)
 
 [Original repository](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX) · [Guide](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX/blob/main/docs/en.md)
 
@@ -365,7 +367,7 @@ Compare V1 and V2 adapter responses on the same GLM base · [Capabilities and ex
 
 ## GLM-5.3-Flash-Abliterated-LoRA-GGUF
 
-Compare V1 and V2 adapter responses on the same GLM base · [Capabilities and examples](README.en.md#glm)
+**LoRA r=1 · base 320B · 1,048,576 tokens** · Compare the two GLM adapter versions · [Capabilities and examples](README.en.md#glm)
 
 [Original repository](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF) · [Guide](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF/blob/main/docs/en.md)
 
@@ -376,7 +378,7 @@ Compare V1 and V2 adapter responses on the same GLM base · [Capabilities and ex
 
 ## GLM-5.3-Flash-Abliterated-LoRA
 
-Compare V1 and V2 adapter responses on the same GLM base · [Capabilities and examples](README.en.md#glm)
+**LoRA r=1 · base 320B · 1,048,576 tokens** · Compare the two GLM adapter versions · [Capabilities and examples](README.en.md#glm)
 
 [Original repository](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA) · [Guide](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/en.md)
 
@@ -387,7 +389,7 @@ Compare V1 and V2 adapter responses on the same GLM base · [Capabilities and ex
 
 ## Spark-X2.5-4B-Abliterixed-GGUF
 
-Chat across languages, translate UI strings and explain short code snippets · [Capabilities and examples](README.en.md#spark)
+**4B · 1,048,576 tokens** · Multilingual text, translation, reasoning, coding and tool use · [Capabilities and examples](README.en.md#spark)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|

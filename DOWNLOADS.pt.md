@@ -8,9 +8,11 @@ No oMLX, pesquise o identificador completo do repositório e confirme o formato 
 
 Escolha um repositório MLX ou uma precisão GGUF. Mantenha todos os fragmentos e o projetor correspondente juntos. Consulte o guia original para MTP separado, adaptadores, formatos nativos e Hy4 MLX. Os tamanhos incluem as dependências indicadas e excluem o MTP separado opcional. A verificação do download não garante a compatibilidade de inferência.
 
+Os dados são do modelo original. B indica um bilhão de parâmetros. A contagem ativa é por token. A janela de contexto é medida em tokens. A capacidade disponível e as entradas aceitas dependem da versão, do ambiente e da memória.
+
 ## Qwen4-35B-A3B-Uncensored
 
-Analisar falhas na interface com capturas e código e criar testes · [Recursos e exemplos](README.pt.md#qwen4)
+**35B + 20B n-gram + 2B MTP · ativos 3B · 1,048,576 tokens** · Raciocínio sobre textos longos, imagens, vídeos e programação · [Recursos e exemplos](README.pt.md#qwen4)
 
 [Repositório original](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored) · [Guia](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/blob/main/docs/pt.md)
 
@@ -23,7 +25,7 @@ Analisar falhas na interface com capturas e código e criar testes · [Recursos 
 
 ## Qwen4-35B-A3B-Uncensored-MLX
 
-Analisar falhas na interface com capturas e código e criar testes · [Recursos e exemplos](README.pt.md#qwen4)
+**35B + 20B n-gram + 2B MTP · ativos 3B · 1,048,576 tokens** · Raciocínio sobre textos longos, imagens, vídeos e programação · [Recursos e exemplos](README.pt.md#qwen4)
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
@@ -35,7 +37,7 @@ Analisar falhas na interface com capturas e código e criar testes · [Recursos 
 
 ## Qwen4-35B-A3B-Uncensored-GGUF
 
-Analisar falhas na interface com capturas e código e criar testes · [Recursos e exemplos](README.pt.md#qwen4)
+**35B + 20B n-gram + 2B MTP · ativos 3B · 1,048,576 tokens** · Raciocínio sobre textos longos, imagens, vídeos e programação · [Recursos e exemplos](README.pt.md#qwen4)
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
@@ -47,7 +49,7 @@ Analisar falhas na interface com capturas e código e criar testes · [Recursos 
 
 ## Hy4-Flash-Uncensored-MLX
 
-Rastrear alterações e localizar trechos em documentos extensos · [Recursos e exemplos](README.pt.md#hy4)
+**220B · ativos 12B · 1,048,576 tokens** · Análise de imagens e comparação de documentos longos · [Recursos e exemplos](README.pt.md#hy4)
 
 [Repositório original](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX) · [Guia](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX/blob/main/docs/pt.md)
 
@@ -58,7 +60,7 @@ Rastrear alterações e localizar trechos em documentos extensos · [Recursos e 
 
 ## Hy4-Flash-Uncensored-GGUF
 
-Rastrear alterações e localizar trechos em documentos extensos · [Recursos e exemplos](README.pt.md#hy4)
+**220B · ativos 12B · 1,048,576 tokens** · Análise de imagens e comparação de documentos longos · [Recursos e exemplos](README.pt.md#hy4)
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
@@ -69,7 +71,7 @@ Rastrear alterações e localizar trechos em documentos extensos · [Recursos e 
 
 ## Hy4-Flash-Uncensored
 
-Rastrear alterações e localizar trechos em documentos extensos · [Recursos e exemplos](README.pt.md#hy4)
+**220B · ativos 12B · 1,048,576 tokens** · Análise de imagens e comparação de documentos longos · [Recursos e exemplos](README.pt.md#hy4)
 
 [Repositório original](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored) · [Guia](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored/blob/main/docs/pt.md)
 
@@ -80,7 +82,7 @@ Rastrear alterações e localizar trechos em documentos extensos · [Recursos e 
 
 ## Hy4-Flash-Uncensored-LoRA
 
-Comparar respostas do Hy4 com e sem o adaptador · [Recursos e exemplos](README.pt.md#hy4-lora)
+**LoRA r=64 · base 220B · 1,048,576 tokens** · Comparar o Hy4 com e sem adaptador · [Recursos e exemplos](README.pt.md#hy4-lora)
 
 [Repositório original](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA) · [Guia](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/docs/pt.md)
 
@@ -90,7 +92,7 @@ Comparar respostas do Hy4 com e sem o adaptador · [Recursos e exemplos](README.
 
 ## Inkling-2-Mini-Uncensored-MLX
 
-Converter esboços em código de fluxograma · [Recursos e exemplos](README.pt.md#inkling)
+**26.4B · ativos 3.4B · 1,048,576 tokens** · Diálogo visual multilíngue, código, recuperação de informações e ferramentas · [Recursos e exemplos](README.pt.md#inkling)
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
@@ -102,7 +104,7 @@ Converter esboços em código de fluxograma · [Recursos e exemplos](README.pt.m
 
 ## Inkling-2-Mini-Uncensored-GGUF
 
-Converter esboços em código de fluxograma · [Recursos e exemplos](README.pt.md#inkling)
+**26.4B · ativos 3.4B · 1,048,576 tokens** · Diálogo visual multilíngue, código, recuperação de informações e ferramentas · [Recursos e exemplos](README.pt.md#inkling)
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
@@ -114,7 +116,7 @@ Converter esboços em código de fluxograma · [Recursos e exemplos](README.pt.m
 
 ## Inkling-2-Mini-Uncensored
 
-Converter esboços em código de fluxograma · [Recursos e exemplos](README.pt.md#inkling)
+**26.4B · ativos 3.4B · 1,048,576 tokens** · Diálogo visual multilíngue, código, recuperação de informações e ferramentas · [Recursos e exemplos](README.pt.md#inkling)
 
 [Repositório original](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored) · [Guia](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/docs/pt.md)
 
@@ -124,7 +126,7 @@ Converter esboços em código de fluxograma · [Recursos e exemplos](README.pt.m
 
 ## Cua-S1 4B 0.2
 
-Escolher a próxima ação entre as opções de uma captura de tela · [Recursos e exemplos](README.pt.md#cua-s1)
+**base 4B · 262,144 tokens** · Identificar elementos da interface e escolher a próxima ação · [Recursos e exemplos](README.pt.md#cua-s1)
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
@@ -141,7 +143,7 @@ Escolher a próxima ação entre as opções de uma captura de tela · [Recursos
 
 ## Qwen3.8-27B-CyberSecurity-LoRA
 
-Comparar resumos de registros de auditoria anonimizados em uma base compatível · [Recursos e exemplos](README.pt.md#cyber-lora)
+**LoRA r=16 · base 27B · 262,144 tokens** · Avaliar resumos de registros de auditoria anonimizados · [Recursos e exemplos](README.pt.md#cyber-lora)
 
 [Repositório original](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA) · [Guia](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.pt.md)
 
@@ -151,7 +153,7 @@ Comparar resumos de registros de auditoria anonimizados em uma base compatível 
 
 ## LFM3-1.7B-Uncensored-MLX
 
-Extrair campos de texto e gerar JSON ou argumentos de ferramentas localmente · [Recursos e exemplos](README.pt.md#lfm3-text)
+**1.73B · 262,144 tokens** · Geração local de texto, extração de dados e chamadas de funções · [Recursos e exemplos](README.pt.md#lfm3-text)
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
@@ -164,7 +166,7 @@ Extrair campos de texto e gerar JSON ou argumentos de ferramentas localmente · 
 
 ## LFM3-1.7B-Uncensored
 
-Extrair campos de texto e gerar JSON ou argumentos de ferramentas localmente · [Recursos e exemplos](README.pt.md#lfm3-text)
+**1.73B · 262,144 tokens** · Geração local de texto, extração de dados e chamadas de funções · [Recursos e exemplos](README.pt.md#lfm3-text)
 
 [Repositório original](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored) · [Guia](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/docs/pt.md)
 
@@ -178,7 +180,7 @@ Extrair campos de texto e gerar JSON ou argumentos de ferramentas localmente · 
 
 ## LFM3-1.7B-Uncensored-GGUF
 
-Extrair campos de texto e gerar JSON ou argumentos de ferramentas localmente · [Recursos e exemplos](README.pt.md#lfm3-text)
+**1.73B · 262,144 tokens** · Geração local de texto, extração de dados e chamadas de funções · [Recursos e exemplos](README.pt.md#lfm3-text)
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
@@ -192,7 +194,7 @@ Extrair campos de texto e gerar JSON ou argumentos de ferramentas localmente · 
 
 ## GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF
 
-Investigar falhas com código e logs e criar testes de regressão · [Recursos e exemplos](README.pt.md#glm-full)
+**320B · ativos 18B · 1,048,576 tokens** · Raciocínio multimodal, engenharia de software e planejamento de ferramentas · [Recursos e exemplos](README.pt.md#glm-full)
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
@@ -204,7 +206,7 @@ Investigar falhas com código e logs e criar testes de regressão · [Recursos e
 
 ## LFM3-VL-2B-Uncensored-MLX
 
-Ler recibos, gráficos e capturas de tela no dispositivo · [Recursos e exemplos](README.pt.md#lfm3-vl)
+**1.92B · 128,000 tokens** · Análise local de imagens e vídeos, leitura de gráficos e localização de objetos · [Recursos e exemplos](README.pt.md#lfm3-vl)
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
@@ -217,7 +219,7 @@ Ler recibos, gráficos e capturas de tela no dispositivo · [Recursos e exemplos
 
 ## LFM3-VL-2B-Uncensored
 
-Ler recibos, gráficos e capturas de tela no dispositivo · [Recursos e exemplos](README.pt.md#lfm3-vl)
+**1.92B · 128,000 tokens** · Análise local de imagens e vídeos, leitura de gráficos e localização de objetos · [Recursos e exemplos](README.pt.md#lfm3-vl)
 
 [Repositório original](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored) · [Guia](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/docs/pt.md)
 
@@ -231,7 +233,7 @@ Ler recibos, gráficos e capturas de tela no dispositivo · [Recursos e exemplos
 
 ## LFM3-VL-2B-Uncensored-GGUF
 
-Ler recibos, gráficos e capturas de tela no dispositivo · [Recursos e exemplos](README.pt.md#lfm3-vl)
+**1.92B · 128,000 tokens** · Análise local de imagens e vídeos, leitura de gráficos e localização de objetos · [Recursos e exemplos](README.pt.md#lfm3-vl)
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
@@ -245,7 +247,7 @@ Ler recibos, gráficos e capturas de tela no dispositivo · [Recursos e exemplos
 
 ## Spark-X2.5-4B-Abliterixed-MLX
 
-Conversar em vários idiomas, traduzir interfaces e explicar trechos de código · [Recursos e exemplos](README.pt.md#spark)
+**4B · 1,048,576 tokens** · Texto multilíngue, tradução, raciocínio, código e ferramentas · [Recursos e exemplos](README.pt.md#spark)
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
@@ -257,7 +259,7 @@ Conversar em vários idiomas, traduzir interfaces e explicar trechos de código 
 
 ## Spark-X2.5-4B-Abliterixed
 
-Conversar em vários idiomas, traduzir interfaces e explicar trechos de código · [Recursos e exemplos](README.pt.md#spark)
+**4B · 1,048,576 tokens** · Texto multilíngue, tradução, raciocínio, código e ferramentas · [Recursos e exemplos](README.pt.md#spark)
 
 [Repositório original](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed) · [Guia](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/pt.md)
 
@@ -269,7 +271,7 @@ Conversar em vários idiomas, traduzir interfaces e explicar trechos de código 
 
 ## Qwen3.8-Flash-Next-FP8-Abliterated-MLX
 
-Rastrear mudanças de API na documentação e no código para planejar migrações · [Recursos e exemplos](README.pt.md#flash)
+**125B + 51B n-gram + 4B MTP · ativos 6B · 262,144 tokens** · Textos longos, análise de código em vários arquivos, raciocínio e ferramentas · [Recursos e exemplos](README.pt.md#flash)
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
@@ -281,7 +283,7 @@ Rastrear mudanças de API na documentação e no código para planejar migraçõ
 
 ## Qwen3.8-Flash-Next-FP8-Abliterated-GGUF
 
-Rastrear mudanças de API na documentação e no código para planejar migrações · [Recursos e exemplos](README.pt.md#flash)
+**125B + 51B n-gram + 4B MTP · ativos 6B · 262,144 tokens** · Textos longos, análise de código em vários arquivos, raciocínio e ferramentas · [Recursos e exemplos](README.pt.md#flash)
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
@@ -293,7 +295,7 @@ Rastrear mudanças de API na documentação e no código para planejar migraçõ
 
 ## Qwen3.8-27B-Abliterated-MTP-MLX
 
-Conferir relatórios e gráficos, com decodificação MTP opcional · [Recursos e exemplos](README.pt.md#qwen27)
+**27B · 262,144 tokens** · Análise de gráficos e vídeos, geração de código e uso de ferramentas em etapas · [Recursos e exemplos](README.pt.md#qwen27)
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
@@ -305,7 +307,7 @@ Conferir relatórios e gráficos, com decodificação MTP opcional · [Recursos 
 
 ## Qwen3.8-27B-Abliterated-MTP-GGUF
 
-Conferir relatórios e gráficos, com decodificação MTP opcional · [Recursos e exemplos](README.pt.md#qwen27)
+**27B · 262,144 tokens** · Análise de gráficos e vídeos, geração de código e uso de ferramentas em etapas · [Recursos e exemplos](README.pt.md#qwen27)
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
@@ -318,7 +320,7 @@ Conferir relatórios e gráficos, com decodificação MTP opcional · [Recursos 
 
 ## Qwen3.8-27B-Abliterated-MTP
 
-Conferir relatórios e gráficos, com decodificação MTP opcional · [Recursos e exemplos](README.pt.md#qwen27)
+**27B · 262,144 tokens** · Análise de gráficos e vídeos, geração de código e uso de ferramentas em etapas · [Recursos e exemplos](README.pt.md#qwen27)
 
 [Repositório original](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP) · [Guia](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/pt.md)
 
@@ -332,7 +334,7 @@ Conferir relatórios e gráficos, com decodificação MTP opcional · [Recursos 
 
 ## GLM-5.3-Flash-Uncensored-MLX
 
-Investigar falhas com código e logs e criar testes de regressão · [Recursos e exemplos](README.pt.md#glm-full)
+**320B · ativos 18B · 1,048,576 tokens** · Raciocínio multimodal, engenharia de software e planejamento de ferramentas · [Recursos e exemplos](README.pt.md#glm-full)
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
@@ -343,7 +345,7 @@ Investigar falhas com código e logs e criar testes de regressão · [Recursos e
 
 ## GLM-5.3-Flash-Uncensored
 
-Investigar falhas com código e logs e criar testes de regressão · [Recursos e exemplos](README.pt.md#glm-full)
+**320B · ativos 18B · 1,048,576 tokens** · Raciocínio multimodal, engenharia de software e planejamento de ferramentas · [Recursos e exemplos](README.pt.md#glm-full)
 
 [Repositório original](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored) · [Guia](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored/blob/main/docs/pt.md)
 
@@ -354,7 +356,7 @@ Investigar falhas com código e logs e criar testes de regressão · [Recursos e
 
 ## GLM-5.3-Flash-Abliterated-LoRA-MLX
 
-Comparar as respostas de V1 e V2 na mesma base GLM · [Recursos e exemplos](README.pt.md#glm)
+**LoRA r=1 · base 320B · 1,048,576 tokens** · Comparar os dois adaptadores do GLM · [Recursos e exemplos](README.pt.md#glm)
 
 [Repositório original](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX) · [Guia](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX/blob/main/docs/pt.md)
 
@@ -365,7 +367,7 @@ Comparar as respostas de V1 e V2 na mesma base GLM · [Recursos e exemplos](READ
 
 ## GLM-5.3-Flash-Abliterated-LoRA-GGUF
 
-Comparar as respostas de V1 e V2 na mesma base GLM · [Recursos e exemplos](README.pt.md#glm)
+**LoRA r=1 · base 320B · 1,048,576 tokens** · Comparar os dois adaptadores do GLM · [Recursos e exemplos](README.pt.md#glm)
 
 [Repositório original](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF) · [Guia](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF/blob/main/docs/pt.md)
 
@@ -376,7 +378,7 @@ Comparar as respostas de V1 e V2 na mesma base GLM · [Recursos e exemplos](READ
 
 ## GLM-5.3-Flash-Abliterated-LoRA
 
-Comparar as respostas de V1 e V2 na mesma base GLM · [Recursos e exemplos](README.pt.md#glm)
+**LoRA r=1 · base 320B · 1,048,576 tokens** · Comparar os dois adaptadores do GLM · [Recursos e exemplos](README.pt.md#glm)
 
 [Repositório original](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA) · [Guia](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/pt.md)
 
@@ -387,7 +389,7 @@ Comparar as respostas de V1 e V2 na mesma base GLM · [Recursos e exemplos](READ
 
 ## Spark-X2.5-4B-Abliterixed-GGUF
 
-Conversar em vários idiomas, traduzir interfaces e explicar trechos de código · [Recursos e exemplos](README.pt.md#spark)
+**4B · 1,048,576 tokens** · Texto multilíngue, tradução, raciocínio, código e ferramentas · [Recursos e exemplos](README.pt.md#spark)
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|

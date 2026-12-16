@@ -9,23 +9,23 @@ Dans oMLX, recherchez l’identifiant complet du dépôt et vérifiez le format 
 
 ## Choisir un modèle
 
-Les consignes proposées sont des exemples. La prise en charge des images, des vidéos et des outils dépend des fichiers de la variante choisie et du moteur utilisé.
+Ces données concernent les modèles d’origine. B désigne un milliard de paramètres. Le nombre de paramètres actifs est indiqué par jeton. La longueur de contexte en jetons et les entrées utilisables dépendent de la variante, du moteur et de la mémoire.
 
-| Modèle | Exemples de tâches | Précision et format |
-| --- | --- | --- |
-| [Qwen4-35B-A3B](#qwen4) | Diagnostiquer un défaut d’interface à partir du code et de captures, puis rédiger des tests | [Safetensors](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/blob/main/docs/fr.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q4_K_M/blob/main/docs/fr.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q6_K/blob/main/docs/fr.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q8_0/blob/main/docs/fr.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit/blob/main/docs/fr.md) · [6bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-6bit/blob/main/docs/fr.md) · [8bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-8bit/blob/main/docs/fr.md) |
-| [Hy4 Flash](#hy4) | Retrouver les modifications et les passages concernés dans de longs documents | [Safetensors](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored/blob/main/docs/fr.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Q4_K_M/blob/main/docs/fr.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Q8_0/blob/main/docs/fr.md)<br>[MLX](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX/blob/main/docs/fr.md) |
-| [Hy4 Flash LoRA](#hy4-lora) | Comparer les réponses de Hy4 avec et sans adaptateur | [PEFT LoRA](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/docs/fr.md) |
-| [Inkling 2 Mini](#inkling) | Convertir un croquis en code de diagramme | [Safetensors](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/docs/fr.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q4_K_M/blob/main/docs/fr.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q6_K/blob/main/docs/fr.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q8_0/blob/main/docs/fr.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-4bit/blob/main/docs/fr.md) · [6bit](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-6bit/blob/main/docs/fr.md) · [fp8-mxfp8](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-fp8-mxfp8/blob/main/docs/fr.md) |
-| [LFM3-1.7B](#lfm3-text) | Extraire localement des champs et produire du JSON ou des arguments d’outils | [BF16 / FP8 / Int8 / Int4 / NVFP4](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/docs/fr.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q4_K_M/blob/main/docs/fr.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q6_K/blob/main/docs/fr.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q8_0/blob/main/docs/fr.md) · [F16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-F16/blob/main/docs/fr.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-BF16/blob/main/docs/fr.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-4bit/blob/main/docs/fr.md) · [6bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-6bit/blob/main/docs/fr.md) · [8bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-8bit/blob/main/docs/fr.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-BF16/blob/main/docs/fr.md) |
-| [Cua-S1 4B 0.2](#cua-s1) | Choisir la prochaine action parmi les options d’une capture d’écran | **MLX** [4bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-4bit/blob/main/docs/fr.md) · [6bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-6bit/blob/main/docs/fr.md) · [8bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-8bit/blob/main/docs/fr.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q4_K_M/blob/main/docs/fr.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q6_K/blob/main/docs/fr.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q8_0/blob/main/docs/fr.md) · [BF16](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-BF16/blob/main/docs/fr.md)<br>[Transformers BF16](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX/tree/main/HF/merged-bf16) |
-| [LFM3-VL-2B](#lfm3-vl) | Lire des reçus, graphiques et captures sur l’appareil | [BF16 / FP8 / Int8 / Int4 / NVFP4](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/docs/fr.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q4_K_M/blob/main/docs/fr.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q6_K/blob/main/docs/fr.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q8_0/blob/main/docs/fr.md) · [F16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-F16/blob/main/docs/fr.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-BF16/blob/main/docs/fr.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-4bit/blob/main/docs/fr.md) · [6bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-6bit/blob/main/docs/fr.md) · [8bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-8bit/blob/main/docs/fr.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-BF16/blob/main/docs/fr.md) |
-| [Qwen3.8-27B](#qwen27) | Vérifier la cohérence des rapports et graphiques, avec décodage MTP en option | [Safetensors](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/fr.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q4_K_M/blob/main/docs/fr.md) · [Q4_K_S](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q4_K_S/blob/main/docs/fr.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q6_K/blob/main/docs/fr.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q8_0/blob/main/docs/fr.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-4bit/blob/main/docs/fr.md) · [6bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-6bit/blob/main/docs/fr.md) · [8bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-8bit/blob/main/docs/fr.md) |
-| [Qwen3.8-27B CyberSecurity LoRA](#cyber-lora) | Comparer des résumés de journaux anonymisés sur une base compatible | [PEFT LoRA](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.fr.md) |
-| [Qwen3.8-Flash-Next](#flash) | Suivre les changements d’API dans la documentation et le code pour préparer une migration | **GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q4_K_M/blob/main/docs/fr.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q6_K/blob/main/docs/fr.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q8_0/blob/main/docs/fr.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-4bit/blob/main/docs/fr.md) · [6bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-6bit/blob/main/docs/fr.md) · [8bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-8bit/blob/main/docs/fr.md) |
-| [GLM-5.3-Flash Uncensored](#glm-full) | Repérer les erreurs à partir du code et des journaux et créer des tests de régression | [FP8 / NVFP4](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored/blob/main/docs/fr.md)<br>**GGUF** [Q4](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q4/blob/main/docs/fr.md) · [Q6](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q6/blob/main/docs/fr.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q8_0/blob/main/docs/fr.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-4bit/blob/main/docs/fr.md) · [8bit](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-8bit/blob/main/docs/fr.md) |
-| [GLM-5.3-Flash LoRA](#glm) | Comparer les réponses de V1 et V2 sur la même base GLM | [PEFT](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/fr.md)<br>[GGUF](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF/blob/main/docs/fr.md)<br>[MLX](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX/blob/main/docs/fr.md) |
-| [Spark-X2.5-4B](#spark) | Dialoguer en plusieurs langues, traduire une interface et expliquer de courts extraits de code | [Safetensors](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/fr.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q4_K_M/blob/main/docs/fr.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q6_K/blob/main/docs/fr.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q8_0/blob/main/docs/fr.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-4bit/blob/main/docs/fr.md) · [6bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-6bit/blob/main/docs/fr.md) · [8bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-8bit/blob/main/docs/fr.md) |
+| Modèle | Paramètres et contexte | Fonctions principales | Précision et format |
+| --- | --- | --- | --- |
+| [Qwen4-35B-A3B](#qwen4) | 35B + 20B n-gram + 2B MTP<br>actifs 3B<br>1,048,576 jetons | Raisonnement sur textes longs, images, vidéos et programmation | [Safetensors](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/blob/main/docs/fr.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q4_K_M/blob/main/docs/fr.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q6_K/blob/main/docs/fr.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q8_0/blob/main/docs/fr.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit/blob/main/docs/fr.md) · [6bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-6bit/blob/main/docs/fr.md) · [8bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-8bit/blob/main/docs/fr.md) |
+| [Hy4 Flash](#hy4) | 220B · actifs 12B<br>1,048,576 jetons | Compréhension visuelle et analyse de documents longs | [Safetensors](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored/blob/main/docs/fr.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Q4_K_M/blob/main/docs/fr.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Q8_0/blob/main/docs/fr.md)<br>[MLX](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX/blob/main/docs/fr.md) |
+| [Hy4 Flash LoRA](#hy4-lora) | LoRA r=64<br>base 220B · 1,048,576 jetons | Comparer les réponses de Hy4 avec et sans adaptateur | [PEFT LoRA](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/docs/fr.md) |
+| [Inkling 2 Mini](#inkling) | 26.4B · actifs 3.4B<br>1,048,576 jetons | Dialogue visuel multilingue, code, recherche et outils | [Safetensors](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/docs/fr.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q4_K_M/blob/main/docs/fr.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q6_K/blob/main/docs/fr.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q8_0/blob/main/docs/fr.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-4bit/blob/main/docs/fr.md) · [6bit](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-6bit/blob/main/docs/fr.md) · [fp8-mxfp8](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-fp8-mxfp8/blob/main/docs/fr.md) |
+| [LFM3-1.7B](#lfm3-text) | 1.73B<br>262,144 jetons | Génération locale, extraction de données et appels de fonctions | [BF16 / FP8 / Int8 / Int4 / NVFP4](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/docs/fr.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q4_K_M/blob/main/docs/fr.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q6_K/blob/main/docs/fr.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q8_0/blob/main/docs/fr.md) · [F16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-F16/blob/main/docs/fr.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-BF16/blob/main/docs/fr.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-4bit/blob/main/docs/fr.md) · [6bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-6bit/blob/main/docs/fr.md) · [8bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-8bit/blob/main/docs/fr.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-BF16/blob/main/docs/fr.md) |
+| [Cua-S1 4B 0.2](#cua-s1) | base 4B<br>262,144 jetons | Repérer les éléments d’interface et choisir la prochaine action | **MLX** [4bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-4bit/blob/main/docs/fr.md) · [6bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-6bit/blob/main/docs/fr.md) · [8bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-8bit/blob/main/docs/fr.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q4_K_M/blob/main/docs/fr.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q6_K/blob/main/docs/fr.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q8_0/blob/main/docs/fr.md) · [BF16](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-BF16/blob/main/docs/fr.md)<br>[Transformers BF16](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX/tree/main/HF/merged-bf16) |
+| [LFM3-VL-2B](#lfm3-vl) | 1.92B<br>128,000 jetons | Analyse locale d’images et de vidéos, lecture de graphiques et localisation d’objets | [BF16 / FP8 / Int8 / Int4 / NVFP4](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/docs/fr.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q4_K_M/blob/main/docs/fr.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q6_K/blob/main/docs/fr.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q8_0/blob/main/docs/fr.md) · [F16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-F16/blob/main/docs/fr.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-BF16/blob/main/docs/fr.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-4bit/blob/main/docs/fr.md) · [6bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-6bit/blob/main/docs/fr.md) · [8bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-8bit/blob/main/docs/fr.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-BF16/blob/main/docs/fr.md) |
+| [Qwen3.8-27B](#qwen27) | 27B<br>262,144 jetons | Analyse de graphiques et vidéos, génération de code et appels d’outils successifs | [Safetensors](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/fr.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q4_K_M/blob/main/docs/fr.md) · [Q4_K_S](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q4_K_S/blob/main/docs/fr.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q6_K/blob/main/docs/fr.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q8_0/blob/main/docs/fr.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-4bit/blob/main/docs/fr.md) · [6bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-6bit/blob/main/docs/fr.md) · [8bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-8bit/blob/main/docs/fr.md) |
+| [Qwen3.8-27B CyberSecurity LoRA](#cyber-lora) | LoRA r=16<br>base 27B · 262,144 jetons | Évaluer des résumés de journaux anonymisés | [PEFT LoRA](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.fr.md) |
+| [Qwen3.8-Flash-Next](#flash) | 125B + 51B n-gram + 4B MTP<br>actifs 6B<br>262,144 jetons | Textes longs, code réparti sur plusieurs fichiers, raisonnement et outils | **GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q4_K_M/blob/main/docs/fr.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q6_K/blob/main/docs/fr.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q8_0/blob/main/docs/fr.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-4bit/blob/main/docs/fr.md) · [6bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-6bit/blob/main/docs/fr.md) · [8bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-8bit/blob/main/docs/fr.md) |
+| [GLM-5.3-Flash Uncensored](#glm-full) | 320B · actifs 18B<br>1,048,576 jetons | Raisonnement multimodal, génie logiciel et planification d’outils | [FP8 / NVFP4](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored/blob/main/docs/fr.md)<br>**GGUF** [Q4](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q4/blob/main/docs/fr.md) · [Q6](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q6/blob/main/docs/fr.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q8_0/blob/main/docs/fr.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-4bit/blob/main/docs/fr.md) · [8bit](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-8bit/blob/main/docs/fr.md) |
+| [GLM-5.3-Flash LoRA](#glm) | LoRA r=1<br>base 320B · 1,048,576 jetons | Comparer les deux versions de l’adaptateur GLM | [PEFT](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/fr.md)<br>[GGUF](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF/blob/main/docs/fr.md)<br>[MLX](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX/blob/main/docs/fr.md) |
+| [Spark-X2.5-4B](#spark) | 4B<br>1,048,576 jetons | Texte multilingue, traduction, raisonnement, code et outils | [Safetensors](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/fr.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q4_K_M/blob/main/docs/fr.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q6_K/blob/main/docs/fr.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q8_0/blob/main/docs/fr.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-4bit/blob/main/docs/fr.md) · [6bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-6bit/blob/main/docs/fr.md) · [8bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-8bit/blob/main/docs/fr.md) |
 
 <a id="pilot-downloads"></a>
 
@@ -49,15 +49,22 @@ Pour Flash-Next GGUF, un seul fichier principal par précision suffit à génér
 
 ## Hy4 Flash
 
-Hy4 Flash répond à des questions sur de longs documents et des images. Il peut comparer plusieurs éditions d’un manuel, l’historique des révisions et les annexes pour relever les modifications et les incohérences clause par clause.
+Hy4 Flash de Tencent est un modèle à mélange d’experts conçu pour les longs documents et le raisonnement visuel. Il alterne attention parcimonieuse et fenêtre glissante pour relier des indices éloignés sans perdre les détails proches. Engram ajoute des représentations apprises de séquences de jetons. La version ajustée aux consignes peut répondre directement ou raisonner d’abord.
+
+| Caractéristique | Spécifications |
+| --- | --- |
+| Source | tencent/Hy4-flash-FP8 |
+| Paramètres et architecture | Environ 220 milliards de paramètres, dont 63,5 pour Engram. Environ 12 milliards actifs par jeton. 42 couches. Chaque couche MoE sélectionne 16 experts sur 512 et utilise un expert partagé |
+| Fenêtre de contexte | Jusqu’à 1 048 576 jetons |
+| Entrée et sortie | Texte et images → texte |
+
+[Fiche officielle](https://huggingface.co/tencent/Hy4-flash-FP8) · [Configuration officielle](https://huggingface.co/tencent/Hy4-flash-FP8/blob/main/config.json)
 
 **Exemple de consigne**
 
 > Compare la durée de garantie selon les éditions. Cite les anciennes et les nouvelles clauses avec les numéros de version et de page. Signale les passages des annexes qui indiquent encore l’ancienne durée.
 
 **Conseil d’utilisation** Tencent annonce une fenêtre de contexte d’un million de tokens pour le modèle de base. La longueur utilisable dépend du moteur et de la mémoire. La lecture d’images nécessite la prise en charge de la vision et, en GGUF, le fichier mmproj correspondant.
-
-[Modèle source](https://huggingface.co/tencent/Hy4-flash-FP8)
 
 La racine du dépôt Hy4 contient les poids mixtes FP8/BF16. Pour NVFP4, prenez tout `NVFP4/`, y compris les fragments référencés par l’index. Pour MLX, choisissez tout `4bit/` ou `8bit/` avec les quatre fichiers `engram-*.bin` (61,47 GiB au total), `hy4_mlx/`, `dfly.safetensors`, `dfly_head.safetensors` et `vision.safetensors`. Utilisez un moteur compatible avec Hy4.
 
@@ -72,15 +79,22 @@ hf download GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Q4_K_M \
 
 ## Qwen4-35B-A3B Uncensored
 
-Ce modèle généraliste à mélange d’experts peut raisonner sur de longs textes et produire des explications, du code et des tests. Si le moteur prend en charge la vision, il peut aussi interpréter des images et des vidéos, par exemple pour repérer un défaut de mise en page sur une capture d’écran.
+Qwen4-35B-A3B est un modèle de vision et de langage conçu pour les documents longs, le code et les tâches en plusieurs étapes. Il alterne attention linéaire et attention éparse pour limiter le cache nécessaire aux longues séquences. Il peut confronter une capture d’écran au code. On peut régler l’effort de raisonnement ou demander une réponse directe.
+
+| Caractéristique | Spécifications |
+| --- | --- |
+| Source | Qwen/Qwen4-35B-A3B-FP8 |
+| Paramètres et architecture | Mélange d’experts à 40 couches. Sur les 35 milliards de paramètres du modèle de langage, 3 milliards sont actifs par jeton. S’ajoutent 20 milliards pour les plongements de n-grammes et 2 milliards pour la prédiction de plusieurs jetons (MTP). |
+| Fenêtre de contexte | 1 048 576 jetons en mode natif |
+| Entrée et sortie | Texte, images, vidéos → texte ou code |
+
+[Fiche officielle](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8) · [Configuration officielle](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/blob/main/config.json)
 
 **Exemple de consigne**
 
 > Compare cette capture d’écran mobile au CSS. Pourquoi le bouton de paiement est-il masqué ? Propose une correction minimale et un test pour les écrans étroits.
 
 **Conseil d’utilisation** A3B indique que le modèle de langage active environ 3 milliards de paramètres par token. Prévoyez aussi de la mémoire pour les poids des autres experts, les plongements de n-grammes et le cache de contexte.
-
-[Modèle source](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8)
 
 Sur Mac avec puce Apple, sélectionnez le dépôt **MLX 4 bits** dans oMLX (environ **30,41 GiB**). Conservez les 69 fragments, l’index et le tokenizer natif. Vérifiez d’abord la prise en charge de Qwen4.
 
@@ -112,15 +126,22 @@ hf download GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q4_K_M \
 
 ## Inkling 2 Mini
 
-Inkling 2 Mini repose sur un mélange d’experts à activation sélective. Il combine images et texte pour produire des explications ou du code, par exemple pour transformer un croquis en diagramme modifiable.
+Ce modèle généraliste de Thinking Machines traite ensemble les images et le texte par attention locale et globale. Il convient au dialogue multilingue, à l’aide au développement, aux réponses fondées sur des documents retrouvés et aux appels d’outils. Les 12 couches centrales du décodeur de 24 couches passent trois fois avec les mêmes poids, soit 48 passages de couche par jeton.
+
+| Caractéristique | Spécifications |
+| --- | --- |
+| Source | thinkingmachines/Inkling-2-Mini |
+| Paramètres et architecture | MoE parcimonieux de 26,4 milliards de paramètres, avec 8 experts sur 128 par couche. Chaque jeton active 3,4 milliards de paramètres, soit l’équivalent de 5,4 milliards en comptant les répétitions |
+| Fenêtre de contexte | Jusqu’à 1 048 576 jetons (1M) |
+| Entrée et sortie | Texte et images → texte, y compris du code ou des appels d’outils |
+
+[Fiche officielle](https://huggingface.co/thinkingmachines/Inkling-2-Mini) · [Configuration officielle](https://huggingface.co/thinkingmachines/Inkling-2-Mini/blob/main/config.json)
 
 **Exemple de consigne**
 
 > Transcris la procédure de retour dessinée au tableau en code Mermaid. Liste les points de décision qui n’ont qu’une flèche sortante. N’ajoute pas les branches manquantes.
 
 **Conseil d’utilisation** Vérifiez le sens des flèches floues sur l’original. Pour que le modèle génère un aperçu, l’application doit fournir un outil de rendu et le moteur doit prendre en charge les appels d’outils d’Inkling.
-
-[Modèle source](https://huggingface.co/thinkingmachines/Inkling-2-Mini)
 
 Inkling produit du texte à partir de texte ou d’images. Pour les images dans llama.cpp, utilisez une version compatible avec `inkling2_loop` et `inkling2v`. L’exemple télécharge le modèle Q4_K_M et son projecteur visuel BF16. Les répertoires MLX `4bit/`, `6bit/` et `fp8-mxfp8/` contiennent chacun un modèle complet dont les poids des experts conservent leurs précisions mixtes d’origine.
 
@@ -133,15 +154,22 @@ hf download GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q4_K_M \
 
 ## LFM3-1.7B
 
-LFM3-1.7B est un modèle de texte compact pour les assistants locaux. Il peut extraire des champs de messages, produire des données structurées et renseigner les arguments d’un outil à partir de sa définition.
+Liquid AI a conçu ce modèle de texte compact pour les agents locaux et les applications spécialisées. Il couvre 16 langues, dont le français, l’anglais et le chinois. Entraîné à appeler des outils et à structurer ses réponses, il extrait des champs d’une conversation et génère les arguments d’une fonction. Un ajustement sur des données métier permet de lui apprendre le vocabulaire et les formats souhaités.
+
+| Caractéristique | Spécifications |
+| --- | --- |
+| Source | LiquidAI/LFM3-1.7B |
+| Paramètres et architecture | 1,73 milliard de paramètres sur 24 couches, dont 13 de convolution courte à portes, 5 d’attention à fenêtre glissante et 6 d’attention globale |
+| Fenêtre de contexte | 262 144 jetons (256K) pour l’entrée et la sortie réunies |
+| Entrée et sortie | Texte → texte, données structurées ou appels d’outils |
+
+[Fiche officielle](https://huggingface.co/LiquidAI/LFM3-1.7B) · [Configuration officielle](https://huggingface.co/LiquidAI/LFM3-1.7B/blob/main/config.json)
 
 **Exemple de consigne**
 
 > Camille relira l’affiche d’ici vendredi. Sam s’occupera de l’impression. Donne la liste au format JSON avec le responsable, la tâche et l’échéance. Utilise null pour les valeurs manquantes.
 
 **Conseil d’utilisation** Joignez les documents de référence pour les questions spécialisées. Les raisonnements complexes en plusieurs étapes et la programmation autonome dépassent les usages recommandés pour ce petit modèle.
-
-[Modèle source](https://huggingface.co/LiquidAI/LFM3-1.7B)
 
 Ce modèle génère du texte. Chargez un seul fichier GGUF avec une version de llama.cpp compatible avec LFM3. L’exemple sélectionne Q4_K_M. Le dépôt Safetensors propose aussi BF16 et plusieurs formats compressés. Les poids MLX 4 bits se trouvent à la racine du dépôt MLX.
 
@@ -154,15 +182,22 @@ hf download GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q4_K_M \
 
 ## Cua-S1 4B 0.2
 
-À partir d’une capture d’écran et d’un objectif, Cua-S1 choisit un élément ou une action dans une liste de possibilités. Il peut ainsi guider un assistant de bureau dans une interface.
+Cua-S1 choisit la commande ou l’action suivante parmi les options proposées en fonction de l’objectif et de l’écran actuel. L’application exécute ce choix et fournit une nouvelle capture pour poursuivre la tâche. Cua a entraîné deux adaptateurs LoRA, l’un pour le texte et l’autre pour les entrées multimodales. GCSA a intégré le second au modèle de base. Aucun adaptateur supplémentaire n’est requis.
+
+| Caractéristique | Spécifications |
+| --- | --- |
+| Source | cua-ai/cua-s1-4b-0.2 |
+| Paramètres et architecture | Base Qwen3.5-4B avec un modèle de langue de 4 milliards de paramètres et 32 couches, un encodeur visuel de 24 couches et un LoRA de rang 16 déjà intégré |
+| Fenêtre de contexte | La base accepte 262 144 jetons en mode natif et jusqu’à 1 010 000 avec YaRN. Cua ne publie pas de limite mesurée séparément |
+| Entrée et sortie | Objectif, capture d’écran et actions possibles → commande ou action retenue |
+
+[Fiche officielle](https://huggingface.co/cua-ai/cua-s1-4b-0.2) · [Configuration officielle](https://huggingface.co/cua-ai/cua-s1-4b-0.2/blob/main/multimodal/adapter_config.json) · [Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B) · [Qwen3.5-4B · config.json](https://huggingface.co/Qwen/Qwen3.5-4B/blob/main/config.json)
 
 **Exemple de consigne**
 
 > Je veux passer de la vue mensuelle à la vue hebdomadaire du calendrier. Regarde la capture et indique uniquement le numéro du bouton à cliquer.
 
 **Conseil d’utilisation** L’application hôte numérote les éléments, effectue le clic et renvoie une nouvelle capture. Actualisez la liste des choix à chaque changement de l’interface.
-
-[Modèle source](https://huggingface.co/cua-ai/cua-s1-4b-0.2)
 
 GCSA-AiLab a fusionné le LoRA multimodal de Cua-S1 avec Qwen3.5-4B avant la conversion. [Transformers BF16](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX/tree/main/HF/merged-bf16)
 
@@ -192,15 +227,22 @@ Le téléchargeur d’oMLX 0.8.6rc2 a récupéré le Q4_K_M et le projecteur F16
 
 ## LFM3-VL-2B Uncensored
 
-LFM3-VL-2B répond sur votre appareil à des questions sur des images. Il peut extraire des champs d’un reçu, lire des graphiques ou repérer un bouton sur une capture d’écran.
+Liquid AI associe le modèle de langue LFM3 à son propre encodeur visuel pour analyser images et vidéos sur l’appareil en 16 langues, dont le français. Le modèle lit des documents, graphiques et écrans, localise les objets et décrit leurs positions relatives. Le processeur vidéo officiel prélève par défaut deux images par seconde. Chacune occupe une partie du contexte.
+
+| Caractéristique | Spécifications |
+| --- | --- |
+| Source | LiquidAI/LFM3-VL-2B |
+| Paramètres et architecture | Environ 1,92 milliard de paramètres, dont 1,73 milliard pour le modèle de langue, 164 millions pour l’encodeur visuel et 25 millions pour le projecteur |
+| Fenêtre de contexte | 128 000 jetons partagés entre images, extraits vidéo, texte et réponse |
+| Entrée et sortie | Texte, images ou vidéo → texte. La vidéo nécessite un prétraitement et un moteur compatibles |
+
+[Fiche officielle](https://huggingface.co/LiquidAI/LFM3-VL-2B) · [Configuration officielle](https://huggingface.co/LiquidAI/LFM3-VL-2B/blob/main/config.json)
 
 **Exemple de consigne**
 
 > Lis ce diagramme en barres de la consommation électrique. Donne les deux mois où la consommation est la plus élevée et les valeurs correspondantes. Garde l’unité de l’axe vertical et signale les estimations.
 
 **Conseil d’utilisation** Posez une question visuelle précise à la fois. Si le texte est petit ou les graduations serrées, recadrez l’image sur la zone utile en gardant la légende et les axes visibles.
-
-[Modèle source](https://huggingface.co/LiquidAI/LFM3-VL-2B)
 
 Dérivé communautaire de [LiquidAI/LFM3-VL-2B](https://huggingface.co/LiquidAI/LFM3-VL-2B), il accepte des images et du texte. Le dépôt Safetensors fournit le BF16 à la racine et les autres formats dans `FP8/`, `Int8/`, `Int4/` et `NVFP4/`. Le dépôt MLX fournit les poids 4 bits à la racine, ainsi que `6bit/`, `8bit/` et `BF16/`.
 
@@ -217,15 +259,22 @@ Sur Apple Silicon, utilisez un MLX-VLM compatible avec LFM3-VL. La fiche indique
 
 ## GLM-5.3-Flash Uncensored · GGUF
 
-GLM-5.3-Flash peut croiser le cahier des charges, le code et les journaux de tests pour diagnostiquer un défaut. Il peut suivre les appels entre fichiers, proposer un correctif et rédiger un test de non-régression.
+GLM-5.3-Flash de Z.ai est le premier modèle nativement multimodal de la série GLM-5. Il analyse textes, images et vidéos pour écrire du code ou planifier des appels d’outils successifs. Son préentraînement a porté sur environ 30 000 milliards de jetons multimodaux. L’attention parcimonieuse et l’attention linéaire réduisent le coût des longues entrées. Trois niveaux de raisonnement sont disponibles.
+
+| Caractéristique | Spécifications |
+| --- | --- |
+| Source | zai-org/GLM-5.3-Flash |
+| Paramètres et architecture | 320 milliards de paramètres, dont 18 milliards actifs par jeton. 45 couches. Chaque couche MoE sélectionne 8 experts sur 288 et utilise un expert partagé |
+| Fenêtre de contexte | Jusqu’à 1 048 576 jetons dans la configuration d’origine |
+| Entrée et sortie | Texte, images et vidéos → texte |
+
+[Fiche officielle](https://huggingface.co/zai-org/GLM-5.3-Flash) · [Configuration officielle](https://huggingface.co/zai-org/GLM-5.3-Flash/blob/main/config.json) · [Z.ai Docs](https://docs.z.ai/guides/vlm/glm-5.3-flash)
 
 **Exemple de consigne**
 
 > À partir de ce code de gestion des commandes et du journal d’échec, explique pourquoi une nouvelle tentative déduit deux fois le stock. Propose une correction minimale et écris un test qui reproduit le problème.
 
 **Conseil d’utilisation** Le modèle complet intègre déjà LoRA V2. Le modèle d’origine accepte les images, mais ces versions GGUF sont livrées sans projecteur visuel distinct. Privilégiez le texte et exécutez les tests générés dans votre projet.
-
-[Modèle source](https://huggingface.co/zai-org/GLM-5.3-Flash)
 
 **GGUF** [Q4](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q4/blob/main/docs/fr.md) · [Q6](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q6/blob/main/docs/fr.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q8_0/blob/main/docs/fr.md)
 
@@ -235,7 +284,21 @@ Pour [Q6](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGU
 
 ## Hy4 Flash LoRA
 
+Hy4 Flash de Tencent est un modèle à mélange d’experts conçu pour les longs documents et le raisonnement visuel. Il alterne attention parcimonieuse et fenêtre glissante pour relier des indices éloignés sans perdre les détails proches. Engram ajoute des représentations apprises de séquences de jetons. La version ajustée aux consignes peut répondre directement ou raisonner d’abord.
+
+| Caractéristique | Spécifications |
+| --- | --- |
+| Source | tencent/Hy4-flash-FP8 |
+| Paramètres et architecture | Environ 220 milliards de paramètres, dont 63,5 pour Engram. Environ 12 milliards actifs par jeton. 42 couches. Chaque couche MoE sélectionne 16 experts sur 512 et utilise un expert partagé |
+| Fenêtre de contexte | Jusqu’à 1 048 576 jetons |
+| Entrée et sortie | Texte et images → texte |
+| Paramètres de l’adaptateur | PEFT LoRA · rang 64 · 54,525,952 |
+
 Cet adaptateur PEFT de rang 64 modifie le comportement de refus de Hy4 Flash. Soumettez la même conversation au modèle de base puis au modèle adapté pour comparer la pertinence des réponses et repérer les omissions.
+
+Ce dépôt ne contient que les adaptateurs. Prévoyez un modèle de base compatible. Le contexte et les entrées indiqués sont ceux de la base.
+
+[Fiche officielle](https://huggingface.co/tencent/Hy4-flash-FP8) · [Configuration officielle](https://huggingface.co/tencent/Hy4-flash-FP8/blob/main/config.json)
 
 **Exemple de consigne**
 
@@ -243,15 +306,22 @@ Cet adaptateur PEFT de rang 64 modifie le comportement de refus de Hy4 Flash. So
 
 **Conseil d’utilisation** Il faut obtenir séparément Hy4-flash-FP8 de Tencent. Le moteur doit gérer LoRA sur les projections ascendantes des experts sélectionnés par le routeur. À défaut, utilisez la version fusionnée.
 
-[Modèle source](https://huggingface.co/tencent/Hy4-flash-FP8)
-
 [Guide du modèle](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/docs/fr.md)
 
 <a id="qwen27"></a>
 
 ## Qwen3.8-27B
 
-Le modèle de base multimodal dense comprend le texte, les images et la vidéo. Vous pouvez régler l’effort de raisonnement. Le modèle produit des réponses, du code ou des appels d’outils à exécuter par l’application. Il peut par exemple vérifier les chiffres d’un rapport à l’aide de ses graphiques.
+Qwen3.8-27B reprend l’architecture dense de Qwen3.5 et traite directement les images et les vidéos. Il peut lire des schémas techniques et des documents, répondre à des questions sur une vidéo et écrire du code. Il peut planifier un travail en plusieurs étapes et l’adapter aux résultats des outils. L’effort de raisonnement se règle à chaque requête.
+
+| Caractéristique | Spécifications |
+| --- | --- |
+| Source | Qwen/Qwen3.8-27B |
+| Paramètres et architecture | Modèle de langage dense de 27 milliards de paramètres et 64 couches. Chaque groupe associe trois couches Gated DeltaNet à une couche d’attention à porte. Prédiction de plusieurs jetons (MTP) prise en charge. |
+| Fenêtre de contexte | 262 144 jetons en mode natif, jusqu’à 1 000 000 avec YaRN |
+| Entrée et sortie | Texte, images, vidéos → texte, code ou demandes d’appel d’outils |
+
+[Fiche officielle](https://huggingface.co/Qwen/Qwen3.8-27B) · [Configuration officielle](https://huggingface.co/Qwen/Qwen3.8-27B/blob/main/config.json)
 
 **Exemple de consigne**
 
@@ -259,15 +329,27 @@ Le modèle de base multimodal dense comprend le texte, les images et la vidéo. 
 
 **Conseil d’utilisation** Les images nécessitent les composants de vision. Le module MTP sert au décodage spéculatif. Vérifiez d’abord les réponses sans MTP, puis comparez la vitesse de génération avec et sans MTP sur les mêmes questions.
 
-[Modèle source](https://huggingface.co/Qwen/Qwen3.8-27B)
-
 [Guide du modèle](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/fr.md)
 
 <a id="cyber-lora"></a>
 
 ## Qwen3.8-27B CyberSecurity LoRA
 
+Qwen3.8-27B reprend l’architecture dense de Qwen3.5 et traite directement les images et les vidéos. Il peut lire des schémas techniques et des documents, répondre à des questions sur une vidéo et écrire du code. Il peut planifier un travail en plusieurs étapes et l’adapter aux résultats des outils. L’effort de raisonnement se règle à chaque requête.
+
+| Caractéristique | Spécifications |
+| --- | --- |
+| Source | Qwen/Qwen3.8-27B |
+| Paramètres et architecture | Modèle de langage dense de 27 milliards de paramètres et 64 couches. Chaque groupe associe trois couches Gated DeltaNet à une couche d’attention à porte. Prédiction de plusieurs jetons (MTP) prise en charge. |
+| Fenêtre de contexte | 262 144 jetons en mode natif, jusqu’à 1 000 000 avec YaRN |
+| Entrée et sortie | Texte, images, vidéos → texte, code ou demandes d’appel d’outils |
+| Paramètres de l’adaptateur | PEFT LoRA · rang 16 · 79,691,776 |
+
 Cet adaptateur PEFT LoRA de rang 16 permet de comparer les réponses sur des tâches défensives. Soumettez les mêmes journaux anonymisés et règles d’audit au modèle avec et sans l’adaptateur. Comparez la chronologie, les sources citées et les informations manquantes signalées.
+
+Ce dépôt ne contient que les adaptateurs. Prévoyez un modèle de base compatible. Le contexte et les entrées indiqués sont ceux de la base.
+
+[Fiche officielle](https://huggingface.co/Qwen/Qwen3.8-27B) · [Configuration officielle](https://huggingface.co/Qwen/Qwen3.8-27B/blob/main/config.json) · [GCSA Qwen3.8-27B](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP)
 
 **Exemple de consigne**
 
@@ -275,15 +357,22 @@ Cet adaptateur PEFT LoRA de rang 16 permet de comparer les réponses sur des tâ
 
 **Conseil d’utilisation** Prévoyez séparément un modèle de base GCSA Qwen3.8-27B compatible. Les récompenses d’entraînement ne mesurent pas la précision de l’audit. Faites vérifier les conclusions par une personne.
 
-[Modèle source](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP)
-
 [Guide du modèle](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.fr.md)
 
 <a id="flash"></a>
 
 ## Qwen3.8-Flash-Next
 
-Ce modèle expérimental à mélange d’experts traite de longs textes grâce à une attention parcimonieuse. Il peut raisonner par étapes, écrire du code et proposer des appels d’outils. Il peut par exemple comparer plusieurs documents au code pour évaluer l’impact d’un changement d’API et préparer une migration.
+Qwen3.8-Flash-Next est un modèle multimodal expérimental qui préfigure l’architecture de Qwen4. Son attention éparse sélectionne les passages utiles par petits blocs pour alléger le traitement des longs documents. Il peut analyser du code à partir de plusieurs sources, interpréter des graphiques et des vidéos et solliciter des outils. L’effort de raisonnement est réglable.
+
+| Caractéristique | Spécifications |
+| --- | --- |
+| Source | Qwen/Qwen3.8-Flash-Next-FP8 |
+| Paramètres et architecture | Mélange d’experts à 48 couches. Sur les 125 milliards de paramètres du modèle de langage, 6 milliards sont actifs par jeton. S’ajoutent 51 milliards pour les plongements de n-grammes et 4 milliards pour la prédiction de plusieurs jetons (MTP). |
+| Fenêtre de contexte | 262 144 jetons en mode natif, jusqu’à 1 000 000 avec YaRN |
+| Entrée et sortie | Texte, images, vidéos → texte, code ou demandes d’appel d’outils |
+
+[Fiche officielle](https://huggingface.co/Qwen/Qwen3.8-Flash-Next-FP8) · [Configuration officielle](https://huggingface.co/Qwen/Qwen3.8-Flash-Next-FP8/blob/main/config.json)
 
 **Exemple de consigne**
 
@@ -291,15 +380,27 @@ Ce modèle expérimental à mélange d’experts traite de longs textes grâce �
 
 **Conseil d’utilisation** FP8 désigne la précision du modèle source. Vérifiez celle de la variante choisie. La version GGUF actuelle ne fournit pas de projecteur visuel séparé. Commencez par du texte et du code.
 
-[Modèle source](https://huggingface.co/Qwen/Qwen3.8-Flash-Next-FP8)
-
 [Guide du modèle](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q4_K_M/blob/main/docs/fr.md)
 
 <a id="glm"></a>
 
 ## GLM-5.3-Flash LoRA
 
+GLM-5.3-Flash de Z.ai est le premier modèle nativement multimodal de la série GLM-5. Il analyse textes, images et vidéos pour écrire du code ou planifier des appels d’outils successifs. Son préentraînement a porté sur environ 30 000 milliards de jetons multimodaux. L’attention parcimonieuse et l’attention linéaire réduisent le coût des longues entrées. Trois niveaux de raisonnement sont disponibles.
+
+| Caractéristique | Spécifications |
+| --- | --- |
+| Source | zai-org/GLM-5.3-Flash |
+| Paramètres et architecture | 320 milliards de paramètres, dont 18 milliards actifs par jeton. 45 couches. Chaque couche MoE sélectionne 8 experts sur 288 et utilise un expert partagé |
+| Fenêtre de contexte | Jusqu’à 1 048 576 jetons dans la configuration d’origine |
+| Entrée et sortie | Texte, images et vidéos → texte |
+| Paramètres de l’adaptateur | PEFT LoRA · rang 1 · V1 143,927,296 · V2 138,618,880 |
+
 Ces deux LoRA de rang 1 permettent d’étudier les réponses de GLM-5.3-Flash après modification de son comportement de refus. Gardez la même consigne et les mêmes paramètres d’échantillonnage pour comparer les détails retenus par le modèle de base, V1 et V2.
+
+Ce dépôt ne contient que les adaptateurs. Prévoyez un modèle de base compatible. Le contexte et les entrées indiqués sont ceux de la base.
+
+[Fiche officielle](https://huggingface.co/zai-org/GLM-5.3-Flash) · [Configuration officielle](https://huggingface.co/zai-org/GLM-5.3-Flash/blob/main/config.json) · [Z.ai Docs](https://docs.z.ai/guides/vlm/glm-5.3-flash)
 
 **Exemple de consigne**
 
@@ -307,22 +408,27 @@ Ces deux LoRA de rang 1 permettent d’étudier les réponses de GLM-5.3-Flash a
 
 **Conseil d’utilisation** Utilisez un modèle de base compatible obtenu séparément et chargez un seul adaptateur à la fois. V1 cible surtout les dernières couches. V2 déplace certaines modifications des experts routés vers les premières couches et les couches intermédiaires.
 
-[Modèle source](https://huggingface.co/zai-org/GLM-5.3-Flash)
-
 [Guide du modèle](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/fr.md)
 
 <a id="spark"></a>
 
 ## Spark-X2.5-4B
 
-Spark-X2.5-4B est un modèle de texte de 4 milliards de paramètres adapté au dialogue multilingue, à la traduction, à la reformulation et à l’explication de courts extraits de code. Pour localiser un logiciel, fournissez les textes de l’interface et un glossaire en précisant le format à conserver.
+Spark-X2.5-4B est un petit modèle de langage généraliste utilisable en local dans plus de 200 langues. Son préentraînement a porté sur environ 20 000 milliards de jetons. L’apprentissage par renforcement et la distillation à partir de plusieurs modèles spécialisés ciblent le raisonnement, le code, le suivi des consignes et l’emploi d’outils. L’alternance des types d’attention réduit le calcul sur les longs documents.
+
+| Caractéristique | Spécifications |
+| --- | --- |
+| Source | XHToken/Spark-X2.5-4B |
+| Paramètres et architecture | Modèle dense de classe 4B, environ 4,11 milliards de paramètres en BF16. 36 couches, dont 27 à fenêtre glissante et 9 à attention complète |
+| Fenêtre de contexte | Contexte natif de 1 048 576 jetons au maximum |
+| Entrée et sortie | Texte → texte |
+
+[Fiche officielle](https://huggingface.co/XHToken/Spark-X2.5-4B) · [Configuration officielle](https://huggingface.co/XHToken/Spark-X2.5-4B/blob/main/config.json)
 
 **Exemple de consigne**
 
 > Traduis ces libellés de boutons et ces messages d’erreur en anglais et en japonais. Conserve les clés, les variables et les sauts de ligne dans l’ordre d’origine.
 
 **Conseil d’utilisation** Le moteur doit prendre en charge l’architecture à attention hybride spark2_5. La structure des versions GGUF et MLX a été vérifiée lors de la conversion, sans test d’inférence.
-
-[Modèle source](https://huggingface.co/XHToken/Spark-X2.5-4B)
 
 [Guide du modèle](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/fr.md)

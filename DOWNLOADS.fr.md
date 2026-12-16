@@ -8,9 +8,11 @@ Dans oMLX, recherchez l’identifiant complet du dépôt et vérifiez le format 
 
 Choisissez un dépôt MLX ou une précision GGUF. Gardez tous les fragments et le projecteur associé ensemble. Consultez le guide d’origine pour les fichiers MTP séparés, les adaptateurs, les formats natifs et Hy4 MLX. Les tailles incluent les dépendances indiquées et excluent les fichiers MTP facultatifs. La vérification du téléchargement ne garantit pas la compatibilité en inférence.
 
+Ces données concernent les modèles d’origine. B désigne un milliard de paramètres. Le nombre de paramètres actifs est indiqué par jeton. La longueur de contexte en jetons et les entrées utilisables dépendent de la variante, du moteur et de la mémoire.
+
 ## Qwen4-35B-A3B-Uncensored
 
-Diagnostiquer un défaut d’interface à partir du code et de captures, puis rédiger des tests · [Usages et exemples](README.fr.md#qwen4)
+**35B + 20B n-gram + 2B MTP · actifs 3B · 1,048,576 jetons** · Raisonnement sur textes longs, images, vidéos et programmation · [Usages et exemples](README.fr.md#qwen4)
 
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored) · [Guide](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/blob/main/docs/fr.md)
 
@@ -23,7 +25,7 @@ Diagnostiquer un défaut d’interface à partir du code et de captures, puis r�
 
 ## Qwen4-35B-A3B-Uncensored-MLX
 
-Diagnostiquer un défaut d’interface à partir du code et de captures, puis rédiger des tests · [Usages et exemples](README.fr.md#qwen4)
+**35B + 20B n-gram + 2B MTP · actifs 3B · 1,048,576 jetons** · Raisonnement sur textes longs, images, vidéos et programmation · [Usages et exemples](README.fr.md#qwen4)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
@@ -35,7 +37,7 @@ Diagnostiquer un défaut d’interface à partir du code et de captures, puis r�
 
 ## Qwen4-35B-A3B-Uncensored-GGUF
 
-Diagnostiquer un défaut d’interface à partir du code et de captures, puis rédiger des tests · [Usages et exemples](README.fr.md#qwen4)
+**35B + 20B n-gram + 2B MTP · actifs 3B · 1,048,576 jetons** · Raisonnement sur textes longs, images, vidéos et programmation · [Usages et exemples](README.fr.md#qwen4)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
@@ -47,7 +49,7 @@ Diagnostiquer un défaut d’interface à partir du code et de captures, puis r�
 
 ## Hy4-Flash-Uncensored-MLX
 
-Retrouver les modifications et les passages concernés dans de longs documents · [Usages et exemples](README.fr.md#hy4)
+**220B · actifs 12B · 1,048,576 jetons** · Compréhension visuelle et analyse de documents longs · [Usages et exemples](README.fr.md#hy4)
 
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX) · [Guide](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX/blob/main/docs/fr.md)
 
@@ -58,7 +60,7 @@ Retrouver les modifications et les passages concernés dans de longs documents �
 
 ## Hy4-Flash-Uncensored-GGUF
 
-Retrouver les modifications et les passages concernés dans de longs documents · [Usages et exemples](README.fr.md#hy4)
+**220B · actifs 12B · 1,048,576 jetons** · Compréhension visuelle et analyse de documents longs · [Usages et exemples](README.fr.md#hy4)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
@@ -69,7 +71,7 @@ Retrouver les modifications et les passages concernés dans de longs documents �
 
 ## Hy4-Flash-Uncensored
 
-Retrouver les modifications et les passages concernés dans de longs documents · [Usages et exemples](README.fr.md#hy4)
+**220B · actifs 12B · 1,048,576 jetons** · Compréhension visuelle et analyse de documents longs · [Usages et exemples](README.fr.md#hy4)
 
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored) · [Guide](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored/blob/main/docs/fr.md)
 
@@ -80,7 +82,7 @@ Retrouver les modifications et les passages concernés dans de longs documents �
 
 ## Hy4-Flash-Uncensored-LoRA
 
-Comparer les réponses de Hy4 avec et sans adaptateur · [Usages et exemples](README.fr.md#hy4-lora)
+**LoRA r=64 · base 220B · 1,048,576 jetons** · Comparer les réponses de Hy4 avec et sans adaptateur · [Usages et exemples](README.fr.md#hy4-lora)
 
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA) · [Guide](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/docs/fr.md)
 
@@ -90,7 +92,7 @@ Comparer les réponses de Hy4 avec et sans adaptateur · [Usages et exemples](RE
 
 ## Inkling-2-Mini-Uncensored-MLX
 
-Convertir un croquis en code de diagramme · [Usages et exemples](README.fr.md#inkling)
+**26.4B · actifs 3.4B · 1,048,576 jetons** · Dialogue visuel multilingue, code, recherche et outils · [Usages et exemples](README.fr.md#inkling)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
@@ -102,7 +104,7 @@ Convertir un croquis en code de diagramme · [Usages et exemples](README.fr.md#i
 
 ## Inkling-2-Mini-Uncensored-GGUF
 
-Convertir un croquis en code de diagramme · [Usages et exemples](README.fr.md#inkling)
+**26.4B · actifs 3.4B · 1,048,576 jetons** · Dialogue visuel multilingue, code, recherche et outils · [Usages et exemples](README.fr.md#inkling)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
@@ -114,7 +116,7 @@ Convertir un croquis en code de diagramme · [Usages et exemples](README.fr.md#i
 
 ## Inkling-2-Mini-Uncensored
 
-Convertir un croquis en code de diagramme · [Usages et exemples](README.fr.md#inkling)
+**26.4B · actifs 3.4B · 1,048,576 jetons** · Dialogue visuel multilingue, code, recherche et outils · [Usages et exemples](README.fr.md#inkling)
 
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored) · [Guide](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/docs/fr.md)
 
@@ -124,7 +126,7 @@ Convertir un croquis en code de diagramme · [Usages et exemples](README.fr.md#i
 
 ## Cua-S1 4B 0.2
 
-Choisir la prochaine action parmi les options d’une capture d’écran · [Usages et exemples](README.fr.md#cua-s1)
+**base 4B · 262,144 jetons** · Repérer les éléments d’interface et choisir la prochaine action · [Usages et exemples](README.fr.md#cua-s1)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
@@ -141,7 +143,7 @@ Choisir la prochaine action parmi les options d’une capture d’écran · [Usa
 
 ## Qwen3.8-27B-CyberSecurity-LoRA
 
-Comparer des résumés de journaux anonymisés sur une base compatible · [Usages et exemples](README.fr.md#cyber-lora)
+**LoRA r=16 · base 27B · 262,144 jetons** · Évaluer des résumés de journaux anonymisés · [Usages et exemples](README.fr.md#cyber-lora)
 
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA) · [Guide](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.fr.md)
 
@@ -151,7 +153,7 @@ Comparer des résumés de journaux anonymisés sur une base compatible · [Usage
 
 ## LFM3-1.7B-Uncensored-MLX
 
-Extraire localement des champs et produire du JSON ou des arguments d’outils · [Usages et exemples](README.fr.md#lfm3-text)
+**1.73B · 262,144 jetons** · Génération locale, extraction de données et appels de fonctions · [Usages et exemples](README.fr.md#lfm3-text)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
@@ -164,7 +166,7 @@ Extraire localement des champs et produire du JSON ou des arguments d’outils �
 
 ## LFM3-1.7B-Uncensored
 
-Extraire localement des champs et produire du JSON ou des arguments d’outils · [Usages et exemples](README.fr.md#lfm3-text)
+**1.73B · 262,144 jetons** · Génération locale, extraction de données et appels de fonctions · [Usages et exemples](README.fr.md#lfm3-text)
 
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored) · [Guide](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/docs/fr.md)
 
@@ -178,7 +180,7 @@ Extraire localement des champs et produire du JSON ou des arguments d’outils �
 
 ## LFM3-1.7B-Uncensored-GGUF
 
-Extraire localement des champs et produire du JSON ou des arguments d’outils · [Usages et exemples](README.fr.md#lfm3-text)
+**1.73B · 262,144 jetons** · Génération locale, extraction de données et appels de fonctions · [Usages et exemples](README.fr.md#lfm3-text)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
@@ -192,7 +194,7 @@ Extraire localement des champs et produire du JSON ou des arguments d’outils �
 
 ## GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF
 
-Repérer les erreurs à partir du code et des journaux et créer des tests de régression · [Usages et exemples](README.fr.md#glm-full)
+**320B · actifs 18B · 1,048,576 jetons** · Raisonnement multimodal, génie logiciel et planification d’outils · [Usages et exemples](README.fr.md#glm-full)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
@@ -204,7 +206,7 @@ Repérer les erreurs à partir du code et des journaux et créer des tests de r�
 
 ## LFM3-VL-2B-Uncensored-MLX
 
-Lire des reçus, graphiques et captures sur l’appareil · [Usages et exemples](README.fr.md#lfm3-vl)
+**1.92B · 128,000 jetons** · Analyse locale d’images et de vidéos, lecture de graphiques et localisation d’objets · [Usages et exemples](README.fr.md#lfm3-vl)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
@@ -217,7 +219,7 @@ Lire des reçus, graphiques et captures sur l’appareil · [Usages et exemples]
 
 ## LFM3-VL-2B-Uncensored
 
-Lire des reçus, graphiques et captures sur l’appareil · [Usages et exemples](README.fr.md#lfm3-vl)
+**1.92B · 128,000 jetons** · Analyse locale d’images et de vidéos, lecture de graphiques et localisation d’objets · [Usages et exemples](README.fr.md#lfm3-vl)
 
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored) · [Guide](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/docs/fr.md)
 
@@ -231,7 +233,7 @@ Lire des reçus, graphiques et captures sur l’appareil · [Usages et exemples]
 
 ## LFM3-VL-2B-Uncensored-GGUF
 
-Lire des reçus, graphiques et captures sur l’appareil · [Usages et exemples](README.fr.md#lfm3-vl)
+**1.92B · 128,000 jetons** · Analyse locale d’images et de vidéos, lecture de graphiques et localisation d’objets · [Usages et exemples](README.fr.md#lfm3-vl)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
@@ -245,7 +247,7 @@ Lire des reçus, graphiques et captures sur l’appareil · [Usages et exemples]
 
 ## Spark-X2.5-4B-Abliterixed-MLX
 
-Dialoguer en plusieurs langues, traduire une interface et expliquer de courts extraits de code · [Usages et exemples](README.fr.md#spark)
+**4B · 1,048,576 jetons** · Texte multilingue, traduction, raisonnement, code et outils · [Usages et exemples](README.fr.md#spark)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
@@ -257,7 +259,7 @@ Dialoguer en plusieurs langues, traduire une interface et expliquer de courts ex
 
 ## Spark-X2.5-4B-Abliterixed
 
-Dialoguer en plusieurs langues, traduire une interface et expliquer de courts extraits de code · [Usages et exemples](README.fr.md#spark)
+**4B · 1,048,576 jetons** · Texte multilingue, traduction, raisonnement, code et outils · [Usages et exemples](README.fr.md#spark)
 
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed) · [Guide](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/fr.md)
 
@@ -269,7 +271,7 @@ Dialoguer en plusieurs langues, traduire une interface et expliquer de courts ex
 
 ## Qwen3.8-Flash-Next-FP8-Abliterated-MLX
 
-Suivre les changements d’API dans la documentation et le code pour préparer une migration · [Usages et exemples](README.fr.md#flash)
+**125B + 51B n-gram + 4B MTP · actifs 6B · 262,144 jetons** · Textes longs, code réparti sur plusieurs fichiers, raisonnement et outils · [Usages et exemples](README.fr.md#flash)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
@@ -281,7 +283,7 @@ Suivre les changements d’API dans la documentation et le code pour préparer u
 
 ## Qwen3.8-Flash-Next-FP8-Abliterated-GGUF
 
-Suivre les changements d’API dans la documentation et le code pour préparer une migration · [Usages et exemples](README.fr.md#flash)
+**125B + 51B n-gram + 4B MTP · actifs 6B · 262,144 jetons** · Textes longs, code réparti sur plusieurs fichiers, raisonnement et outils · [Usages et exemples](README.fr.md#flash)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
@@ -293,7 +295,7 @@ Suivre les changements d’API dans la documentation et le code pour préparer u
 
 ## Qwen3.8-27B-Abliterated-MTP-MLX
 
-Vérifier la cohérence des rapports et graphiques, avec décodage MTP en option · [Usages et exemples](README.fr.md#qwen27)
+**27B · 262,144 jetons** · Analyse de graphiques et vidéos, génération de code et appels d’outils successifs · [Usages et exemples](README.fr.md#qwen27)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
@@ -305,7 +307,7 @@ Vérifier la cohérence des rapports et graphiques, avec décodage MTP en option
 
 ## Qwen3.8-27B-Abliterated-MTP-GGUF
 
-Vérifier la cohérence des rapports et graphiques, avec décodage MTP en option · [Usages et exemples](README.fr.md#qwen27)
+**27B · 262,144 jetons** · Analyse de graphiques et vidéos, génération de code et appels d’outils successifs · [Usages et exemples](README.fr.md#qwen27)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
@@ -318,7 +320,7 @@ Vérifier la cohérence des rapports et graphiques, avec décodage MTP en option
 
 ## Qwen3.8-27B-Abliterated-MTP
 
-Vérifier la cohérence des rapports et graphiques, avec décodage MTP en option · [Usages et exemples](README.fr.md#qwen27)
+**27B · 262,144 jetons** · Analyse de graphiques et vidéos, génération de code et appels d’outils successifs · [Usages et exemples](README.fr.md#qwen27)
 
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP) · [Guide](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/fr.md)
 
@@ -332,7 +334,7 @@ Vérifier la cohérence des rapports et graphiques, avec décodage MTP en option
 
 ## GLM-5.3-Flash-Uncensored-MLX
 
-Repérer les erreurs à partir du code et des journaux et créer des tests de régression · [Usages et exemples](README.fr.md#glm-full)
+**320B · actifs 18B · 1,048,576 jetons** · Raisonnement multimodal, génie logiciel et planification d’outils · [Usages et exemples](README.fr.md#glm-full)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
@@ -343,7 +345,7 @@ Repérer les erreurs à partir du code et des journaux et créer des tests de r�
 
 ## GLM-5.3-Flash-Uncensored
 
-Repérer les erreurs à partir du code et des journaux et créer des tests de régression · [Usages et exemples](README.fr.md#glm-full)
+**320B · actifs 18B · 1,048,576 jetons** · Raisonnement multimodal, génie logiciel et planification d’outils · [Usages et exemples](README.fr.md#glm-full)
 
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored) · [Guide](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored/blob/main/docs/fr.md)
 
@@ -354,7 +356,7 @@ Repérer les erreurs à partir du code et des journaux et créer des tests de r�
 
 ## GLM-5.3-Flash-Abliterated-LoRA-MLX
 
-Comparer les réponses de V1 et V2 sur la même base GLM · [Usages et exemples](README.fr.md#glm)
+**LoRA r=1 · base 320B · 1,048,576 jetons** · Comparer les deux versions de l’adaptateur GLM · [Usages et exemples](README.fr.md#glm)
 
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX) · [Guide](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX/blob/main/docs/fr.md)
 
@@ -365,7 +367,7 @@ Comparer les réponses de V1 et V2 sur la même base GLM · [Usages et exemples]
 
 ## GLM-5.3-Flash-Abliterated-LoRA-GGUF
 
-Comparer les réponses de V1 et V2 sur la même base GLM · [Usages et exemples](README.fr.md#glm)
+**LoRA r=1 · base 320B · 1,048,576 jetons** · Comparer les deux versions de l’adaptateur GLM · [Usages et exemples](README.fr.md#glm)
 
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF) · [Guide](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF/blob/main/docs/fr.md)
 
@@ -376,7 +378,7 @@ Comparer les réponses de V1 et V2 sur la même base GLM · [Usages et exemples]
 
 ## GLM-5.3-Flash-Abliterated-LoRA
 
-Comparer les réponses de V1 et V2 sur la même base GLM · [Usages et exemples](README.fr.md#glm)
+**LoRA r=1 · base 320B · 1,048,576 jetons** · Comparer les deux versions de l’adaptateur GLM · [Usages et exemples](README.fr.md#glm)
 
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA) · [Guide](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/fr.md)
 
@@ -387,7 +389,7 @@ Comparer les réponses de V1 et V2 sur la même base GLM · [Usages et exemples]
 
 ## Spark-X2.5-4B-Abliterixed-GGUF
 
-Dialoguer en plusieurs langues, traduire une interface et expliquer de courts extraits de code · [Usages et exemples](README.fr.md#spark)
+**4B · 1,048,576 jetons** · Texte multilingue, traduction, raisonnement, code et outils · [Usages et exemples](README.fr.md#spark)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|

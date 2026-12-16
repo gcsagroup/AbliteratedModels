@@ -8,9 +8,11 @@ oMLX でリポジトリ ID 全体を検索し、名前の末尾の形式と精�
 
 MLX は精度別のリポジトリを、GGUF は精度を一つ選んでください。分割ファイルと対応する画像プロジェクターはまとめて保存します。独立した MTP、アダプター、ネイティブ形式、Hy4 MLX は元のガイドを参照してください。容量は掲載した依存ファイルを含み、任意の独立 MTP を除きます。ダウンロードの確認は推論の動作保証ではありません。
 
+表は元のモデルの仕様です。1B は 10 億パラメータで、活性化数は 1 トークンあたりの値です。実際に扱えるトークン数と入力形式は、ファイル、実行環境、メモリによって異なります。
+
 ## Qwen4-35B-A3B-Uncensored
 
-画面とコードを照合し、表示崩れを調査してテストを作成 · [用途と入力例](README.ja.md#qwen4)
+**35B + 20B n-gram + 2B MTP · 活性化 3B · 1,048,576 トークン** · 長文推論、画像・動画理解、コーディング · [用途と入力例](README.ja.md#qwen4)
 
 [元のリポジトリ](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored) · [ガイド](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/blob/main/docs/ja.md)
 
@@ -23,7 +25,7 @@ MLX は精度別のリポジトリを、GGUF は精度を一つ選んでくだ�
 
 ## Qwen4-35B-A3B-Uncensored-MLX
 
-画面とコードを照合し、表示崩れを調査してテストを作成 · [用途と入力例](README.ja.md#qwen4)
+**35B + 20B n-gram + 2B MTP · 活性化 3B · 1,048,576 トークン** · 長文推論、画像・動画理解、コーディング · [用途と入力例](README.ja.md#qwen4)
 
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
 |---|---:|---:|---|
@@ -35,7 +37,7 @@ MLX は精度別のリポジトリを、GGUF は精度を一つ選んでくだ�
 
 ## Qwen4-35B-A3B-Uncensored-GGUF
 
-画面とコードを照合し、表示崩れを調査してテストを作成 · [用途と入力例](README.ja.md#qwen4)
+**35B + 20B n-gram + 2B MTP · 活性化 3B · 1,048,576 トークン** · 長文推論、画像・動画理解、コーディング · [用途と入力例](README.ja.md#qwen4)
 
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
 |---|---:|---:|---|
@@ -47,7 +49,7 @@ MLX は精度別のリポジトリを、GGUF は精度を一つ選んでくだ�
 
 ## Hy4-Flash-Uncensored-MLX
 
-長い文書の改訂点を追い、根拠となる箇所を特定 · [用途と入力例](README.ja.md#hy4)
+**220B · 活性化 12B · 1,048,576 トークン** · 画像理解と長い文書をまたぐ推論 · [用途と入力例](README.ja.md#hy4)
 
 [元のリポジトリ](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX) · [ガイド](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX/blob/main/docs/ja.md)
 
@@ -58,7 +60,7 @@ MLX は精度別のリポジトリを、GGUF は精度を一つ選んでくだ�
 
 ## Hy4-Flash-Uncensored-GGUF
 
-長い文書の改訂点を追い、根拠となる箇所を特定 · [用途と入力例](README.ja.md#hy4)
+**220B · 活性化 12B · 1,048,576 トークン** · 画像理解と長い文書をまたぐ推論 · [用途と入力例](README.ja.md#hy4)
 
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
 |---|---:|---:|---|
@@ -69,7 +71,7 @@ MLX は精度別のリポジトリを、GGUF は精度を一つ選んでくだ�
 
 ## Hy4-Flash-Uncensored
 
-長い文書の改訂点を追い、根拠となる箇所を特定 · [用途と入力例](README.ja.md#hy4)
+**220B · 活性化 12B · 1,048,576 トークン** · 画像理解と長い文書をまたぐ推論 · [用途と入力例](README.ja.md#hy4)
 
 [元のリポジトリ](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored) · [ガイド](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored/blob/main/docs/ja.md)
 
@@ -80,7 +82,7 @@ MLX は精度別のリポジトリを、GGUF は精度を一つ選んでくだ�
 
 ## Hy4-Flash-Uncensored-LoRA
 
-Hy4 にアダプターを適用する前後の応答を比較 · [用途と入力例](README.ja.md#hy4-lora)
+**LoRA r=64 · ベース 220B · 1,048,576 トークン** · Hy4 への適用前後で応答を比較 · [用途と入力例](README.ja.md#hy4-lora)
 
 [元のリポジトリ](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA) · [ガイド](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/docs/ja.md)
 
@@ -90,7 +92,7 @@ Hy4 にアダプターを適用する前後の応答を比較 · [用途と入�
 
 ## Inkling-2-Mini-Uncensored-MLX
 
-ホワイトボードの手描き図を図表コードに変換 · [用途と入力例](README.ja.md#inkling)
+**26.4B · 活性化 3.4B · 1,048,576 トークン** · 多言語の画像対話、コーディング、検索回答、ツール呼び出し · [用途と入力例](README.ja.md#inkling)
 
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
 |---|---:|---:|---|
@@ -102,7 +104,7 @@ Hy4 にアダプターを適用する前後の応答を比較 · [用途と入�
 
 ## Inkling-2-Mini-Uncensored-GGUF
 
-ホワイトボードの手描き図を図表コードに変換 · [用途と入力例](README.ja.md#inkling)
+**26.4B · 活性化 3.4B · 1,048,576 トークン** · 多言語の画像対話、コーディング、検索回答、ツール呼び出し · [用途と入力例](README.ja.md#inkling)
 
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
 |---|---:|---:|---|
@@ -114,7 +116,7 @@ Hy4 にアダプターを適用する前後の応答を比較 · [用途と入�
 
 ## Inkling-2-Mini-Uncensored
 
-ホワイトボードの手描き図を図表コードに変換 · [用途と入力例](README.ja.md#inkling)
+**26.4B · 活性化 3.4B · 1,048,576 トークン** · 多言語の画像対話、コーディング、検索回答、ツール呼び出し · [用途と入力例](README.ja.md#inkling)
 
 [元のリポジトリ](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored) · [ガイド](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/docs/ja.md)
 
@@ -124,7 +126,7 @@ Hy4 にアダプターを適用する前後の応答を比較 · [用途と入�
 
 ## Cua-S1 4B 0.2
 
-画面と目的に応じて候補から次の操作を選択 · [用途と入力例](README.ja.md#cua-s1)
+**ベース 4B · 262,144 トークン** · 画面要素を特定し、候補から次の操作を選択 · [用途と入力例](README.ja.md#cua-s1)
 
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
 |---|---:|---:|---|
@@ -141,7 +143,7 @@ Hy4 にアダプターを適用する前後の応答を比較 · [用途と入�
 
 ## Qwen3.8-27B-CyberSecurity-LoRA
 
-互換ベースモデル上で匿名化した監査ログの要約を比較 · [用途と入力例](README.ja.md#cyber-lora)
+**LoRA r=16 · ベース 27B · 262,144 トークン** · 匿名化した監査ログの要約を評価 · [用途と入力例](README.ja.md#cyber-lora)
 
 [元のリポジトリ](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA) · [ガイド](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.ja.md)
 
@@ -151,7 +153,7 @@ Hy4 にアダプターを適用する前後の応答を比較 · [用途と入�
 
 ## LFM3-1.7B-Uncensored-MLX
 
-ローカルで文章から項目を抽出し、JSON やツール引数を生成 · [用途と入力例](README.ja.md#lfm3-text)
+**1.73B · 262,144 トークン** · 端末上での文章生成、情報抽出、関数呼び出し · [用途と入力例](README.ja.md#lfm3-text)
 
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
 |---|---:|---:|---|
@@ -164,7 +166,7 @@ Hy4 にアダプターを適用する前後の応答を比較 · [用途と入�
 
 ## LFM3-1.7B-Uncensored
 
-ローカルで文章から項目を抽出し、JSON やツール引数を生成 · [用途と入力例](README.ja.md#lfm3-text)
+**1.73B · 262,144 トークン** · 端末上での文章生成、情報抽出、関数呼び出し · [用途と入力例](README.ja.md#lfm3-text)
 
 [元のリポジトリ](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored) · [ガイド](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/docs/ja.md)
 
@@ -178,7 +180,7 @@ Hy4 にアダプターを適用する前後の応答を比較 · [用途と入�
 
 ## LFM3-1.7B-Uncensored-GGUF
 
-ローカルで文章から項目を抽出し、JSON やツール引数を生成 · [用途と入力例](README.ja.md#lfm3-text)
+**1.73B · 262,144 トークン** · 端末上での文章生成、情報抽出、関数呼び出し · [用途と入力例](README.ja.md#lfm3-text)
 
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
 |---|---:|---:|---|
@@ -192,7 +194,7 @@ Hy4 にアダプターを適用する前後の応答を比較 · [用途と入�
 
 ## GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF
 
-コードとログから不具合を追跡し、回帰テストを作成 · [用途と入力例](README.ja.md#glm-full)
+**320B · 活性化 18B · 1,048,576 トークン** · マルチモーダル推論、ソフトウェア開発、ツール利用の計画 · [用途と入力例](README.ja.md#glm-full)
 
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
 |---|---:|---:|---|
@@ -204,7 +206,7 @@ Hy4 にアダプターを適用する前後の応答を比較 · [用途と入�
 
 ## LFM3-VL-2B-Uncensored-MLX
 
-端末上でレシート、グラフ、画面を読み取る · [用途と入力例](README.ja.md#lfm3-vl)
+**1.92B · 128,000 トークン** · 端末上の画像・動画理解、図表の読み取り、物体の位置特定 · [用途と入力例](README.ja.md#lfm3-vl)
 
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
 |---|---:|---:|---|
@@ -217,7 +219,7 @@ Hy4 にアダプターを適用する前後の応答を比較 · [用途と入�
 
 ## LFM3-VL-2B-Uncensored
 
-端末上でレシート、グラフ、画面を読み取る · [用途と入力例](README.ja.md#lfm3-vl)
+**1.92B · 128,000 トークン** · 端末上の画像・動画理解、図表の読み取り、物体の位置特定 · [用途と入力例](README.ja.md#lfm3-vl)
 
 [元のリポジトリ](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored) · [ガイド](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/docs/ja.md)
 
@@ -231,7 +233,7 @@ Hy4 にアダプターを適用する前後の応答を比較 · [用途と入�
 
 ## LFM3-VL-2B-Uncensored-GGUF
 
-端末上でレシート、グラフ、画面を読み取る · [用途と入力例](README.ja.md#lfm3-vl)
+**1.92B · 128,000 トークン** · 端末上の画像・動画理解、図表の読み取り、物体の位置特定 · [用途と入力例](README.ja.md#lfm3-vl)
 
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
 |---|---:|---:|---|
@@ -245,7 +247,7 @@ Hy4 にアダプターを適用する前後の応答を比較 · [用途と入�
 
 ## Spark-X2.5-4B-Abliterixed-MLX
 
-多言語での対話、画面文言の翻訳、短いコードの解説 · [用途と入力例](README.ja.md#spark)
+**4B · 1,048,576 トークン** · 多言語テキスト、翻訳、推論、コーディング、ツール呼び出し · [用途と入力例](README.ja.md#spark)
 
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
 |---|---:|---:|---|
@@ -257,7 +259,7 @@ Hy4 にアダプターを適用する前後の応答を比較 · [用途と入�
 
 ## Spark-X2.5-4B-Abliterixed
 
-多言語での対話、画面文言の翻訳、短いコードの解説 · [用途と入力例](README.ja.md#spark)
+**4B · 1,048,576 トークン** · 多言語テキスト、翻訳、推論、コーディング、ツール呼び出し · [用途と入力例](README.ja.md#spark)
 
 [元のリポジトリ](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed) · [ガイド](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/ja.md)
 
@@ -269,7 +271,7 @@ Hy4 にアダプターを適用する前後の応答を比較 · [用途と入�
 
 ## Qwen3.8-Flash-Next-FP8-Abliterated-MLX
 
-文書とコードから API 変更の影響を追い、移行手順を作成 · [用途と入力例](README.ja.md#flash)
+**125B + 51B n-gram + 4B MTP · 活性化 6B · 262,144 トークン** · 長文・複数ファイルのコード解析、多段階推論、ツール呼び出し · [用途と入力例](README.ja.md#flash)
 
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
 |---|---:|---:|---|
@@ -281,7 +283,7 @@ Hy4 にアダプターを適用する前後の応答を比較 · [用途と入�
 
 ## Qwen3.8-Flash-Next-FP8-Abliterated-GGUF
 
-文書とコードから API 変更の影響を追い、移行手順を作成 · [用途と入力例](README.ja.md#flash)
+**125B + 51B n-gram + 4B MTP · 活性化 6B · 262,144 トークン** · 長文・複数ファイルのコード解析、多段階推論、ツール呼び出し · [用途と入力例](README.ja.md#flash)
 
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
 |---|---:|---:|---|
@@ -293,7 +295,7 @@ Hy4 にアダプターを適用する前後の応答を比較 · [用途と入�
 
 ## Qwen3.8-27B-Abliterated-MTP-MLX
 
-報告書と図表を照合。MTP による投機的デコードは任意 · [用途と入力例](README.ja.md#qwen27)
+**27B · 262,144 トークン** · 図表・動画の推論、コード生成、複数段階のツール利用 · [用途と入力例](README.ja.md#qwen27)
 
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
 |---|---:|---:|---|
@@ -305,7 +307,7 @@ Hy4 にアダプターを適用する前後の応答を比較 · [用途と入�
 
 ## Qwen3.8-27B-Abliterated-MTP-GGUF
 
-報告書と図表を照合。MTP による投機的デコードは任意 · [用途と入力例](README.ja.md#qwen27)
+**27B · 262,144 トークン** · 図表・動画の推論、コード生成、複数段階のツール利用 · [用途と入力例](README.ja.md#qwen27)
 
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
 |---|---:|---:|---|
@@ -318,7 +320,7 @@ Hy4 にアダプターを適用する前後の応答を比較 · [用途と入�
 
 ## Qwen3.8-27B-Abliterated-MTP
 
-報告書と図表を照合。MTP による投機的デコードは任意 · [用途と入力例](README.ja.md#qwen27)
+**27B · 262,144 トークン** · 図表・動画の推論、コード生成、複数段階のツール利用 · [用途と入力例](README.ja.md#qwen27)
 
 [元のリポジトリ](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP) · [ガイド](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/ja.md)
 
@@ -332,7 +334,7 @@ Hy4 にアダプターを適用する前後の応答を比較 · [用途と入�
 
 ## GLM-5.3-Flash-Uncensored-MLX
 
-コードとログから不具合を追跡し、回帰テストを作成 · [用途と入力例](README.ja.md#glm-full)
+**320B · 活性化 18B · 1,048,576 トークン** · マルチモーダル推論、ソフトウェア開発、ツール利用の計画 · [用途と入力例](README.ja.md#glm-full)
 
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
 |---|---:|---:|---|
@@ -343,7 +345,7 @@ Hy4 にアダプターを適用する前後の応答を比較 · [用途と入�
 
 ## GLM-5.3-Flash-Uncensored
 
-コードとログから不具合を追跡し、回帰テストを作成 · [用途と入力例](README.ja.md#glm-full)
+**320B · 活性化 18B · 1,048,576 トークン** · マルチモーダル推論、ソフトウェア開発、ツール利用の計画 · [用途と入力例](README.ja.md#glm-full)
 
 [元のリポジトリ](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored) · [ガイド](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored/blob/main/docs/ja.md)
 
@@ -354,7 +356,7 @@ Hy4 にアダプターを適用する前後の応答を比較 · [用途と入�
 
 ## GLM-5.3-Flash-Abliterated-LoRA-MLX
 
-同じ GLM ベースモデルで V1 と V2 の応答を比較 · [用途と入力例](README.ja.md#glm)
+**LoRA r=1 · ベース 320B · 1,048,576 トークン** · GLM のアダプター 2 種を比較 · [用途と入力例](README.ja.md#glm)
 
 [元のリポジトリ](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX) · [ガイド](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX/blob/main/docs/ja.md)
 
@@ -365,7 +367,7 @@ Hy4 にアダプターを適用する前後の応答を比較 · [用途と入�
 
 ## GLM-5.3-Flash-Abliterated-LoRA-GGUF
 
-同じ GLM ベースモデルで V1 と V2 の応答を比較 · [用途と入力例](README.ja.md#glm)
+**LoRA r=1 · ベース 320B · 1,048,576 トークン** · GLM のアダプター 2 種を比較 · [用途と入力例](README.ja.md#glm)
 
 [元のリポジトリ](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF) · [ガイド](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF/blob/main/docs/ja.md)
 
@@ -376,7 +378,7 @@ Hy4 にアダプターを適用する前後の応答を比較 · [用途と入�
 
 ## GLM-5.3-Flash-Abliterated-LoRA
 
-同じ GLM ベースモデルで V1 と V2 の応答を比較 · [用途と入力例](README.ja.md#glm)
+**LoRA r=1 · ベース 320B · 1,048,576 トークン** · GLM のアダプター 2 種を比較 · [用途と入力例](README.ja.md#glm)
 
 [元のリポジトリ](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA) · [ガイド](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/ja.md)
 
@@ -387,7 +389,7 @@ Hy4 にアダプターを適用する前後の応答を比較 · [用途と入�
 
 ## Spark-X2.5-4B-Abliterixed-GGUF
 
-多言語での対話、画面文言の翻訳、短いコードの解説 · [用途と入力例](README.ja.md#spark)
+**4B · 1,048,576 トークン** · 多言語テキスト、翻訳、推論、コーディング、ツール呼び出し · [用途と入力例](README.ja.md#spark)
 
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
 |---|---:|---:|---|
