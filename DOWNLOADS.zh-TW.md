@@ -10,6 +10,8 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## Qwen4-35B-A3B-Uncensored
 
+對照截圖與程式碼排查介面問題，撰寫測試 · [能力與範例](README.zh-TW.md#qwen4)
+
 [原始儲存庫](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored) · [指南](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/blob/main/README_zh_Hant.md)
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
@@ -21,6 +23,8 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## Qwen4-35B-A3B-Uncensored-MLX
 
+對照截圖與程式碼排查介面問題，撰寫測試 · [能力與範例](README.zh-TW.md#qwen4)
+
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
 | 4bit | 93 | 30.414 | [Qwen4-35B-A3B-Uncensored-MLX-4bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit/blob/main/docs/zh-TW.md) |
@@ -30,6 +34,8 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 [原始儲存庫](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX) · [指南](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX/blob/main/README_zh_Hant.md)
 
 ## Qwen4-35B-A3B-Uncensored-GGUF
+
+對照截圖與程式碼排查介面問題，撰寫測試 · [能力與範例](README.zh-TW.md#qwen4)
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
@@ -41,6 +47,8 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## Hy4-Flash-Uncensored-MLX
 
+比對長篇文件的版本差異，找出原文位置 · [能力與範例](README.zh-TW.md#hy4)
+
 [原始儲存庫](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX) · [指南](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX/blob/main/README_zh_Hant.md)
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
@@ -49,6 +57,8 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 | 8bit | 109 | 219.562 | [指南](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX/blob/main/README_zh_Hant.md) |
 
 ## Hy4-Flash-Uncensored-GGUF
+
+比對長篇文件的版本差異，找出原文位置 · [能力與範例](README.zh-TW.md#hy4)
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
@@ -59,6 +69,8 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## Hy4-Flash-Uncensored
 
+比對長篇文件的版本差異，找出原文位置 · [能力與範例](README.zh-TW.md#hy4)
+
 [原始儲存庫](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored) · [指南](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored/blob/main/README_zh_Hant.md)
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
@@ -68,6 +80,8 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## Hy4-Flash-Uncensored-LoRA
 
+比較 Hy4 基礎模型套用轉接器前後的回答 · [能力與範例](README.zh-TW.md#hy4-lora)
+
 [原始儲存庫](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA) · [指南](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/README_zh_Hant.md)
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
@@ -75,6 +89,8 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 | LoRA | 5 | 0.102 | [指南](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/README_zh_Hant.md) |
 
 ## Inkling-2-Mini-Uncensored-MLX
+
+將白板草圖轉成流程圖程式碼 · [能力與範例](README.zh-TW.md#inkling)
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
@@ -86,6 +102,8 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## Inkling-2-Mini-Uncensored-GGUF
 
+將白板草圖轉成流程圖程式碼 · [能力與範例](README.zh-TW.md#inkling)
+
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
 | Q4_K_M | 2 | 16.875 | [Inkling-2-Mini-Uncensored-GGUF-Q4_K_M](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q4_K_M/blob/main/docs/zh-TW.md) |
@@ -96,6 +114,8 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## Inkling-2-Mini-Uncensored
 
+將白板草圖轉成流程圖程式碼 · [能力與範例](README.zh-TW.md#inkling)
+
 [原始儲存庫](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored) · [指南](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/README.zh-Hant.md)
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
@@ -103,6 +123,8 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 | NVFP4 | 23 | 18.802 | [指南](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/README.zh-Hant.md) |
 
 ## Cua-S1 4B 0.2
+
+根據截圖和目標，從候選操作中選出下一步 · [能力與範例](README.zh-TW.md#cua-s1)
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
@@ -119,6 +141,8 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## Qwen3.8-27B-CyberSecurity-LoRA
 
+在相容基礎模型上比較去識別化稽核紀錄摘要 · [能力與範例](README.zh-TW.md#cyber-lora)
+
 [原始儲存庫](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA) · [指南](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.zh-TW.md)
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
@@ -126,6 +150,8 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 | LoRA | 11 | 0.297 | [指南](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.zh-TW.md) |
 
 ## LFM3-1.7B-Uncensored-MLX
+
+在本機從文字擷取欄位，產生 JSON 或工具參數 · [能力與範例](README.zh-TW.md#lfm3-text)
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
@@ -137,6 +163,8 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 [原始儲存庫](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX) · [指南](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX/blob/main/README_zh-Hant.md)
 
 ## LFM3-1.7B-Uncensored
+
+在本機從文字擷取欄位，產生 JSON 或工具參數 · [能力與範例](README.zh-TW.md#lfm3-text)
 
 [原始儲存庫](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored) · [指南](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/README_zh-Hant.md)
 
@@ -150,6 +178,8 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## LFM3-1.7B-Uncensored-GGUF
 
+在本機從文字擷取欄位，產生 JSON 或工具參數 · [能力與範例](README.zh-TW.md#lfm3-text)
+
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
 | BF16 | 1 | 3.229 | [LFM3-1.7B-Uncensored-GGUF-BF16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-BF16/blob/main/docs/zh-TW.md) |
@@ -162,6 +192,8 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF
 
+結合程式碼與日誌找出問題，產生回歸測試 · [能力與範例](README.zh-TW.md#glm-full)
+
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
 | Q4 | 1 | 127.659 | [GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q4](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q4/blob/main/docs/zh-TW.md) |
@@ -171,6 +203,8 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 [原始儲存庫](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF) · [指南](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF/blob/main/docs/zh-TW.md)
 
 ## LFM3-VL-2B-Uncensored-MLX
+
+在裝置端讀取單據、圖表和截圖 · [能力與範例](README.zh-TW.md#lfm3-vl)
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
@@ -182,6 +216,8 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 [原始儲存庫](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX) · [指南](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX/blob/main/README_zh-Hant.md)
 
 ## LFM3-VL-2B-Uncensored
+
+在裝置端讀取單據、圖表和截圖 · [能力與範例](README.zh-TW.md#lfm3-vl)
 
 [原始儲存庫](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored) · [指南](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/README_zh-Hant.md)
 
@@ -195,6 +231,8 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## LFM3-VL-2B-Uncensored-GGUF
 
+在裝置端讀取單據、圖表和截圖 · [能力與範例](README.zh-TW.md#lfm3-vl)
+
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
 | BF16 | 2 | 3.582 | [LFM3-VL-2B-Uncensored-GGUF-BF16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-BF16/blob/main/docs/zh-TW.md) |
@@ -207,6 +245,8 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## Spark-X2.5-4B-Abliterixed-MLX
 
+多語對話、介面翻譯和短程式碼解說 · [能力與範例](README.zh-TW.md#spark)
+
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
 | 4bit | 16 | 2.613 | [Spark-X2.5-4B-Abliterixed-MLX-4bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-4bit/blob/main/docs/zh-TW.md) |
@@ -216,6 +256,8 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 [原始儲存庫](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX) · [指南](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX/blob/main/docs/zh-TW.md)
 
 ## Spark-X2.5-4B-Abliterixed
+
+多語對話、介面翻譯和短程式碼解說 · [能力與範例](README.zh-TW.md#spark)
 
 [原始儲存庫](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed) · [指南](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/zh-TW.md)
 
@@ -227,6 +269,8 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## Qwen3.8-Flash-Next-FP8-Abliterated-MLX
 
+跨文件和程式碼追蹤 API 變更，規劃移轉 · [能力與範例](README.zh-TW.md#flash)
+
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
 | 4bit | 286 | 162.139 | [Qwen3.8-Flash-Next-FP8-Abliterated-MLX-4bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-4bit/blob/main/docs/zh-TW.md) |
@@ -236,6 +280,8 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 [原始儲存庫](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX) · [指南](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX/blob/main/docs/zh-TW.md)
 
 ## Qwen3.8-Flash-Next-FP8-Abliterated-GGUF
+
+跨文件和程式碼追蹤 API 變更，規劃移轉 · [能力與範例](README.zh-TW.md#flash)
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
@@ -247,6 +293,8 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## Qwen3.8-27B-Abliterated-MTP-MLX
 
+核對報告與圖表，可選用 MTP 推測解碼 · [能力與範例](README.zh-TW.md#qwen27)
+
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
 | 4bit | 14 | 15.193 | [Qwen3.8-27B-Abliterated-MTP-MLX-4bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-4bit/blob/main/docs/zh-TW.md) |
@@ -256,6 +304,8 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 [原始儲存庫](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX) · [指南](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX/blob/main/docs/zh-TW.md)
 
 ## Qwen3.8-27B-Abliterated-MTP-GGUF
+
+核對報告與圖表，可選用 MTP 推測解碼 · [能力與範例](README.zh-TW.md#qwen27)
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
@@ -267,6 +317,8 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 [原始儲存庫](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF) · [指南](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF/blob/main/docs/zh-TW.md)
 
 ## Qwen3.8-27B-Abliterated-MTP
+
+核對報告與圖表，可選用 MTP 推測解碼 · [能力與範例](README.zh-TW.md#qwen27)
 
 [原始儲存庫](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP) · [指南](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/zh-TW.md)
 
@@ -280,6 +332,8 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## GLM-5.3-Flash-Uncensored-MLX
 
+結合程式碼與日誌找出問題，產生回歸測試 · [能力與範例](README.zh-TW.md#glm-full)
+
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
 | 4bit | 77 | 160.848 | [GLM-5.3-Flash-Uncensored-MLX-4bit](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-4bit/blob/main/docs/zh-TW.md) |
@@ -288,6 +342,8 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 [原始儲存庫](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX) · [指南](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX/blob/main/docs/zh-TW.md)
 
 ## GLM-5.3-Flash-Uncensored
+
+結合程式碼與日誌找出問題，產生回歸測試 · [能力與範例](README.zh-TW.md#glm-full)
 
 [原始儲存庫](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored) · [指南](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored/blob/main/docs/zh-TW.md)
 
@@ -298,6 +354,8 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## GLM-5.3-Flash-Abliterated-LoRA-MLX
 
+在 GLM 基礎模型上比較 V1 和 V2 的回答 · [能力與範例](README.zh-TW.md#glm)
+
 [原始儲存庫](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX) · [指南](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX/blob/main/docs/zh-TW.md)
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
@@ -306,6 +364,8 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 | V2 | 2 | 0.264 | [指南](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX/blob/main/docs/zh-TW.md) |
 
 ## GLM-5.3-Flash-Abliterated-LoRA-GGUF
+
+在 GLM 基礎模型上比較 V1 和 V2 的回答 · [能力與範例](README.zh-TW.md#glm)
 
 [原始儲存庫](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF) · [指南](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF/blob/main/docs/zh-TW.md)
 
@@ -316,6 +376,8 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## GLM-5.3-Flash-Abliterated-LoRA
 
+在 GLM 基礎模型上比較 V1 和 V2 的回答 · [能力與範例](README.zh-TW.md#glm)
+
 [原始儲存庫](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA) · [指南](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/zh-TW.md)
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
@@ -324,6 +386,8 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 | V2 | 3 | 0.265 | [指南](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/zh-TW.md) |
 
 ## Spark-X2.5-4B-Abliterixed-GGUF
+
+多語對話、介面翻譯和短程式碼解說 · [能力與範例](README.zh-TW.md#spark)
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|

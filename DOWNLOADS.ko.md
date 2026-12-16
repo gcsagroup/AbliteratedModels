@@ -10,6 +10,8 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## Qwen4-35B-A3B-Uncensored
 
+화면과 코드로 UI 문제를 분석하고 테스트 작성 · [기능과 입력 예시](README.ko.md#qwen4)
+
 [원본 저장소](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored) · [안내서](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/blob/main/docs/ko.md)
 
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
@@ -21,6 +23,8 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## Qwen4-35B-A3B-Uncensored-MLX
 
+화면과 코드로 UI 문제를 분석하고 테스트 작성 · [기능과 입력 예시](README.ko.md#qwen4)
+
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
 |---|---:|---:|---|
 | 4bit | 93 | 30.414 | [Qwen4-35B-A3B-Uncensored-MLX-4bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit/blob/main/docs/ko.md) |
@@ -30,6 +34,8 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 [원본 저장소](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX) · [안내서](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX/blob/main/docs/ko.md)
 
 ## Qwen4-35B-A3B-Uncensored-GGUF
+
+화면과 코드로 UI 문제를 분석하고 테스트 작성 · [기능과 입력 예시](README.ko.md#qwen4)
 
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
 |---|---:|---:|---|
@@ -41,6 +47,8 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## Hy4-Flash-Uncensored-MLX
 
+긴 문서에서 버전별 변경 사항과 근거 찾기 · [기능과 입력 예시](README.ko.md#hy4)
+
 [원본 저장소](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX) · [안내서](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX/blob/main/docs/ko.md)
 
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
@@ -49,6 +57,8 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 | 8bit | 109 | 219.562 | [안내서](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX/blob/main/docs/ko.md) |
 
 ## Hy4-Flash-Uncensored-GGUF
+
+긴 문서에서 버전별 변경 사항과 근거 찾기 · [기능과 입력 예시](README.ko.md#hy4)
 
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
 |---|---:|---:|---|
@@ -59,6 +69,8 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## Hy4-Flash-Uncensored
 
+긴 문서에서 버전별 변경 사항과 근거 찾기 · [기능과 입력 예시](README.ko.md#hy4)
+
 [원본 저장소](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored) · [안내서](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored/blob/main/docs/ko.md)
 
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
@@ -68,6 +80,8 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## Hy4-Flash-Uncensored-LoRA
 
+Hy4 기반 모델에 어댑터를 적용하기 전후의 응답 비교 · [기능과 입력 예시](README.ko.md#hy4-lora)
+
 [원본 저장소](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA) · [안내서](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/docs/ko.md)
 
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
@@ -75,6 +89,8 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 | LoRA | 5 | 0.102 | [안내서](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/docs/ko.md) |
 
 ## Inkling-2-Mini-Uncensored-MLX
+
+화이트보드 스케치를 순서도 코드로 변환 · [기능과 입력 예시](README.ko.md#inkling)
 
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
 |---|---:|---:|---|
@@ -86,6 +102,8 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## Inkling-2-Mini-Uncensored-GGUF
 
+화이트보드 스케치를 순서도 코드로 변환 · [기능과 입력 예시](README.ko.md#inkling)
+
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
 |---|---:|---:|---|
 | Q4_K_M | 2 | 16.875 | [Inkling-2-Mini-Uncensored-GGUF-Q4_K_M](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q4_K_M/blob/main/docs/ko.md) |
@@ -96,6 +114,8 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## Inkling-2-Mini-Uncensored
 
+화이트보드 스케치를 순서도 코드로 변환 · [기능과 입력 예시](README.ko.md#inkling)
+
 [원본 저장소](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored) · [안내서](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/docs/ko.md)
 
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
@@ -103,6 +123,8 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 | NVFP4 | 23 | 18.802 | [안내서](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/docs/ko.md) |
 
 ## Cua-S1 4B 0.2
+
+화면과 목표에 맞춰 후보 중 다음 동작 선택 · [기능과 입력 예시](README.ko.md#cua-s1)
 
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
 |---|---:|---:|---|
@@ -119,6 +141,8 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## Qwen3.8-27B-CyberSecurity-LoRA
 
+호환 기반 모델에서 비식별 감사 로그 요약 비교 · [기능과 입력 예시](README.ko.md#cyber-lora)
+
 [원본 저장소](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA) · [안내서](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.ko.md)
 
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
@@ -126,6 +150,8 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 | LoRA | 11 | 0.297 | [안내서](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.ko.md) |
 
 ## LFM3-1.7B-Uncensored-MLX
+
+로컬에서 텍스트를 JSON이나 도구 인수로 변환 · [기능과 입력 예시](README.ko.md#lfm3-text)
 
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
 |---|---:|---:|---|
@@ -137,6 +163,8 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 [원본 저장소](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX) · [안내서](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX/blob/main/docs/ko.md)
 
 ## LFM3-1.7B-Uncensored
+
+로컬에서 텍스트를 JSON이나 도구 인수로 변환 · [기능과 입력 예시](README.ko.md#lfm3-text)
 
 [원본 저장소](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored) · [안내서](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/docs/ko.md)
 
@@ -150,6 +178,8 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## LFM3-1.7B-Uncensored-GGUF
 
+로컬에서 텍스트를 JSON이나 도구 인수로 변환 · [기능과 입력 예시](README.ko.md#lfm3-text)
+
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
 |---|---:|---:|---|
 | BF16 | 1 | 3.229 | [LFM3-1.7B-Uncensored-GGUF-BF16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-BF16/blob/main/docs/ko.md) |
@@ -162,6 +192,8 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF
 
+코드와 로그로 오류를 추적하고 회귀 테스트 작성 · [기능과 입력 예시](README.ko.md#glm-full)
+
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
 |---|---:|---:|---|
 | Q4 | 1 | 127.659 | [GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q4](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q4/blob/main/docs/ko.md) |
@@ -171,6 +203,8 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 [원본 저장소](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF) · [안내서](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF/blob/main/docs/ko.md)
 
 ## LFM3-VL-2B-Uncensored-MLX
+
+기기에서 영수증, 차트, 화면 캡처 읽기 · [기능과 입력 예시](README.ko.md#lfm3-vl)
 
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
 |---|---:|---:|---|
@@ -182,6 +216,8 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 [원본 저장소](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX) · [안내서](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX/blob/main/docs/ko.md)
 
 ## LFM3-VL-2B-Uncensored
+
+기기에서 영수증, 차트, 화면 캡처 읽기 · [기능과 입력 예시](README.ko.md#lfm3-vl)
 
 [원본 저장소](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored) · [안내서](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/docs/ko.md)
 
@@ -195,6 +231,8 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## LFM3-VL-2B-Uncensored-GGUF
 
+기기에서 영수증, 차트, 화면 캡처 읽기 · [기능과 입력 예시](README.ko.md#lfm3-vl)
+
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
 |---|---:|---:|---|
 | BF16 | 2 | 3.582 | [LFM3-VL-2B-Uncensored-GGUF-BF16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-BF16/blob/main/docs/ko.md) |
@@ -207,6 +245,8 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## Spark-X2.5-4B-Abliterixed-MLX
 
+다국어 대화, UI 문구 번역, 짧은 코드 설명 · [기능과 입력 예시](README.ko.md#spark)
+
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
 |---|---:|---:|---|
 | 4bit | 16 | 2.613 | [Spark-X2.5-4B-Abliterixed-MLX-4bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-4bit/blob/main/docs/ko.md) |
@@ -216,6 +256,8 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 [원본 저장소](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX) · [안내서](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX/blob/main/docs/ko.md)
 
 ## Spark-X2.5-4B-Abliterixed
+
+다국어 대화, UI 문구 번역, 짧은 코드 설명 · [기능과 입력 예시](README.ko.md#spark)
 
 [원본 저장소](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed) · [안내서](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/ko.md)
 
@@ -227,6 +269,8 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## Qwen3.8-Flash-Next-FP8-Abliterated-MLX
 
+문서와 코드에서 API 변경 영향을 추적하고 이전 계획 수립 · [기능과 입력 예시](README.ko.md#flash)
+
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
 |---|---:|---:|---|
 | 4bit | 286 | 162.139 | [Qwen3.8-Flash-Next-FP8-Abliterated-MLX-4bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-4bit/blob/main/docs/ko.md) |
@@ -236,6 +280,8 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 [원본 저장소](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX) · [안내서](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX/blob/main/docs/ko.md)
 
 ## Qwen3.8-Flash-Next-FP8-Abliterated-GGUF
+
+문서와 코드에서 API 변경 영향을 추적하고 이전 계획 수립 · [기능과 입력 예시](README.ko.md#flash)
 
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
 |---|---:|---:|---|
@@ -247,6 +293,8 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## Qwen3.8-27B-Abliterated-MTP-MLX
 
+보고서와 차트 대조, 선택적 MTP 추측 디코딩 · [기능과 입력 예시](README.ko.md#qwen27)
+
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
 |---|---:|---:|---|
 | 4bit | 14 | 15.193 | [Qwen3.8-27B-Abliterated-MTP-MLX-4bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-4bit/blob/main/docs/ko.md) |
@@ -256,6 +304,8 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 [원본 저장소](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX) · [안내서](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX/blob/main/docs/ko.md)
 
 ## Qwen3.8-27B-Abliterated-MTP-GGUF
+
+보고서와 차트 대조, 선택적 MTP 추측 디코딩 · [기능과 입력 예시](README.ko.md#qwen27)
 
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
 |---|---:|---:|---|
@@ -267,6 +317,8 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 [원본 저장소](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF) · [안내서](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF/blob/main/docs/ko.md)
 
 ## Qwen3.8-27B-Abliterated-MTP
+
+보고서와 차트 대조, 선택적 MTP 추측 디코딩 · [기능과 입력 예시](README.ko.md#qwen27)
 
 [원본 저장소](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP) · [안내서](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/ko.md)
 
@@ -280,6 +332,8 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## GLM-5.3-Flash-Uncensored-MLX
 
+코드와 로그로 오류를 추적하고 회귀 테스트 작성 · [기능과 입력 예시](README.ko.md#glm-full)
+
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
 |---|---:|---:|---|
 | 4bit | 77 | 160.848 | [GLM-5.3-Flash-Uncensored-MLX-4bit](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-4bit/blob/main/docs/ko.md) |
@@ -288,6 +342,8 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 [원본 저장소](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX) · [안내서](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX/blob/main/docs/ko.md)
 
 ## GLM-5.3-Flash-Uncensored
+
+코드와 로그로 오류를 추적하고 회귀 테스트 작성 · [기능과 입력 예시](README.ko.md#glm-full)
 
 [원본 저장소](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored) · [안내서](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored/blob/main/docs/ko.md)
 
@@ -298,6 +354,8 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## GLM-5.3-Flash-Abliterated-LoRA-MLX
 
+동일한 GLM 기반 모델에서 V1과 V2의 응답 비교 · [기능과 입력 예시](README.ko.md#glm)
+
 [원본 저장소](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX) · [안내서](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX/blob/main/docs/ko.md)
 
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
@@ -306,6 +364,8 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 | V2 | 2 | 0.264 | [안내서](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX/blob/main/docs/ko.md) |
 
 ## GLM-5.3-Flash-Abliterated-LoRA-GGUF
+
+동일한 GLM 기반 모델에서 V1과 V2의 응답 비교 · [기능과 입력 예시](README.ko.md#glm)
 
 [원본 저장소](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF) · [안내서](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF/blob/main/docs/ko.md)
 
@@ -316,6 +376,8 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 ## GLM-5.3-Flash-Abliterated-LoRA
 
+동일한 GLM 기반 모델에서 V1과 V2의 응답 비교 · [기능과 입력 예시](README.ko.md#glm)
+
 [원본 저장소](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA) · [안내서](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/ko.md)
 
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
@@ -324,6 +386,8 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 | V2 | 3 | 0.265 | [안내서](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/ko.md) |
 
 ## Spark-X2.5-4B-Abliterixed-GGUF
+
+다국어 대화, UI 문구 번역, 짧은 코드 설명 · [기능과 입력 예시](README.ko.md#spark)
 
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
 |---|---:|---:|---|

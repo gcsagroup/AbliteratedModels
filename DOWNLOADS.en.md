@@ -10,6 +10,8 @@ Choose one MLX repository or one GGUF precision. Keep all parts and the matching
 
 ## Qwen4-35B-A3B-Uncensored
 
+Debug interfaces using screenshots and code, then draft tests · [Capabilities and examples](README.en.md#qwen4)
+
 [Original repository](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored) · [Guide](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/blob/main/README_EN.md)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
@@ -21,6 +23,8 @@ Choose one MLX repository or one GGUF precision. Keep all parts and the matching
 
 ## Qwen4-35B-A3B-Uncensored-MLX
 
+Debug interfaces using screenshots and code, then draft tests · [Capabilities and examples](README.en.md#qwen4)
+
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
 | 4bit | 93 | 30.414 | [Qwen4-35B-A3B-Uncensored-MLX-4bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit/blob/main/docs/en.md) |
@@ -30,6 +34,8 @@ Choose one MLX repository or one GGUF precision. Keep all parts and the matching
 [Original repository](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX) · [Guide](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX/blob/main/README.md)
 
 ## Qwen4-35B-A3B-Uncensored-GGUF
+
+Debug interfaces using screenshots and code, then draft tests · [Capabilities and examples](README.en.md#qwen4)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
@@ -41,6 +47,8 @@ Choose one MLX repository or one GGUF precision. Keep all parts and the matching
 
 ## Hy4-Flash-Uncensored-MLX
 
+Track changes across long documents and locate the relevant passages · [Capabilities and examples](README.en.md#hy4)
+
 [Original repository](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX) · [Guide](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX/blob/main/README.md)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
@@ -49,6 +57,8 @@ Choose one MLX repository or one GGUF precision. Keep all parts and the matching
 | 8bit | 109 | 219.562 | [Guide](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX/blob/main/README.md) |
 
 ## Hy4-Flash-Uncensored-GGUF
+
+Track changes across long documents and locate the relevant passages · [Capabilities and examples](README.en.md#hy4)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
@@ -59,6 +69,8 @@ Choose one MLX repository or one GGUF precision. Keep all parts and the matching
 
 ## Hy4-Flash-Uncensored
 
+Track changes across long documents and locate the relevant passages · [Capabilities and examples](README.en.md#hy4)
+
 [Original repository](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored) · [Guide](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored/blob/main/README_EN.md)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
@@ -68,6 +80,8 @@ Choose one MLX repository or one GGUF precision. Keep all parts and the matching
 
 ## Hy4-Flash-Uncensored-LoRA
 
+Compare replies with and without the Hy4 adapter · [Capabilities and examples](README.en.md#hy4-lora)
+
 [Original repository](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA) · [Guide](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/README_EN.md)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
@@ -75,6 +89,8 @@ Choose one MLX repository or one GGUF precision. Keep all parts and the matching
 | LoRA | 5 | 0.102 | [Guide](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/README_EN.md) |
 
 ## Inkling-2-Mini-Uncensored-MLX
+
+Turn whiteboard sketches into diagram code · [Capabilities and examples](README.en.md#inkling)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
@@ -86,6 +102,8 @@ Choose one MLX repository or one GGUF precision. Keep all parts and the matching
 
 ## Inkling-2-Mini-Uncensored-GGUF
 
+Turn whiteboard sketches into diagram code · [Capabilities and examples](README.en.md#inkling)
+
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
 | Q4_K_M | 2 | 16.875 | [Inkling-2-Mini-Uncensored-GGUF-Q4_K_M](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q4_K_M/blob/main/docs/en.md) |
@@ -96,6 +114,8 @@ Choose one MLX repository or one GGUF precision. Keep all parts and the matching
 
 ## Inkling-2-Mini-Uncensored
 
+Turn whiteboard sketches into diagram code · [Capabilities and examples](README.en.md#inkling)
+
 [Original repository](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored) · [Guide](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/README.en.md)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
@@ -103,6 +123,8 @@ Choose one MLX repository or one GGUF precision. Keep all parts and the matching
 | NVFP4 | 23 | 18.802 | [Guide](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/README.en.md) |
 
 ## Cua-S1 4B 0.2
+
+Choose the next UI action from a screenshot and a list of options · [Capabilities and examples](README.en.md#cua-s1)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
@@ -119,6 +141,8 @@ Choose one MLX repository or one GGUF precision. Keep all parts and the matching
 
 ## Qwen3.8-27B-CyberSecurity-LoRA
 
+Compare summaries of redacted audit logs on a compatible base · [Capabilities and examples](README.en.md#cyber-lora)
+
 [Original repository](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA) · [Guide](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.en.md)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
@@ -126,6 +150,8 @@ Choose one MLX repository or one GGUF precision. Keep all parts and the matching
 | LoRA | 11 | 0.297 | [Guide](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.en.md) |
 
 ## LFM3-1.7B-Uncensored-MLX
+
+Extract fields, JSON and tool arguments from text locally · [Capabilities and examples](README.en.md#lfm3-text)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
@@ -137,6 +163,8 @@ Choose one MLX repository or one GGUF precision. Keep all parts and the matching
 [Original repository](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX) · [Guide](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX/blob/main/docs/en.md)
 
 ## LFM3-1.7B-Uncensored
+
+Extract fields, JSON and tool arguments from text locally · [Capabilities and examples](README.en.md#lfm3-text)
 
 [Original repository](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored) · [Guide](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/docs/en.md)
 
@@ -150,6 +178,8 @@ Choose one MLX repository or one GGUF precision. Keep all parts and the matching
 
 ## LFM3-1.7B-Uncensored-GGUF
 
+Extract fields, JSON and tool arguments from text locally · [Capabilities and examples](README.en.md#lfm3-text)
+
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
 | BF16 | 1 | 3.229 | [LFM3-1.7B-Uncensored-GGUF-BF16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-BF16/blob/main/docs/en.md) |
@@ -162,6 +192,8 @@ Choose one MLX repository or one GGUF precision. Keep all parts and the matching
 
 ## GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF
 
+Trace bugs across code and logs and draft regression tests · [Capabilities and examples](README.en.md#glm-full)
+
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
 | Q4 | 1 | 127.659 | [GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q4](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q4/blob/main/docs/en.md) |
@@ -171,6 +203,8 @@ Choose one MLX repository or one GGUF precision. Keep all parts and the matching
 [Original repository](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF) · [Guide](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF/blob/main/docs/en.md)
 
 ## LFM3-VL-2B-Uncensored-MLX
+
+Read receipts, charts and screenshots on device · [Capabilities and examples](README.en.md#lfm3-vl)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
@@ -182,6 +216,8 @@ Choose one MLX repository or one GGUF precision. Keep all parts and the matching
 [Original repository](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX) · [Guide](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX/blob/main/docs/en.md)
 
 ## LFM3-VL-2B-Uncensored
+
+Read receipts, charts and screenshots on device · [Capabilities and examples](README.en.md#lfm3-vl)
 
 [Original repository](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored) · [Guide](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/docs/en.md)
 
@@ -195,6 +231,8 @@ Choose one MLX repository or one GGUF precision. Keep all parts and the matching
 
 ## LFM3-VL-2B-Uncensored-GGUF
 
+Read receipts, charts and screenshots on device · [Capabilities and examples](README.en.md#lfm3-vl)
+
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
 | BF16 | 2 | 3.582 | [LFM3-VL-2B-Uncensored-GGUF-BF16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-BF16/blob/main/docs/en.md) |
@@ -207,6 +245,8 @@ Choose one MLX repository or one GGUF precision. Keep all parts and the matching
 
 ## Spark-X2.5-4B-Abliterixed-MLX
 
+Chat across languages, translate UI strings and explain short code snippets · [Capabilities and examples](README.en.md#spark)
+
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
 | 4bit | 16 | 2.613 | [Spark-X2.5-4B-Abliterixed-MLX-4bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-4bit/blob/main/docs/en.md) |
@@ -216,6 +256,8 @@ Choose one MLX repository or one GGUF precision. Keep all parts and the matching
 [Original repository](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX) · [Guide](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX/blob/main/docs/en.md)
 
 ## Spark-X2.5-4B-Abliterixed
+
+Chat across languages, translate UI strings and explain short code snippets · [Capabilities and examples](README.en.md#spark)
 
 [Original repository](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed) · [Guide](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/en.md)
 
@@ -227,6 +269,8 @@ Choose one MLX repository or one GGUF precision. Keep all parts and the matching
 
 ## Qwen3.8-Flash-Next-FP8-Abliterated-MLX
 
+Trace API changes through docs and code to plan migrations · [Capabilities and examples](README.en.md#flash)
+
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
 | 4bit | 286 | 162.139 | [Qwen3.8-Flash-Next-FP8-Abliterated-MLX-4bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-4bit/blob/main/docs/en.md) |
@@ -236,6 +280,8 @@ Choose one MLX repository or one GGUF precision. Keep all parts and the matching
 [Original repository](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX) · [Guide](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX/blob/main/docs/en.md)
 
 ## Qwen3.8-Flash-Next-FP8-Abliterated-GGUF
+
+Trace API changes through docs and code to plan migrations · [Capabilities and examples](README.en.md#flash)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
@@ -247,6 +293,8 @@ Choose one MLX repository or one GGUF precision. Keep all parts and the matching
 
 ## Qwen3.8-27B-Abliterated-MTP-MLX
 
+Cross-check reports against charts, with optional MTP decoding · [Capabilities and examples](README.en.md#qwen27)
+
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
 | 4bit | 14 | 15.193 | [Qwen3.8-27B-Abliterated-MTP-MLX-4bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-4bit/blob/main/docs/en.md) |
@@ -256,6 +304,8 @@ Choose one MLX repository or one GGUF precision. Keep all parts and the matching
 [Original repository](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX) · [Guide](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX/blob/main/docs/en.md)
 
 ## Qwen3.8-27B-Abliterated-MTP-GGUF
+
+Cross-check reports against charts, with optional MTP decoding · [Capabilities and examples](README.en.md#qwen27)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
@@ -267,6 +317,8 @@ Choose one MLX repository or one GGUF precision. Keep all parts and the matching
 [Original repository](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF) · [Guide](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF/blob/main/docs/en.md)
 
 ## Qwen3.8-27B-Abliterated-MTP
+
+Cross-check reports against charts, with optional MTP decoding · [Capabilities and examples](README.en.md#qwen27)
 
 [Original repository](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP) · [Guide](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/en.md)
 
@@ -280,6 +332,8 @@ Choose one MLX repository or one GGUF precision. Keep all parts and the matching
 
 ## GLM-5.3-Flash-Uncensored-MLX
 
+Trace bugs across code and logs and draft regression tests · [Capabilities and examples](README.en.md#glm-full)
+
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
 | 4bit | 77 | 160.848 | [GLM-5.3-Flash-Uncensored-MLX-4bit](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-4bit/blob/main/docs/en.md) |
@@ -288,6 +342,8 @@ Choose one MLX repository or one GGUF precision. Keep all parts and the matching
 [Original repository](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX) · [Guide](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX/blob/main/docs/en.md)
 
 ## GLM-5.3-Flash-Uncensored
+
+Trace bugs across code and logs and draft regression tests · [Capabilities and examples](README.en.md#glm-full)
 
 [Original repository](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored) · [Guide](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored/blob/main/docs/en.md)
 
@@ -298,6 +354,8 @@ Choose one MLX repository or one GGUF precision. Keep all parts and the matching
 
 ## GLM-5.3-Flash-Abliterated-LoRA-MLX
 
+Compare V1 and V2 adapter responses on the same GLM base · [Capabilities and examples](README.en.md#glm)
+
 [Original repository](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX) · [Guide](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX/blob/main/docs/en.md)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
@@ -306,6 +364,8 @@ Choose one MLX repository or one GGUF precision. Keep all parts and the matching
 | V2 | 2 | 0.264 | [Guide](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX/blob/main/docs/en.md) |
 
 ## GLM-5.3-Flash-Abliterated-LoRA-GGUF
+
+Compare V1 and V2 adapter responses on the same GLM base · [Capabilities and examples](README.en.md#glm)
 
 [Original repository](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF) · [Guide](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF/blob/main/docs/en.md)
 
@@ -316,6 +376,8 @@ Choose one MLX repository or one GGUF precision. Keep all parts and the matching
 
 ## GLM-5.3-Flash-Abliterated-LoRA
 
+Compare V1 and V2 adapter responses on the same GLM base · [Capabilities and examples](README.en.md#glm)
+
 [Original repository](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA) · [Guide](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/en.md)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
@@ -324,6 +386,8 @@ Choose one MLX repository or one GGUF precision. Keep all parts and the matching
 | V2 | 3 | 0.265 | [Guide](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/en.md) |
 
 ## Spark-X2.5-4B-Abliterixed-GGUF
+
+Chat across languages, translate UI strings and explain short code snippets · [Capabilities and examples](README.en.md#spark)
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|

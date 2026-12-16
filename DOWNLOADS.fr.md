@@ -10,6 +10,8 @@ Choisissez un dépôt MLX ou une précision GGUF. Gardez tous les fragments et l
 
 ## Qwen4-35B-A3B-Uncensored
 
+Diagnostiquer un défaut d’interface à partir du code et de captures, puis rédiger des tests · [Usages et exemples](README.fr.md#qwen4)
+
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored) · [Guide](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/blob/main/docs/fr.md)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
@@ -21,6 +23,8 @@ Choisissez un dépôt MLX ou une précision GGUF. Gardez tous les fragments et l
 
 ## Qwen4-35B-A3B-Uncensored-MLX
 
+Diagnostiquer un défaut d’interface à partir du code et de captures, puis rédiger des tests · [Usages et exemples](README.fr.md#qwen4)
+
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
 | 4bit | 93 | 30.414 | [Qwen4-35B-A3B-Uncensored-MLX-4bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit/blob/main/docs/fr.md) |
@@ -30,6 +34,8 @@ Choisissez un dépôt MLX ou une précision GGUF. Gardez tous les fragments et l
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX) · [Guide](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX/blob/main/docs/fr.md)
 
 ## Qwen4-35B-A3B-Uncensored-GGUF
+
+Diagnostiquer un défaut d’interface à partir du code et de captures, puis rédiger des tests · [Usages et exemples](README.fr.md#qwen4)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
@@ -41,6 +47,8 @@ Choisissez un dépôt MLX ou une précision GGUF. Gardez tous les fragments et l
 
 ## Hy4-Flash-Uncensored-MLX
 
+Retrouver les modifications et les passages concernés dans de longs documents · [Usages et exemples](README.fr.md#hy4)
+
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX) · [Guide](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX/blob/main/docs/fr.md)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
@@ -49,6 +57,8 @@ Choisissez un dépôt MLX ou une précision GGUF. Gardez tous les fragments et l
 | 8bit | 109 | 219.562 | [Guide](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX/blob/main/docs/fr.md) |
 
 ## Hy4-Flash-Uncensored-GGUF
+
+Retrouver les modifications et les passages concernés dans de longs documents · [Usages et exemples](README.fr.md#hy4)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
@@ -59,6 +69,8 @@ Choisissez un dépôt MLX ou une précision GGUF. Gardez tous les fragments et l
 
 ## Hy4-Flash-Uncensored
 
+Retrouver les modifications et les passages concernés dans de longs documents · [Usages et exemples](README.fr.md#hy4)
+
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored) · [Guide](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored/blob/main/docs/fr.md)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
@@ -68,6 +80,8 @@ Choisissez un dépôt MLX ou une précision GGUF. Gardez tous les fragments et l
 
 ## Hy4-Flash-Uncensored-LoRA
 
+Comparer les réponses de Hy4 avec et sans adaptateur · [Usages et exemples](README.fr.md#hy4-lora)
+
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA) · [Guide](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/docs/fr.md)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
@@ -75,6 +89,8 @@ Choisissez un dépôt MLX ou une précision GGUF. Gardez tous les fragments et l
 | LoRA | 5 | 0.102 | [Guide](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/docs/fr.md) |
 
 ## Inkling-2-Mini-Uncensored-MLX
+
+Convertir un croquis en code de diagramme · [Usages et exemples](README.fr.md#inkling)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
@@ -86,6 +102,8 @@ Choisissez un dépôt MLX ou une précision GGUF. Gardez tous les fragments et l
 
 ## Inkling-2-Mini-Uncensored-GGUF
 
+Convertir un croquis en code de diagramme · [Usages et exemples](README.fr.md#inkling)
+
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
 | Q4_K_M | 2 | 16.875 | [Inkling-2-Mini-Uncensored-GGUF-Q4_K_M](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q4_K_M/blob/main/docs/fr.md) |
@@ -96,6 +114,8 @@ Choisissez un dépôt MLX ou une précision GGUF. Gardez tous les fragments et l
 
 ## Inkling-2-Mini-Uncensored
 
+Convertir un croquis en code de diagramme · [Usages et exemples](README.fr.md#inkling)
+
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored) · [Guide](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/docs/fr.md)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
@@ -103,6 +123,8 @@ Choisissez un dépôt MLX ou une précision GGUF. Gardez tous les fragments et l
 | NVFP4 | 23 | 18.802 | [Guide](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/docs/fr.md) |
 
 ## Cua-S1 4B 0.2
+
+Choisir la prochaine action parmi les options d’une capture d’écran · [Usages et exemples](README.fr.md#cua-s1)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
@@ -119,6 +141,8 @@ Choisissez un dépôt MLX ou une précision GGUF. Gardez tous les fragments et l
 
 ## Qwen3.8-27B-CyberSecurity-LoRA
 
+Comparer des résumés de journaux anonymisés sur une base compatible · [Usages et exemples](README.fr.md#cyber-lora)
+
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA) · [Guide](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.fr.md)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
@@ -126,6 +150,8 @@ Choisissez un dépôt MLX ou une précision GGUF. Gardez tous les fragments et l
 | LoRA | 11 | 0.297 | [Guide](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.fr.md) |
 
 ## LFM3-1.7B-Uncensored-MLX
+
+Extraire localement des champs et produire du JSON ou des arguments d’outils · [Usages et exemples](README.fr.md#lfm3-text)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
@@ -137,6 +163,8 @@ Choisissez un dépôt MLX ou une précision GGUF. Gardez tous les fragments et l
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX) · [Guide](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX/blob/main/docs/fr.md)
 
 ## LFM3-1.7B-Uncensored
+
+Extraire localement des champs et produire du JSON ou des arguments d’outils · [Usages et exemples](README.fr.md#lfm3-text)
 
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored) · [Guide](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/docs/fr.md)
 
@@ -150,6 +178,8 @@ Choisissez un dépôt MLX ou une précision GGUF. Gardez tous les fragments et l
 
 ## LFM3-1.7B-Uncensored-GGUF
 
+Extraire localement des champs et produire du JSON ou des arguments d’outils · [Usages et exemples](README.fr.md#lfm3-text)
+
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
 | BF16 | 1 | 3.229 | [LFM3-1.7B-Uncensored-GGUF-BF16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-BF16/blob/main/docs/fr.md) |
@@ -162,6 +192,8 @@ Choisissez un dépôt MLX ou une précision GGUF. Gardez tous les fragments et l
 
 ## GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF
 
+Repérer les erreurs à partir du code et des journaux et créer des tests de régression · [Usages et exemples](README.fr.md#glm-full)
+
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
 | Q4 | 1 | 127.659 | [GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q4](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q4/blob/main/docs/fr.md) |
@@ -171,6 +203,8 @@ Choisissez un dépôt MLX ou une précision GGUF. Gardez tous les fragments et l
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF) · [Guide](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF/blob/main/docs/fr.md)
 
 ## LFM3-VL-2B-Uncensored-MLX
+
+Lire des reçus, graphiques et captures sur l’appareil · [Usages et exemples](README.fr.md#lfm3-vl)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
@@ -182,6 +216,8 @@ Choisissez un dépôt MLX ou une précision GGUF. Gardez tous les fragments et l
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX) · [Guide](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX/blob/main/docs/fr.md)
 
 ## LFM3-VL-2B-Uncensored
+
+Lire des reçus, graphiques et captures sur l’appareil · [Usages et exemples](README.fr.md#lfm3-vl)
 
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored) · [Guide](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/docs/fr.md)
 
@@ -195,6 +231,8 @@ Choisissez un dépôt MLX ou une précision GGUF. Gardez tous les fragments et l
 
 ## LFM3-VL-2B-Uncensored-GGUF
 
+Lire des reçus, graphiques et captures sur l’appareil · [Usages et exemples](README.fr.md#lfm3-vl)
+
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
 | BF16 | 2 | 3.582 | [LFM3-VL-2B-Uncensored-GGUF-BF16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-BF16/blob/main/docs/fr.md) |
@@ -207,6 +245,8 @@ Choisissez un dépôt MLX ou une précision GGUF. Gardez tous les fragments et l
 
 ## Spark-X2.5-4B-Abliterixed-MLX
 
+Dialoguer en plusieurs langues, traduire une interface et expliquer de courts extraits de code · [Usages et exemples](README.fr.md#spark)
+
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
 | 4bit | 16 | 2.613 | [Spark-X2.5-4B-Abliterixed-MLX-4bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-4bit/blob/main/docs/fr.md) |
@@ -216,6 +256,8 @@ Choisissez un dépôt MLX ou une précision GGUF. Gardez tous les fragments et l
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX) · [Guide](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX/blob/main/docs/fr.md)
 
 ## Spark-X2.5-4B-Abliterixed
+
+Dialoguer en plusieurs langues, traduire une interface et expliquer de courts extraits de code · [Usages et exemples](README.fr.md#spark)
 
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed) · [Guide](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/fr.md)
 
@@ -227,6 +269,8 @@ Choisissez un dépôt MLX ou une précision GGUF. Gardez tous les fragments et l
 
 ## Qwen3.8-Flash-Next-FP8-Abliterated-MLX
 
+Suivre les changements d’API dans la documentation et le code pour préparer une migration · [Usages et exemples](README.fr.md#flash)
+
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
 | 4bit | 286 | 162.139 | [Qwen3.8-Flash-Next-FP8-Abliterated-MLX-4bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-4bit/blob/main/docs/fr.md) |
@@ -236,6 +280,8 @@ Choisissez un dépôt MLX ou une précision GGUF. Gardez tous les fragments et l
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX) · [Guide](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX/blob/main/docs/fr.md)
 
 ## Qwen3.8-Flash-Next-FP8-Abliterated-GGUF
+
+Suivre les changements d’API dans la documentation et le code pour préparer une migration · [Usages et exemples](README.fr.md#flash)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
@@ -247,6 +293,8 @@ Choisissez un dépôt MLX ou une précision GGUF. Gardez tous les fragments et l
 
 ## Qwen3.8-27B-Abliterated-MTP-MLX
 
+Vérifier la cohérence des rapports et graphiques, avec décodage MTP en option · [Usages et exemples](README.fr.md#qwen27)
+
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
 | 4bit | 14 | 15.193 | [Qwen3.8-27B-Abliterated-MTP-MLX-4bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-4bit/blob/main/docs/fr.md) |
@@ -256,6 +304,8 @@ Choisissez un dépôt MLX ou une précision GGUF. Gardez tous les fragments et l
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX) · [Guide](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX/blob/main/docs/fr.md)
 
 ## Qwen3.8-27B-Abliterated-MTP-GGUF
+
+Vérifier la cohérence des rapports et graphiques, avec décodage MTP en option · [Usages et exemples](README.fr.md#qwen27)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
@@ -267,6 +317,8 @@ Choisissez un dépôt MLX ou une précision GGUF. Gardez tous les fragments et l
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF) · [Guide](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF/blob/main/docs/fr.md)
 
 ## Qwen3.8-27B-Abliterated-MTP
+
+Vérifier la cohérence des rapports et graphiques, avec décodage MTP en option · [Usages et exemples](README.fr.md#qwen27)
 
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP) · [Guide](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/fr.md)
 
@@ -280,6 +332,8 @@ Choisissez un dépôt MLX ou une précision GGUF. Gardez tous les fragments et l
 
 ## GLM-5.3-Flash-Uncensored-MLX
 
+Repérer les erreurs à partir du code et des journaux et créer des tests de régression · [Usages et exemples](README.fr.md#glm-full)
+
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
 | 4bit | 77 | 160.848 | [GLM-5.3-Flash-Uncensored-MLX-4bit](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-4bit/blob/main/docs/fr.md) |
@@ -288,6 +342,8 @@ Choisissez un dépôt MLX ou une précision GGUF. Gardez tous les fragments et l
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX) · [Guide](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX/blob/main/docs/fr.md)
 
 ## GLM-5.3-Flash-Uncensored
+
+Repérer les erreurs à partir du code et des journaux et créer des tests de régression · [Usages et exemples](README.fr.md#glm-full)
 
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored) · [Guide](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored/blob/main/docs/fr.md)
 
@@ -298,6 +354,8 @@ Choisissez un dépôt MLX ou une précision GGUF. Gardez tous les fragments et l
 
 ## GLM-5.3-Flash-Abliterated-LoRA-MLX
 
+Comparer les réponses de V1 et V2 sur la même base GLM · [Usages et exemples](README.fr.md#glm)
+
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX) · [Guide](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX/blob/main/docs/fr.md)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
@@ -306,6 +364,8 @@ Choisissez un dépôt MLX ou une précision GGUF. Gardez tous les fragments et l
 | V2 | 2 | 0.264 | [Guide](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX/blob/main/docs/fr.md) |
 
 ## GLM-5.3-Flash-Abliterated-LoRA-GGUF
+
+Comparer les réponses de V1 et V2 sur la même base GLM · [Usages et exemples](README.fr.md#glm)
 
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF) · [Guide](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF/blob/main/docs/fr.md)
 
@@ -316,6 +376,8 @@ Choisissez un dépôt MLX ou une précision GGUF. Gardez tous les fragments et l
 
 ## GLM-5.3-Flash-Abliterated-LoRA
 
+Comparer les réponses de V1 et V2 sur la même base GLM · [Usages et exemples](README.fr.md#glm)
+
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA) · [Guide](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/fr.md)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
@@ -324,6 +386,8 @@ Choisissez un dépôt MLX ou une précision GGUF. Gardez tous les fragments et l
 | V2 | 3 | 0.265 | [Guide](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/fr.md) |
 
 ## Spark-X2.5-4B-Abliterixed-GGUF
+
+Dialoguer en plusieurs langues, traduire une interface et expliquer de courts extraits de code · [Usages et exemples](README.fr.md#spark)
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|

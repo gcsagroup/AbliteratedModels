@@ -10,6 +10,8 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## Qwen4-35B-A3B-Uncensored
 
+结合截图与代码排查界面问题，编写测试 · [能力与示例](README.zh-CN.md#qwen4)
+
 [原仓](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored) · [指南](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/blob/main/README.md)
 
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
@@ -21,6 +23,8 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## Qwen4-35B-A3B-Uncensored-MLX
 
+结合截图与代码排查界面问题，编写测试 · [能力与示例](README.zh-CN.md#qwen4)
+
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
 |---|---:|---:|---|
 | 4bit | 93 | 30.414 | [Qwen4-35B-A3B-Uncensored-MLX-4bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit/blob/main/docs/zh-CN.md) |
@@ -30,6 +34,8 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 [原仓](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX) · [指南](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX/blob/main/README_zh.md)
 
 ## Qwen4-35B-A3B-Uncensored-GGUF
+
+结合截图与代码排查界面问题，编写测试 · [能力与示例](README.zh-CN.md#qwen4)
 
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
 |---|---:|---:|---|
@@ -41,6 +47,8 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## Hy4-Flash-Uncensored-MLX
 
+跨长文档追踪版本变化，定位原文 · [能力与示例](README.zh-CN.md#hy4)
+
 [原仓](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX) · [指南](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX/blob/main/README_zh.md)
 
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
@@ -49,6 +57,8 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 | 8bit | 109 | 219.562 | [指南](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX/blob/main/README_zh.md) |
 
 ## Hy4-Flash-Uncensored-GGUF
+
+跨长文档追踪版本变化，定位原文 · [能力与示例](README.zh-CN.md#hy4)
 
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
 |---|---:|---:|---|
@@ -59,6 +69,8 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## Hy4-Flash-Uncensored
 
+跨长文档追踪版本变化，定位原文 · [能力与示例](README.zh-CN.md#hy4)
+
 [原仓](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored) · [指南](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored/blob/main/README.md)
 
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
@@ -68,6 +80,8 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## Hy4-Flash-Uncensored-LoRA
 
+在 Hy4 基座上对比适配前后的回答 · [能力与示例](README.zh-CN.md#hy4-lora)
+
 [原仓](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA) · [指南](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/README.md)
 
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
@@ -75,6 +89,8 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 | LoRA | 5 | 0.102 | [指南](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/README.md) |
 
 ## Inkling-2-Mini-Uncensored-MLX
+
+把白板草图转成流程图代码 · [能力与示例](README.zh-CN.md#inkling)
 
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
 |---|---:|---:|---|
@@ -86,6 +102,8 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## Inkling-2-Mini-Uncensored-GGUF
 
+把白板草图转成流程图代码 · [能力与示例](README.zh-CN.md#inkling)
+
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
 |---|---:|---:|---|
 | Q4_K_M | 2 | 16.875 | [Inkling-2-Mini-Uncensored-GGUF-Q4_K_M](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q4_K_M/blob/main/docs/zh-CN.md) |
@@ -96,6 +114,8 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## Inkling-2-Mini-Uncensored
 
+把白板草图转成流程图代码 · [能力与示例](README.zh-CN.md#inkling)
+
 [原仓](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored) · [指南](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/README.zh-CN.md)
 
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
@@ -103,6 +123,8 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 | NVFP4 | 23 | 18.802 | [指南](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/README.zh-CN.md) |
 
 ## Cua-S1 4B 0.2
+
+根据截图和目标，从候选操作中选出下一步 · [能力与示例](README.zh-CN.md#cua-s1)
 
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
 |---|---:|---:|---|
@@ -119,6 +141,8 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## Qwen3.8-27B-CyberSecurity-LoRA
 
+在兼容基座上对照评估脱敏审计日志摘要 · [能力与示例](README.zh-CN.md#cyber-lora)
+
 [原仓](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA) · [指南](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.zh-CN.md)
 
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
@@ -126,6 +150,8 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 | LoRA | 11 | 0.297 | [指南](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.zh-CN.md) |
 
 ## LFM3-1.7B-Uncensored-MLX
+
+在本地从文本提取字段，生成 JSON 或工具参数 · [能力与示例](README.zh-CN.md#lfm3-text)
 
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
 |---|---:|---:|---|
@@ -137,6 +163,8 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 [原仓](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX) · [指南](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX/blob/main/README_zh-CN.md)
 
 ## LFM3-1.7B-Uncensored
+
+在本地从文本提取字段，生成 JSON 或工具参数 · [能力与示例](README.zh-CN.md#lfm3-text)
 
 [原仓](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored) · [指南](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/README_zh-CN.md)
 
@@ -150,6 +178,8 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## LFM3-1.7B-Uncensored-GGUF
 
+在本地从文本提取字段，生成 JSON 或工具参数 · [能力与示例](README.zh-CN.md#lfm3-text)
+
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
 |---|---:|---:|---|
 | BF16 | 1 | 3.229 | [LFM3-1.7B-Uncensored-GGUF-BF16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-BF16/blob/main/docs/zh-CN.md) |
@@ -162,6 +192,8 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF
 
+结合代码与日志定位故障，生成回归测试 · [能力与示例](README.zh-CN.md#glm-full)
+
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
 |---|---:|---:|---|
 | Q4 | 1 | 127.659 | [GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q4](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q4/blob/main/docs/zh-CN.md) |
@@ -171,6 +203,8 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 [原仓](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF) · [指南](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF/blob/main/docs/zh-CN.md)
 
 ## LFM3-VL-2B-Uncensored-MLX
+
+在设备端读取票据、图表和截图 · [能力与示例](README.zh-CN.md#lfm3-vl)
 
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
 |---|---:|---:|---|
@@ -182,6 +216,8 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 [原仓](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX) · [指南](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX/blob/main/README_zh-CN.md)
 
 ## LFM3-VL-2B-Uncensored
+
+在设备端读取票据、图表和截图 · [能力与示例](README.zh-CN.md#lfm3-vl)
 
 [原仓](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored) · [指南](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/README_zh-CN.md)
 
@@ -195,6 +231,8 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## LFM3-VL-2B-Uncensored-GGUF
 
+在设备端读取票据、图表和截图 · [能力与示例](README.zh-CN.md#lfm3-vl)
+
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
 |---|---:|---:|---|
 | BF16 | 2 | 3.582 | [LFM3-VL-2B-Uncensored-GGUF-BF16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-BF16/blob/main/docs/zh-CN.md) |
@@ -207,6 +245,8 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## Spark-X2.5-4B-Abliterixed-MLX
 
+多语对话、界面翻译和短代码解释 · [能力与示例](README.zh-CN.md#spark)
+
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
 |---|---:|---:|---|
 | 4bit | 16 | 2.613 | [Spark-X2.5-4B-Abliterixed-MLX-4bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-4bit/blob/main/docs/zh-CN.md) |
@@ -216,6 +256,8 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 [原仓](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX) · [指南](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX/blob/main/docs/zh-CN.md)
 
 ## Spark-X2.5-4B-Abliterixed
+
+多语对话、界面翻译和短代码解释 · [能力与示例](README.zh-CN.md#spark)
 
 [原仓](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed) · [指南](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/zh-CN.md)
 
@@ -227,6 +269,8 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## Qwen3.8-Flash-Next-FP8-Abliterated-MLX
 
+跨文档和代码追踪 API 变更，规划迁移 · [能力与示例](README.zh-CN.md#flash)
+
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
 |---|---:|---:|---|
 | 4bit | 286 | 162.139 | [Qwen3.8-Flash-Next-FP8-Abliterated-MLX-4bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-4bit/blob/main/docs/zh-CN.md) |
@@ -236,6 +280,8 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 [原仓](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX) · [指南](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX/blob/main/docs/zh-CN.md)
 
 ## Qwen3.8-Flash-Next-FP8-Abliterated-GGUF
+
+跨文档和代码追踪 API 变更，规划迁移 · [能力与示例](README.zh-CN.md#flash)
 
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
 |---|---:|---:|---|
@@ -247,6 +293,8 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## Qwen3.8-27B-Abliterated-MTP-MLX
 
+核对报告与图表，支持可选的 MTP 推测解码 · [能力与示例](README.zh-CN.md#qwen27)
+
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
 |---|---:|---:|---|
 | 4bit | 14 | 15.193 | [Qwen3.8-27B-Abliterated-MTP-MLX-4bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-4bit/blob/main/docs/zh-CN.md) |
@@ -256,6 +304,8 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 [原仓](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX) · [指南](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX/blob/main/docs/zh-CN.md)
 
 ## Qwen3.8-27B-Abliterated-MTP-GGUF
+
+核对报告与图表，支持可选的 MTP 推测解码 · [能力与示例](README.zh-CN.md#qwen27)
 
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
 |---|---:|---:|---|
@@ -267,6 +317,8 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 [原仓](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF) · [指南](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF/blob/main/docs/zh-CN.md)
 
 ## Qwen3.8-27B-Abliterated-MTP
+
+核对报告与图表，支持可选的 MTP 推测解码 · [能力与示例](README.zh-CN.md#qwen27)
 
 [原仓](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP) · [指南](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/zh-CN.md)
 
@@ -280,6 +332,8 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## GLM-5.3-Flash-Uncensored-MLX
 
+结合代码与日志定位故障，生成回归测试 · [能力与示例](README.zh-CN.md#glm-full)
+
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
 |---|---:|---:|---|
 | 4bit | 77 | 160.848 | [GLM-5.3-Flash-Uncensored-MLX-4bit](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-4bit/blob/main/docs/zh-CN.md) |
@@ -288,6 +342,8 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 [原仓](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX) · [指南](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX/blob/main/docs/zh-CN.md)
 
 ## GLM-5.3-Flash-Uncensored
+
+结合代码与日志定位故障，生成回归测试 · [能力与示例](README.zh-CN.md#glm-full)
 
 [原仓](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored) · [指南](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored/blob/main/docs/zh-CN.md)
 
@@ -298,6 +354,8 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## GLM-5.3-Flash-Abliterated-LoRA-MLX
 
+在 GLM 基座上对比 V1 与 V2 的回答 · [能力与示例](README.zh-CN.md#glm)
+
 [原仓](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX) · [指南](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX/blob/main/docs/zh-CN.md)
 
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
@@ -306,6 +364,8 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 | V2 | 2 | 0.264 | [指南](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX/blob/main/docs/zh-CN.md) |
 
 ## GLM-5.3-Flash-Abliterated-LoRA-GGUF
+
+在 GLM 基座上对比 V1 与 V2 的回答 · [能力与示例](README.zh-CN.md#glm)
 
 [原仓](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF) · [指南](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF/blob/main/docs/zh-CN.md)
 
@@ -316,6 +376,8 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 ## GLM-5.3-Flash-Abliterated-LoRA
 
+在 GLM 基座上对比 V1 与 V2 的回答 · [能力与示例](README.zh-CN.md#glm)
+
 [原仓](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA) · [指南](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/zh-CN.md)
 
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
@@ -324,6 +386,8 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 | V2 | 3 | 0.265 | [指南](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/zh-CN.md) |
 
 ## Spark-X2.5-4B-Abliterixed-GGUF
+
+多语对话、界面翻译和短代码解释 · [能力与示例](README.zh-CN.md#spark)
 
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
 |---|---:|---:|---|

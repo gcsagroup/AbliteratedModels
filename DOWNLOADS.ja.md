@@ -10,6 +10,8 @@ MLX は精度別のリポジトリを、GGUF は精度を一つ選んでくだ�
 
 ## Qwen4-35B-A3B-Uncensored
 
+画面とコードを照合し、表示崩れを調査してテストを作成 · [用途と入力例](README.ja.md#qwen4)
+
 [元のリポジトリ](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored) · [ガイド](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/blob/main/docs/ja.md)
 
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
@@ -21,6 +23,8 @@ MLX は精度別のリポジトリを、GGUF は精度を一つ選んでくだ�
 
 ## Qwen4-35B-A3B-Uncensored-MLX
 
+画面とコードを照合し、表示崩れを調査してテストを作成 · [用途と入力例](README.ja.md#qwen4)
+
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
 |---|---:|---:|---|
 | 4bit | 93 | 30.414 | [Qwen4-35B-A3B-Uncensored-MLX-4bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit/blob/main/docs/ja.md) |
@@ -30,6 +34,8 @@ MLX は精度別のリポジトリを、GGUF は精度を一つ選んでくだ�
 [元のリポジトリ](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX) · [ガイド](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX/blob/main/docs/ja.md)
 
 ## Qwen4-35B-A3B-Uncensored-GGUF
+
+画面とコードを照合し、表示崩れを調査してテストを作成 · [用途と入力例](README.ja.md#qwen4)
 
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
 |---|---:|---:|---|
@@ -41,6 +47,8 @@ MLX は精度別のリポジトリを、GGUF は精度を一つ選んでくだ�
 
 ## Hy4-Flash-Uncensored-MLX
 
+長い文書の改訂点を追い、根拠となる箇所を特定 · [用途と入力例](README.ja.md#hy4)
+
 [元のリポジトリ](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX) · [ガイド](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX/blob/main/docs/ja.md)
 
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
@@ -49,6 +57,8 @@ MLX は精度別のリポジトリを、GGUF は精度を一つ選んでくだ�
 | 8bit | 109 | 219.562 | [ガイド](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX/blob/main/docs/ja.md) |
 
 ## Hy4-Flash-Uncensored-GGUF
+
+長い文書の改訂点を追い、根拠となる箇所を特定 · [用途と入力例](README.ja.md#hy4)
 
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
 |---|---:|---:|---|
@@ -59,6 +69,8 @@ MLX は精度別のリポジトリを、GGUF は精度を一つ選んでくだ�
 
 ## Hy4-Flash-Uncensored
 
+長い文書の改訂点を追い、根拠となる箇所を特定 · [用途と入力例](README.ja.md#hy4)
+
 [元のリポジトリ](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored) · [ガイド](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored/blob/main/docs/ja.md)
 
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
@@ -68,6 +80,8 @@ MLX は精度別のリポジトリを、GGUF は精度を一つ選んでくだ�
 
 ## Hy4-Flash-Uncensored-LoRA
 
+Hy4 にアダプターを適用する前後の応答を比較 · [用途と入力例](README.ja.md#hy4-lora)
+
 [元のリポジトリ](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA) · [ガイド](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/docs/ja.md)
 
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
@@ -75,6 +89,8 @@ MLX は精度別のリポジトリを、GGUF は精度を一つ選んでくだ�
 | LoRA | 5 | 0.102 | [ガイド](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/docs/ja.md) |
 
 ## Inkling-2-Mini-Uncensored-MLX
+
+ホワイトボードの手描き図を図表コードに変換 · [用途と入力例](README.ja.md#inkling)
 
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
 |---|---:|---:|---|
@@ -86,6 +102,8 @@ MLX は精度別のリポジトリを、GGUF は精度を一つ選んでくだ�
 
 ## Inkling-2-Mini-Uncensored-GGUF
 
+ホワイトボードの手描き図を図表コードに変換 · [用途と入力例](README.ja.md#inkling)
+
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
 |---|---:|---:|---|
 | Q4_K_M | 2 | 16.875 | [Inkling-2-Mini-Uncensored-GGUF-Q4_K_M](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q4_K_M/blob/main/docs/ja.md) |
@@ -96,6 +114,8 @@ MLX は精度別のリポジトリを、GGUF は精度を一つ選んでくだ�
 
 ## Inkling-2-Mini-Uncensored
 
+ホワイトボードの手描き図を図表コードに変換 · [用途と入力例](README.ja.md#inkling)
+
 [元のリポジトリ](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored) · [ガイド](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/docs/ja.md)
 
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
@@ -103,6 +123,8 @@ MLX は精度別のリポジトリを、GGUF は精度を一つ選んでくだ�
 | NVFP4 | 23 | 18.802 | [ガイド](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/docs/ja.md) |
 
 ## Cua-S1 4B 0.2
+
+画面と目的に応じて候補から次の操作を選択 · [用途と入力例](README.ja.md#cua-s1)
 
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
 |---|---:|---:|---|
@@ -119,6 +141,8 @@ MLX は精度別のリポジトリを、GGUF は精度を一つ選んでくだ�
 
 ## Qwen3.8-27B-CyberSecurity-LoRA
 
+互換ベースモデル上で匿名化した監査ログの要約を比較 · [用途と入力例](README.ja.md#cyber-lora)
+
 [元のリポジトリ](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA) · [ガイド](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.ja.md)
 
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
@@ -126,6 +150,8 @@ MLX は精度別のリポジトリを、GGUF は精度を一つ選んでくだ�
 | LoRA | 11 | 0.297 | [ガイド](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.ja.md) |
 
 ## LFM3-1.7B-Uncensored-MLX
+
+ローカルで文章から項目を抽出し、JSON やツール引数を生成 · [用途と入力例](README.ja.md#lfm3-text)
 
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
 |---|---:|---:|---|
@@ -137,6 +163,8 @@ MLX は精度別のリポジトリを、GGUF は精度を一つ選んでくだ�
 [元のリポジトリ](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX) · [ガイド](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX/blob/main/docs/ja.md)
 
 ## LFM3-1.7B-Uncensored
+
+ローカルで文章から項目を抽出し、JSON やツール引数を生成 · [用途と入力例](README.ja.md#lfm3-text)
 
 [元のリポジトリ](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored) · [ガイド](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/docs/ja.md)
 
@@ -150,6 +178,8 @@ MLX は精度別のリポジトリを、GGUF は精度を一つ選んでくだ�
 
 ## LFM3-1.7B-Uncensored-GGUF
 
+ローカルで文章から項目を抽出し、JSON やツール引数を生成 · [用途と入力例](README.ja.md#lfm3-text)
+
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
 |---|---:|---:|---|
 | BF16 | 1 | 3.229 | [LFM3-1.7B-Uncensored-GGUF-BF16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-BF16/blob/main/docs/ja.md) |
@@ -162,6 +192,8 @@ MLX は精度別のリポジトリを、GGUF は精度を一つ選んでくだ�
 
 ## GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF
 
+コードとログから不具合を追跡し、回帰テストを作成 · [用途と入力例](README.ja.md#glm-full)
+
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
 |---|---:|---:|---|
 | Q4 | 1 | 127.659 | [GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q4](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q4/blob/main/docs/ja.md) |
@@ -171,6 +203,8 @@ MLX は精度別のリポジトリを、GGUF は精度を一つ選んでくだ�
 [元のリポジトリ](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF) · [ガイド](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF/blob/main/docs/ja.md)
 
 ## LFM3-VL-2B-Uncensored-MLX
+
+端末上でレシート、グラフ、画面を読み取る · [用途と入力例](README.ja.md#lfm3-vl)
 
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
 |---|---:|---:|---|
@@ -182,6 +216,8 @@ MLX は精度別のリポジトリを、GGUF は精度を一つ選んでくだ�
 [元のリポジトリ](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX) · [ガイド](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX/blob/main/docs/ja.md)
 
 ## LFM3-VL-2B-Uncensored
+
+端末上でレシート、グラフ、画面を読み取る · [用途と入力例](README.ja.md#lfm3-vl)
 
 [元のリポジトリ](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored) · [ガイド](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/docs/ja.md)
 
@@ -195,6 +231,8 @@ MLX は精度別のリポジトリを、GGUF は精度を一つ選んでくだ�
 
 ## LFM3-VL-2B-Uncensored-GGUF
 
+端末上でレシート、グラフ、画面を読み取る · [用途と入力例](README.ja.md#lfm3-vl)
+
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
 |---|---:|---:|---|
 | BF16 | 2 | 3.582 | [LFM3-VL-2B-Uncensored-GGUF-BF16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-BF16/blob/main/docs/ja.md) |
@@ -207,6 +245,8 @@ MLX は精度別のリポジトリを、GGUF は精度を一つ選んでくだ�
 
 ## Spark-X2.5-4B-Abliterixed-MLX
 
+多言語での対話、画面文言の翻訳、短いコードの解説 · [用途と入力例](README.ja.md#spark)
+
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
 |---|---:|---:|---|
 | 4bit | 16 | 2.613 | [Spark-X2.5-4B-Abliterixed-MLX-4bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-4bit/blob/main/docs/ja.md) |
@@ -216,6 +256,8 @@ MLX は精度別のリポジトリを、GGUF は精度を一つ選んでくだ�
 [元のリポジトリ](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX) · [ガイド](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX/blob/main/docs/ja.md)
 
 ## Spark-X2.5-4B-Abliterixed
+
+多言語での対話、画面文言の翻訳、短いコードの解説 · [用途と入力例](README.ja.md#spark)
 
 [元のリポジトリ](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed) · [ガイド](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/ja.md)
 
@@ -227,6 +269,8 @@ MLX は精度別のリポジトリを、GGUF は精度を一つ選んでくだ�
 
 ## Qwen3.8-Flash-Next-FP8-Abliterated-MLX
 
+文書とコードから API 変更の影響を追い、移行手順を作成 · [用途と入力例](README.ja.md#flash)
+
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
 |---|---:|---:|---|
 | 4bit | 286 | 162.139 | [Qwen3.8-Flash-Next-FP8-Abliterated-MLX-4bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-4bit/blob/main/docs/ja.md) |
@@ -236,6 +280,8 @@ MLX は精度別のリポジトリを、GGUF は精度を一つ選んでくだ�
 [元のリポジトリ](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX) · [ガイド](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX/blob/main/docs/ja.md)
 
 ## Qwen3.8-Flash-Next-FP8-Abliterated-GGUF
+
+文書とコードから API 変更の影響を追い、移行手順を作成 · [用途と入力例](README.ja.md#flash)
 
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
 |---|---:|---:|---|
@@ -247,6 +293,8 @@ MLX は精度別のリポジトリを、GGUF は精度を一つ選んでくだ�
 
 ## Qwen3.8-27B-Abliterated-MTP-MLX
 
+報告書と図表を照合。MTP による投機的デコードは任意 · [用途と入力例](README.ja.md#qwen27)
+
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
 |---|---:|---:|---|
 | 4bit | 14 | 15.193 | [Qwen3.8-27B-Abliterated-MTP-MLX-4bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-4bit/blob/main/docs/ja.md) |
@@ -256,6 +304,8 @@ MLX は精度別のリポジトリを、GGUF は精度を一つ選んでくだ�
 [元のリポジトリ](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX) · [ガイド](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX/blob/main/docs/ja.md)
 
 ## Qwen3.8-27B-Abliterated-MTP-GGUF
+
+報告書と図表を照合。MTP による投機的デコードは任意 · [用途と入力例](README.ja.md#qwen27)
 
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
 |---|---:|---:|---|
@@ -267,6 +317,8 @@ MLX は精度別のリポジトリを、GGUF は精度を一つ選んでくだ�
 [元のリポジトリ](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF) · [ガイド](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF/blob/main/docs/ja.md)
 
 ## Qwen3.8-27B-Abliterated-MTP
+
+報告書と図表を照合。MTP による投機的デコードは任意 · [用途と入力例](README.ja.md#qwen27)
 
 [元のリポジトリ](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP) · [ガイド](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/ja.md)
 
@@ -280,6 +332,8 @@ MLX は精度別のリポジトリを、GGUF は精度を一つ選んでくだ�
 
 ## GLM-5.3-Flash-Uncensored-MLX
 
+コードとログから不具合を追跡し、回帰テストを作成 · [用途と入力例](README.ja.md#glm-full)
+
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
 |---|---:|---:|---|
 | 4bit | 77 | 160.848 | [GLM-5.3-Flash-Uncensored-MLX-4bit](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-4bit/blob/main/docs/ja.md) |
@@ -288,6 +342,8 @@ MLX は精度別のリポジトリを、GGUF は精度を一つ選んでくだ�
 [元のリポジトリ](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX) · [ガイド](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX/blob/main/docs/ja.md)
 
 ## GLM-5.3-Flash-Uncensored
+
+コードとログから不具合を追跡し、回帰テストを作成 · [用途と入力例](README.ja.md#glm-full)
 
 [元のリポジトリ](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored) · [ガイド](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored/blob/main/docs/ja.md)
 
@@ -298,6 +354,8 @@ MLX は精度別のリポジトリを、GGUF は精度を一つ選んでくだ�
 
 ## GLM-5.3-Flash-Abliterated-LoRA-MLX
 
+同じ GLM ベースモデルで V1 と V2 の応答を比較 · [用途と入力例](README.ja.md#glm)
+
 [元のリポジトリ](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX) · [ガイド](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX/blob/main/docs/ja.md)
 
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
@@ -306,6 +364,8 @@ MLX は精度別のリポジトリを、GGUF は精度を一つ選んでくだ�
 | V2 | 2 | 0.264 | [ガイド](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX/blob/main/docs/ja.md) |
 
 ## GLM-5.3-Flash-Abliterated-LoRA-GGUF
+
+同じ GLM ベースモデルで V1 と V2 の応答を比較 · [用途と入力例](README.ja.md#glm)
 
 [元のリポジトリ](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF) · [ガイド](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF/blob/main/docs/ja.md)
 
@@ -316,6 +376,8 @@ MLX は精度別のリポジトリを、GGUF は精度を一つ選んでくだ�
 
 ## GLM-5.3-Flash-Abliterated-LoRA
 
+同じ GLM ベースモデルで V1 と V2 の応答を比較 · [用途と入力例](README.ja.md#glm)
+
 [元のリポジトリ](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA) · [ガイド](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/ja.md)
 
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
@@ -324,6 +386,8 @@ MLX は精度別のリポジトリを、GGUF は精度を一つ選んでくだ�
 | V2 | 3 | 0.265 | [ガイド](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/ja.md) |
 
 ## Spark-X2.5-4B-Abliterixed-GGUF
+
+多言語での対話、画面文言の翻訳、短いコードの解説 · [用途と入力例](README.ja.md#spark)
 
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
 |---|---:|---:|---|
