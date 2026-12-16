@@ -4,9 +4,7 @@
 
 [← Guide](README.en.md)
 
-Choose one precision. File counts and sizes cover model files and dependencies, excluding documentation, manifests and optional MTP packages. Keep all GGUF parts and the matching vision projector. LoRA requires a compatible base model. Download checks do not establish inference compatibility.
-
-Variants marked “Source” share a repository with other precisions. Their counts and sizes refer to the original selection. Download only the named directory. For a root variant, exclude the other precision directories and keep the tokenizer, processor and all dependencies. [Optional MTP components](#mtp)
+Choose one precision. File counts and sizes cover model files and dependencies, excluding documentation, manifests and optional MTP packages. Keep all GGUF parts and the matching vision projector. LoRA requires a compatible base model. Download checks do not establish inference compatibility. [Optional MTP components](#mtp)
 
 These are the original model specifications. B means billion parameters. Active counts are per token. Context is measured in tokens. Usable context and input types depend on the files, runtime and memory.
 
@@ -16,14 +14,14 @@ These are the original model specifications. B means billion parameters. Active 
 
 **35B + 20B n-gram + 2B MTP · active 3B · 1,048,576 tokens** · Long-context reasoning, image and video understanding, coding · [Capabilities and examples](README.en.md#qwen4) · [Evaluations](README.en.md#eval-qwen4)
 
-| Variant | Files | GiB | Download |
+| Variant | Files | GiB | Dedicated downloads |
 |---|---:|---:|---|
-| INT4 | 60 | 42.285 | [Source · INT4/](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/tree/main/INT4) |
-| INT8 | 60 | 56.867 | [Source · INT8/](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/tree/main/INT8) |
-| NVFP4 | 60 | 43.692 | [Source · NVFP4/](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/tree/main/NVFP4) |
-| FP8 | 60 | 56.067 | [Source · root](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored) |
+| INT4 | 51 | 42.285 | [Qwen4-35B-A3B-Uncensored-INT4](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-INT4/blob/main/docs/en.md) |
+| INT8 | 51 | 56.867 | [Qwen4-35B-A3B-Uncensored-INT8](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-INT8/blob/main/docs/en.md) |
+| NVFP4 | 51 | 43.692 | [Qwen4-35B-A3B-Uncensored-NVFP4](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-NVFP4/blob/main/docs/en.md) |
+| FP8 | 51 | 56.067 | [Qwen4-35B-A3B-Uncensored-FP8](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-FP8/blob/main/docs/en.md) |
 
-[Original repository](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored) · [Guide](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/blob/main/README_EN.md)
+[Source archive](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-Archive) · [Guide](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-Archive/blob/main/README_EN.md)
 
 <a id="qwen4-35b-a3b-uncensored-mlx"></a>
 
@@ -85,12 +83,12 @@ These are the original model specifications. B means billion parameters. Active 
 
 **220B · active 12B · 1,048,576 tokens** · Image understanding and reasoning across long documents · [Capabilities and examples](README.en.md#hy4) · [Evaluations](README.en.md#eval-hy4)
 
-| Variant | Files | GiB | Download |
+| Variant | Files | GiB | Dedicated downloads |
 |---|---:|---:|---|
-| NVFP4 | 118 | 153.633 | [Source · NVFP4/](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored/tree/main/NVFP4) |
+| NVFP4 | 116 | 153.633 | [Hy4-Flash-Uncensored-NVFP4](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-NVFP4/blob/main/docs/en.md) |
 | FP8 + BF16 | 155 | 268.679 | [Hy4-Flash-Uncensored-FP8-BF16](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-FP8-BF16/blob/main/docs/en.md) |
 
-[Original repository](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored) · [Guide](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored/blob/main/README_EN.md)
+[Source archive](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-Archive) · [Guide](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-Archive/blob/main/README_EN.md)
 
 ## Hy4-Flash-Uncensored-LoRA
 
@@ -366,15 +364,15 @@ These are the original model specifications. B means billion parameters. Active 
 
 **27B · 262,144 tokens** · Chart and video reasoning, code generation and multi-step tool use · [Capabilities and examples](README.en.md#qwen27) · [Evaluations](README.en.md#eval-qwen27)
 
-| Variant | Files | GiB | Download |
+| Variant | Files | GiB | Dedicated downloads |
 |---|---:|---:|---|
-| BF16 | 63 | 50.975 | [Source · BF16/](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/tree/main/BF16) |
+| BF16 | 63 | 50.975 | [Qwen3.8-27B-Abliterated-MTP-BF16](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-BF16/blob/main/docs/en.md) |
 | FP4 | 64 | 19.166 | [Qwen3.8-27B-Abliterated-MTP-FP4](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-FP4/blob/main/docs/en.md) |
-| FP8 | 64 | 29.095 | [Source · FP8/](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/tree/main/FP8) |
+| FP8 | 64 | 29.095 | [Qwen3.8-27B-Abliterated-MTP-FP8](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-FP8/blob/main/docs/en.md) |
 | INT4 | 64 | 18.103 | [Qwen3.8-27B-Abliterated-MTP-INT4](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-INT4/blob/main/docs/en.md) |
-| INT8 | 64 | 29.095 | [Source · INT8/](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/tree/main/INT8) |
+| INT8 | 64 | 29.095 | [Qwen3.8-27B-Abliterated-MTP-INT8](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-INT8/blob/main/docs/en.md) |
 
-[Original repository](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP) · [Guide](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/en.md)
+[Source archive](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-Archive) · [Guide](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-Archive/blob/main/docs/en.md)
 
 <a id="glm-53-flash-uncensored-mlx"></a>
 
@@ -471,13 +469,13 @@ MTP supports speculative decoding with a compatible target model. Match Flash-Ne
 
 These public archives preserve earlier files and evaluations. A full download includes multiple precisions. Choose a dedicated repository above for a single version.
 
-- **Qwen4-35B-A3B**　[GGUF](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Original-Archive/blob/main/README.md) · [GGUF · earlier release](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Archive/blob/main/docs/en.md) · [MLX](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-Archive/blob/main/README.md)
-- **Hy4 Flash**　[GGUF](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Original-Archive/blob/main/README.md) · [GGUF · earlier release](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Archive/blob/main/docs/en.md) · [MLX](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX-Archive/blob/main/README.md)
+- **Qwen4-35B-A3B**　[GGUF](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Original-Archive/blob/main/README.md) · [GGUF · earlier release](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Archive/blob/main/docs/en.md) · [MLX](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-Archive/blob/main/README.md) · [Safetensors](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-Archive/blob/main/README_EN.md)
+- **Hy4 Flash**　[GGUF](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Original-Archive/blob/main/README.md) · [GGUF · earlier release](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Archive/blob/main/docs/en.md) · [MLX](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX-Archive/blob/main/README.md) · [Safetensors](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-Archive/blob/main/README_EN.md)
 - **Inkling 2 Mini**　[GGUF](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Archive/blob/main/README.en.md) · [MLX](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-Archive/blob/main/README.en.md)
 - **LFM3-1.7B**　[GGUF](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Archive/blob/main/docs/en.md) · [MLX](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-Archive/blob/main/docs/en.md) · [Safetensors](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-Archive/blob/main/docs/en.md)
 - **Cua-S1 4B 0.2**　[GGUF](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Archive/blob/main/docs/en.md) · [GGUF + MLX + BF16](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX-Archive/blob/main/docs/en.md)
 - **LFM3-VL-2B**　[GGUF](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Archive/blob/main/docs/en.md) · [MLX](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-Archive/blob/main/docs/en.md) · [Safetensors](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-Archive/blob/main/docs/en.md)
-- **Qwen3.8-27B**　[GGUF](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Archive/blob/main/docs/en.md) · [MLX](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-Archive/blob/main/docs/en.md)
+- **Qwen3.8-27B**　[GGUF](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Archive/blob/main/docs/en.md) · [MLX](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-Archive/blob/main/docs/en.md) · [Safetensors](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-Archive/blob/main/docs/en.md)
 - **Qwen3.8-Flash-Next**　[GGUF](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Original-Archive/blob/main/docs/en.md) · [GGUF · earlier release](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Archive/blob/main/docs/en.md) · [MLX](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-Archive/blob/main/docs/en.md)
 - **GLM-5.3-Flash**　[GGUF](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Original-Archive/blob/main/docs/en.md) · [GGUF · earlier release](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Archive/blob/main/docs/en.md) · [MLX](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-Archive/blob/main/docs/en.md) · [Safetensors](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-Archive/blob/main/docs/en.md)
 - **Spark-X2.5-4B**　[GGUF](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Original-Archive/blob/main/docs/en.md) · [GGUF · earlier release](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Archive/blob/main/docs/en.md) · [MLX](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-Archive/blob/main/docs/en.md) · [Safetensors](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-Archive/blob/main/docs/en.md)
