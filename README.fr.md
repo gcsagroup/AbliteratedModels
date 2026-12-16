@@ -599,3 +599,14 @@ Les résultats concernent uniquement la configuration indiquée. Ils peuvent var
 **Conseil d’utilisation** Le moteur doit prendre en charge l’architecture à attention hybride spark2_5. La structure des versions GGUF et MLX a été vérifiée lors de la conversion, sans test d’inférence.
 
 [Guide du modèle](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/fr.md)
+
+<a id="gguf-archives"></a>
+
+<details>
+<summary>Archives GGUF</summary>
+
+Chaque archive regroupe plusieurs quantifications. Le téléchargement du dépôt complet les récupère toutes. Pour une seule quantification, choisissez le dépôt qui lui est dédié dans les tableaux ci-dessus.
+
+[Qwen4-35B-A3B](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Archive/blob/main/docs/fr.md) · [Hy4 Flash](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Archive/blob/main/docs/fr.md) · [Qwen3.8-Flash-Next](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Archive/blob/main/docs/fr.md) · [GLM-5.3-Flash Uncensored](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Archive/blob/main/docs/fr.md) · [Spark-X2.5-4B](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Archive/blob/main/docs/fr.md)
+
+</details>

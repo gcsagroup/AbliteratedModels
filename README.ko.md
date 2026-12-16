@@ -599,3 +599,14 @@ Spark-X2.5-4B는 200개가 넘는 언어를 지원하는 소형 범용 언어 �
 **사용 시 참고 사항** spark2_5 하이브리드 어텐션을 지원하는 실행 환경이 필요합니다. GGUF와 MLX 변환 시 구조를 확인했으며 추론 테스트는 진행하지 않았습니다.
 
 [모델 안내](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/ko.md)
+
+<a id="gguf-archives"></a>
+
+<details>
+<summary>GGUF 보관용 저장소</summary>
+
+각 보관용 저장소에는 여러 양자화 버전이 있습니다. 저장소 전체를 다운로드하면 모든 버전을 받게 됩니다. 한 가지 버전만 필요하면 위 표에서 해당 버전의 전용 저장소를 선택하세요.
+
+[Qwen4-35B-A3B](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Archive/blob/main/docs/ko.md) · [Hy4 Flash](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Archive/blob/main/docs/ko.md) · [Qwen3.8-Flash-Next](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Archive/blob/main/docs/ko.md) · [GLM-5.3-Flash Uncensored](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Archive/blob/main/docs/ko.md) · [Spark-X2.5-4B](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Archive/blob/main/docs/ko.md)
+
+</details>

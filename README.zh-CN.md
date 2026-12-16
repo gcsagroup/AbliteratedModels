@@ -966,3 +966,14 @@ Qwen3.8-27B 沿用 Qwen3.5 的稠密架构，原生支持图像和视频理解�
 **使用提示**　需要另备兼容的 GCSA Qwen3.8-27B 基座。训练奖励不能说明审计准确率，结论应由人工复核。
 
 [模型说明](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.zh-CN.md)
+
+<a id="gguf-archives"></a>
+
+<details>
+<summary>GGUF 历史合集</summary>
+
+历史合集包含多种量化精度，整仓下载会取回所有版本。只需一种精度时，请从上表选择对应的独立仓库。
+
+[Qwen4-35B-A3B](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Archive/blob/main/docs/zh-CN.md) · [Hy4 Flash](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Archive/blob/main/docs/zh-CN.md) · [Qwen3.8-Flash-Next](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Archive/blob/main/docs/zh-CN.md) · [GLM-5.3-Flash Uncensored](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Archive/blob/main/docs/zh-CN.md) · [Spark-X2.5-4B](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Archive/blob/main/docs/zh-CN.md)
+
+</details>

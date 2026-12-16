@@ -36,3 +36,5 @@ These are the original model specifications. B means billion parameters. Active 
 <a id="before-downloading"></a><a id="test-a-local-api"></a><a id="source-terms-and-verification-scope"></a>
 
 For download commands, runtime requirements and license notes, open the guide for your language above.
+
+[GGUF archives](README.en.md#gguf-archives) · [GGUF 历史合集](README.zh-CN.md#gguf-archives)
