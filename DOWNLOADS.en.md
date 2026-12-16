@@ -4,8 +4,6 @@
 
 [← Guide](README.en.md)
 
-Search oMLX for the full repository ID. Check the format and precision at the end of its name. For Cua-S1, choose one of three MLX or four GGUF repositories. The original bundles are reference sources. Downloading a whole bundle can fetch several versions.
-
 Choose one MLX repository or one GGUF precision. Keep all parts and the matching vision projector together. Use the original guide for separate MTP files, adapters, native formats and Hy4 MLX. Sizes include the listed dependencies and exclude optional standalone MTP files. Download checks do not test inference.
 
 These are the original model specifications. B means billion parameters. Active counts are per token. Context is measured in tokens. Usable context and input types depend on the files, runtime and memory.
@@ -29,9 +27,9 @@ These are the original model specifications. B means billion parameters. Active 
 
 | Variant | Original repository · Files | Original repository · GiB | Dedicated downloads |
 |---|---:|---:|---|
-| 4bit | 93 | 30.414 | [Qwen4-35B-A3B-Uncensored-MLX-4bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit/blob/main/docs/en.md) |
-| 6bit | 120 | 43.255 | [Qwen4-35B-A3B-Uncensored-MLX-6bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-6bit/blob/main/docs/en.md) |
-| 8bit | 190 | 56.097 | [Qwen4-35B-A3B-Uncensored-MLX-8bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-8bit/blob/main/docs/en.md) |
+| 4bit | 89 | 30.885 | [Qwen4-35B-A3B-Uncensored-MLX-4bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit/blob/main/docs/en.md) |
+| 6bit | 116 | 43.913 | [Qwen4-35B-A3B-Uncensored-MLX-6bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-6bit/blob/main/docs/en.md) |
+| 8bit | 186 | 56.942 | [Qwen4-35B-A3B-Uncensored-MLX-8bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-8bit/blob/main/docs/en.md) |
 
 [Original repository](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX) · [Guide](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX/blob/main/README.md)
 

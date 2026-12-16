@@ -4,8 +4,6 @@
 
 [← 안내서](README.ko.md)
 
-oMLX에서 전체 저장소 ID로 검색하고 이름 끝의 형식과 정밀도를 확인하세요. Cua-S1은 MLX 3개와 GGUF 4개의 정밀도별 저장소를 제공합니다. 원본 저장소는 출처를 확인할 때 참고하세요. 전체를 받으면 여러 버전이 함께 다운로드됩니다.
-
 MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하세요. 모든 분할 파일과 해당 비전 프로젝터를 함께 저장하세요. 별도 MTP, 어댑터, 기본 형식 및 Hy4 MLX는 원본 안내서를 참고하세요. 용량에는 표시된 필수 파일이 포함되며 선택 사항인 별도 MTP는 제외됩니다. 다운로드 검증만으로 추론 호환성이 보장되지는 않습니다.
 
 원본 모델 기준입니다. 1B는 매개변수 10억 개이며 활성 수는 토큰당 수치입니다. 컨텍스트 단위는 토큰입니다. 실제 길이와 입력 유형은 파일, 실행 환경, 메모리에 따라 달라집니다.
@@ -29,9 +27,9 @@ MLX는 정밀도별 저장소 하나를, GGUF는 정밀도 하나를 선택하�
 
 | 버전 | 원본 저장소 · 파일 수 | 원본 저장소 · GiB | 전용 다운로드 |
 |---|---:|---:|---|
-| 4bit | 93 | 30.414 | [Qwen4-35B-A3B-Uncensored-MLX-4bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit/blob/main/docs/ko.md) |
-| 6bit | 120 | 43.255 | [Qwen4-35B-A3B-Uncensored-MLX-6bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-6bit/blob/main/docs/ko.md) |
-| 8bit | 190 | 56.097 | [Qwen4-35B-A3B-Uncensored-MLX-8bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-8bit/blob/main/docs/ko.md) |
+| 4bit | 89 | 30.885 | [Qwen4-35B-A3B-Uncensored-MLX-4bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit/blob/main/docs/ko.md) |
+| 6bit | 116 | 43.913 | [Qwen4-35B-A3B-Uncensored-MLX-6bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-6bit/blob/main/docs/ko.md) |
+| 8bit | 186 | 56.942 | [Qwen4-35B-A3B-Uncensored-MLX-8bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-8bit/blob/main/docs/ko.md) |
 
 [원본 저장소](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX) · [안내서](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX/blob/main/docs/ko.md)
 

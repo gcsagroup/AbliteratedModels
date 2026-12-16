@@ -5,8 +5,6 @@
 <!-- gcsa-index -->
 **[Download by variant · 101](DOWNLOADS.en.md)**
 
-Search oMLX for the full repository ID. Check the format and precision at the end of its name. For Cua-S1, choose one of three MLX or four GGUF repositories. The original bundles are reference sources. Downloading a whole bundle can fetch several versions.
-
 ## Choose a model
 
 These are the original model specifications. B means billion parameters. Active counts are per token. Context is measured in tokens. Usable context and input types depend on the files, runtime and memory.
@@ -29,14 +27,6 @@ These are the original model specifications. B means billion parameters. Active 
 
 <a id="pilot-downloads"></a>
 
-## oMLX examples
-
-[Qwen4 MLX 4-bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit/blob/main/docs/en.md) · [Cua-S1 MLX 4-bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-4bit/blob/main/docs/en.md) · [Cua-S1 GGUF Q4_K_M](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q4_K_M/blob/main/docs/en.md)
-
-The GGUF results also include older bundles. In oMLX, search for `gcsa cua q4` to find Q4_K_M, `gcsa cua gguf-q` to compare Q4, Q6 and Q8, or `gcsa cua gguf bf16` for BF16.
-
-Each GGUF repository contains one precision. Keep all shards and the included vision projector in one directory. Separate MTP files are optional and come from the matching precision in the original repository.
-
 ## Before downloading
 
 Examples use a macOS/Linux shell. Create a separate download directory outside this documentation checkout and install the [HF CLI](https://huggingface.co/docs/huggingface_hub/guides/cli):
@@ -55,7 +45,9 @@ Install only the runtime you need: [vLLM](https://docs.vllm.ai/en/latest/getting
 
 ## Choose one variant per directory
 
-Preview a selection with `--dry-run`. Use a separate `--include` for each pattern, or pass exact filenames as positional arguments. For a root-level variant, exclude only the other quantization directories. Keep model code, tokenizer files, processor files, index-referenced shards and nested dependencies. For Qwen4 keep `tokenizer-compat/` and `tiktoken.model`. For LFM3 keep the selected root BF16 or 4-bit files and exclude the other variant directories. Remove `--dry-run` when the preview contains exactly the files you need.
+Preview a selection with `--dry-run`. Use a separate `--include` for each pattern, or pass exact filenames as positional arguments. For a root-level variant, exclude only the other quantization directories. Keep model code, tokenizer files, processor files, index-referenced shards and nested dependencies. For the native Qwen4 Safetensors variants, keep `tokenizer-compat/` and `tiktoken.model`. For LFM3 keep the selected root BF16 or 4-bit files and exclude the other variant directories. Remove `--dry-run` when the preview contains exactly the files you need.
+
+Each GGUF repository contains one precision. Keep all shards and the included vision projector in one directory. Separate MTP files are optional and come from the matching precision in the original repository.
 
 For Flash-Next GGUF, each precision has one main file. Text decoding requires only that file. For optional MTP, fetch the matching `mtp-*.gguf` from the corresponding directory in the source repository. The MLX source repository has its own optional `MTP/` with an index and 14 shards. For Qwen3.8-27B GGUF use the projector for the chosen quantization, and fetch its separate BF16 MTP file only for speculative decoding. For native INT4, INT8, FP8 and FP4 keep the MTP weights referenced by the index. The source Inkling checkpoint also contains a separate `mtp.safetensors`.
 
@@ -97,7 +89,7 @@ Results apply only to the setup shown. Quantized variants may differ. Refusal ra
 
 Choose one Hy4 format. The native root contains mixed FP8/BF16 weights. For NVFP4, keep the complete `NVFP4/` directory, including every shard referenced by its index. For MLX, select one complete `4bit/` or `8bit/` directory. Keep all four `engram-*.bin` files (61.47 GiB together), `hy4_mlx/`, `dfly.safetensors`, `dfly_head.safetensors` and `vision.safetensors`. A compatible Hy4 runtime is required.
 
-For Hy4 GGUF choose all nine shards of one precision. For image input include `hy4_trial22_mmproj.gguf` and keep the projector beside the local GGUF shards for automatic pairing. Image inference was not tested in this pilot. The separate PEFT LoRA requires an explicitly selected compatible `tencent/Hy4-flash-FP8` base.
+For Hy4 GGUF choose all nine shards of one precision. For image input include `hy4_trial22_mmproj.gguf` and keep the projector beside the local GGUF shards for automatic pairing. The separate PEFT LoRA requires an explicitly selected compatible `tencent/Hy4-flash-FP8` base.
 
 ```bash
 hf download GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Q4_K_M \
@@ -140,16 +132,16 @@ Results apply only to the setup shown. Quantized variants may differ. Refusal ra
 
 **Usage note** A3B means the language model activates about 3 billion parameters per token. Budget memory for the other expert weights, n-gram embeddings and context cache too.
 
-For oMLX on Apple silicon, select the dedicated **MLX 4-bit** repository (about **30.41 GiB**). Keep all 69 shards with the index and the native tokenizer files. Check Qwen4 support in the runtime first.
+The **4-bit MLX** download is about **30.88 GiB**. Keep all 69 main model shards, the index and the Lightning MTP weights in `model-mtp.safetensors`.
 
 ```bash
 hf download GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit \
   --local-dir ./models/qwen4-mlx-4bit
 ```
 
-We used the oMLX 0.8.6rc2 downloader with an exact list of files from the original repository. The 4-bit MLX files passed hash and index checks, and oMLX detected the model. The only text test asked for the sum of `2+3` and returned `5`. We ran no benchmark or image test. oMLX blocks custom code by default. For Qwen4 we enabled `trust_remote_code` only in an isolated process. Enable it only for a trusted model after reviewing its code.
+Qwen4 MLX uses the Hugging Face fast tokenizer by default. Keep `tokenizer.json` and the chat template `chat_template.jinja` together. Leave `trust_remote_code=False`.
 
-For other runtimes, preview one of the following downloads. Remove `--dry-run` only from the command you choose.
+Preview the files for other formats below. Remove `--dry-run` only from the command for your chosen format.
 
 The original Safetensors repository stores FP8 at the root, with INT4, INT8 and NVFP4 in separate folders. The INT4 folder is about **42.29 GiB**.
 
@@ -296,16 +288,12 @@ hf download GCSA-AiLab/cua-s1-4b-0.2-MLX-4bit \
   --local-dir ./models/cua-s1-mlx-4bit
 ```
 
-We used the oMLX 0.8.6rc2 downloader with an exact list of files from the original repository. The 4-bit MLX files passed hash and index checks, and oMLX detected the model. The only text test asked for the sum of `2+3` and returned `5`. We ran no benchmark or image test.
-
 For screenshots with GGUF, choose Q4_K_M and its F16 projector (**3.18 GiB** together). Keep both files in one directory.
 
 ```bash
 hf download GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q4_K_M \
   --local-dir ./models/cua-s1-gguf
 ```
-
-We used the oMLX 0.8.6rc2 downloader to fetch Q4_K_M and its F16 projector from the original repository by filename. Hash checks and pairing during model discovery passed. Inference requires a compatible backend. Splash was unavailable on the test machine, so we did not run GGUF inference.
 
 <a id="lfm3-vl"></a>
 
@@ -895,8 +883,6 @@ Change `model` to `gcsa-flash`, `gcsa-glm-v2` or `gcsa-spark` for the correspond
 | LFM3-1.7B / LFM3-VL-2B | LFM Open License v1.0 |
 
 The HF links in the catalog are the sources for model descriptions, format details and usage prerequisites. Review each model card and the [Flash-Next base license](https://huggingface.co/Qwen/Qwen3.8-Flash-Next/blob/main/LICENSE) before use; this documentation does not relicense any weights. Use a runtime that explicitly supports the architecture and selected format. Review each model card’s license and validate output quality and safeguards for your task. Weight changes can affect refusal behavior. Model files are hosted on Hugging Face.
-
-This guide checks download selections. The reported text generation used the two original 4-bit MLX checkpoints. No visual, performance or GGUF inference benchmark was run in this pilot.
 
 <a id="hy4-lora"></a>
 

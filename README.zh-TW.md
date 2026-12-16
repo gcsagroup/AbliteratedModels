@@ -5,8 +5,6 @@
 <!-- gcsa-index -->
 **[依版本下載 · 101](DOWNLOADS.zh-TW.md)**
 
-在 oMLX 中搜尋完整儲存庫 ID，核對名稱末尾的格式與精度。Cua-S1 有 3 個 MLX 獨立儲存庫、4 個 GGUF 獨立儲存庫。原合集僅供查閱來源，整庫下載會取得多個版本。
-
 ## 模型選擇
 
 下表以原版模型為準。B 代表十億參數，啟用量按每個詞元計算。上下文以詞元為單位，實際可用長度與輸入類型取決於下載版本、執行環境與記憶體。
@@ -29,14 +27,6 @@
 
 <a id="pilot-downloads"></a>
 
-## oMLX 版本範例
-
-[Qwen4 MLX 4-bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit/blob/main/docs/zh-TW.md) · [Cua-S1 MLX 4-bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-4bit/blob/main/docs/zh-TW.md) · [Cua-S1 GGUF Q4_K_M](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q4_K_M/blob/main/docs/zh-TW.md)
-
-GGUF 搜尋結果也包含舊合集。在 oMLX 中搜尋 `gcsa cua q4` 可找到 Q4_K_M，搜尋 `gcsa cua gguf-q` 可比較 Q4、Q6、Q8 三種精度，搜尋 `gcsa cua gguf bf16` 可找到 BF16。
-
-每個 GGUF 獨立儲存庫僅包含一種主模型精度。請將所有分卷與隨附的視覺投影放在同一資料夾。選用的獨立 MTP 檔案可從原始儲存庫對應精度的目錄取得。
-
 ## 下載前準備
 
 範例使用 macOS/Linux 終端。請在本文件倉庫之外新建下載目錄，並安裝 [HF CLI](https://huggingface.co/docs/huggingface_hub/guides/cli)：
@@ -55,7 +45,9 @@ python -m pip install -U huggingface_hub
 
 ## 每個目錄只下載一種版本
 
-先加上 `--dry-run` 預覽。每個篩選規則分別使用一次 `--include`，或直接列出確切檔名。選擇儲存庫根目錄版本時，只排除其他量化目錄，保留模型程式碼、分詞器、處理器、索引所引用的分片與所需子目錄。Qwen4 須保留 `tokenizer-compat/` 與 `tiktoken.model`。選用 LFM3 的 BF16 或 MLX 4 位元根目錄版本時，只排除其他版本的子目錄。 預覽符合所需檔案後，移除 `--dry-run` 再執行下載。
+先加上 `--dry-run` 預覽。每個篩選規則分別使用一次 `--include`，或直接列出確切檔名。選擇儲存庫根目錄版本時，只排除其他量化目錄，保留模型程式碼、分詞器、處理器、索引所引用的分片與所需子目錄。Qwen4 原生 Safetensors 版須保留 `tokenizer-compat/` 與 `tiktoken.model`。選用 LFM3 的 BF16 或 MLX 4 位元根目錄版本時，只排除其他版本的子目錄。 預覽符合所需檔案後，移除 `--dry-run` 再執行下載。
+
+每個 GGUF 獨立儲存庫僅包含一種主模型精度。請將所有分卷與隨附的視覺投影放在同一資料夾。選用的獨立 MTP 檔案可從原始儲存庫對應精度的目錄取得。
 
 Flash-Next GGUF 每種精度只有一個主檔，文字解碼只需該檔案。可選的 MTP 使用原始儲存庫對應精度目錄中的 `mtp-*.gguf`。MLX 的可選 `MTP/` 位於原始儲存庫根目錄，含索引與 14 個分片。Qwen3.8-27B GGUF 的視覺投影要配合所選精度，獨立 BF16 MTP 僅在推測解碼時另取。原生 INT4、INT8、FP8、FP4 均須保留索引引用的 MTP 權重。Inkling 的來源權重還包含獨立的 `mtp.safetensors`。
 
@@ -97,7 +89,7 @@ Flash-Next GGUF 每種精度只有一個主檔，文字解碼只需該檔案。�
 
 Hy4 來源儲存庫根目錄提供 FP8/BF16 混合權重。選 NVFP4 時下載完整的 `NVFP4/`，保留索引引用的全部分片。MLX 選擇整個 `4bit/` 或 `8bit/`，包含四個 `engram-*.bin`（共 61.47 GiB）、`hy4_mlx/`、`dfly.safetensors`、`dfly_head.safetensors` 及 `vision.safetensors`，並使用支援 Hy4 的執行環境。
 
-Hy4 GGUF 每種精度有九個分卷。處理影像還需 `hy4_trial22_mmproj.gguf`，如需自動配對，請將投影檔與主檔放在同一目錄。本輪未測試影像推論。獨立 PEFT LoRA 需明確指定相容的 `tencent/Hy4-flash-FP8` 基礎模型。
+Hy4 GGUF 每種精度有九個分卷。處理影像還需 `hy4_trial22_mmproj.gguf`，如需自動配對，請將投影檔與主檔放在同一目錄。獨立 PEFT LoRA 需明確指定相容的 `tencent/Hy4-flash-FP8` 基礎模型。
 
 ```bash
 hf download GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Q4_K_M \
@@ -140,16 +132,16 @@ Qwen4-35B-A3B 是為長篇文件、程式設計和多步驟任務設計的視覺
 
 **使用提醒**　A3B 表示語言模型每個詞元約啟用 30 億個參數。估算記憶體時，還要計入其餘專家權重、n-gram 嵌入與上下文快取。
 
-在搭載 Apple 晶片的 Mac 上使用 oMLX 時，選擇獨立的 **MLX 4 位元**儲存庫，約 **30.41 GiB**。請保留全部 69 個分片、索引和原生斷詞器檔案，先確認執行環境支援 Qwen4。
+**MLX 4 位元**版約 **30.88 GiB**。保留全部 69 個主模型分片、索引和 Lightning MTP 權重 `model-mtp.safetensors`。
 
 ```bash
 hf download GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit \
   --local-dir ./models/qwen4-mlx-4bit
 ```
 
-本次以 oMLX 0.8.6rc2 內建下載器依原儲存庫的精確檔案清單下載 MLX 4 位元版。雜湊與索引驗證通過，oMLX 能辨識模型。文字推論只測了 `2+3`，得到 `5`。未進行基準評測或影像測試。 oMLX 預設拒絕載入自訂程式碼。Qwen4 測試僅在隔離程序中啟用 `trust_remote_code`。請先檢查程式碼，只對可信任的模型開啟此選項。
+Qwen4 MLX 預設使用 Hugging Face 快速斷詞器。請保留 `tokenizer.json` 和對話範本 `chat_template.jinja`，維持 `trust_remote_code=False`。
 
-使用其他執行環境時，可先用以下指令預覽下載內容。只在選定的指令中移除 `--dry-run`。
+以下指令用於預覽其他格式的下載清單。確認所需檔案後，只在選定的指令中移除 `--dry-run`。
 
 原生 Safetensors 儲存庫的根目錄為 FP8，另有獨立的 INT4、INT8 與 NVFP4 目錄。INT4 目錄約 **42.29 GiB**。
 
@@ -296,16 +288,12 @@ hf download GCSA-AiLab/cua-s1-4b-0.2-MLX-4bit \
   --local-dir ./models/cua-s1-mlx-4bit
 ```
 
-本次以 oMLX 0.8.6rc2 內建下載器依原儲存庫的精確檔案清單下載 MLX 4 位元版。雜湊與索引驗證通過，oMLX 能辨識模型。文字推論只測了 `2+3`，得到 `5`。未進行基準評測或影像測試。
-
 以 GGUF 讀取螢幕截圖時，選擇 Q4_K_M 和配套的 F16 視覺投影，共 **3.18 GiB**。兩個檔案放在同一目錄。
 
 ```bash
 hf download GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q4_K_M \
   --local-dir ./models/cua-s1-gguf
 ```
-
-本次以 oMLX 0.8.6rc2 內建下載器依檔名從原儲存庫下載 Q4_K_M 與 F16 視覺投影。雜湊驗證與掃描配對均通過。推論需要相容的執行後端。測試機未安裝 Splash，未執行 GGUF 推論。
 
 <a id="lfm3-vl"></a>
 
@@ -895,8 +883,6 @@ curl --fail-with-body http://127.0.0.1:8000/v1/chat/completions \
 | LFM3-1.7B / LFM3-VL-2B | LFM Open License v1.0 |
 
 目錄中的 HF 連結是模型介紹、格式詳情和使用前提的來源。使用前請閱讀各模型卡及 [Flash-Next 基礎模型許可證](https://huggingface.co/Qwen/Qwen3.8-Flash-Next/blob/main/LICENSE)；本文件不改變任何權重的授權條款。請選擇明確支援該架構和格式的執行環境，查看對應模型卡的授權條款，並依實際用途驗證輸出品質與安全保護。權重改動可能影響拒答行為。模型檔案從 Hugging Face 下載。
-
-本文核驗了下載檔案的選擇。兩項文字生成測試使用來源儲存庫的 MLX 4 位元權重，本輪未做視覺、效能或 GGUF 推論評測。
 
 <a id="hy4-lora"></a>
 

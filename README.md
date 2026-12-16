@@ -5,10 +5,6 @@
 <!-- gcsa-index -->
 **[Download by variant](DOWNLOADS.en.md) · [按版本下载](DOWNLOADS.zh-CN.md) · [依版本下載](DOWNLOADS.zh-TW.md) · [バージョン別ダウンロード](DOWNLOADS.ja.md) · [버전별 다운로드](DOWNLOADS.ko.md) · [Télécharger par version](DOWNLOADS.fr.md) · [Baixar por versão](DOWNLOADS.pt.md)**
 
-Search oMLX for the full repository ID. Check the format and precision at the end of its name. For Cua-S1, choose one of three MLX or four GGUF repositories. The original bundles are reference sources. Downloading a whole bundle can fetch several versions.
-
-在 oMLX 中搜索完整仓库 ID，核对名称末尾的格式和精度。Cua-S1 有 3 个 MLX 独立仓、4 个 GGUF 独立仓。原合集只作来源参考，整仓下载会取回多个版本。
-
 <a id="choose-a-model"></a>
 
 ## Public models / 公开模型
@@ -36,10 +32,6 @@ These are the original model specifications. B means billion parameters. Active 
 [GCSA-AiLab · Hugging Face](https://huggingface.co/GCSA-AiLab/models)
 
 <a id="pilot-downloads"></a>
-
-## oMLX examples / oMLX 选档示例
-
-[Qwen4 MLX 4-bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit) · [Cua-S1 MLX 4-bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-4bit) · [Cua-S1 GGUF Q4_K_M](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q4_K_M)
 
 <a id="before-downloading"></a><a id="test-a-local-api"></a><a id="source-terms-and-verification-scope"></a>
 

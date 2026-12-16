@@ -5,8 +5,6 @@
 <!-- gcsa-index -->
 **[Télécharger par version · 101](DOWNLOADS.fr.md)**
 
-Dans oMLX, recherchez l’identifiant complet du dépôt et vérifiez le format et la précision à la fin du nom. Cua-S1 dispose de trois dépôts MLX et de quatre dépôts GGUF. Les dépôts d’origine servent de référence. Leur téléchargement intégral récupère plusieurs versions.
-
 ## Choisir un modèle
 
 Ces données concernent les modèles d’origine. B désigne un milliard de paramètres. Le nombre de paramètres actifs est indiqué par jeton. La longueur de contexte en jetons et les entrées utilisables dépendent de la variante, du moteur et de la mémoire.
@@ -29,19 +27,13 @@ Ces données concernent les modèles d’origine. B désigne un milliard de para
 
 <a id="pilot-downloads"></a>
 
-## Exemples pour oMLX
-
-[Qwen4 MLX 4-bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit/blob/main/docs/fr.md) · [Cua-S1 MLX 4-bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-4bit/blob/main/docs/fr.md) · [Cua-S1 GGUF Q4_K_M](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q4_K_M/blob/main/docs/fr.md)
-
-Les résultats GGUF incluent les anciennes collections. Dans oMLX, recherchez `gcsa cua q4` pour Q4_K_M, `gcsa cua gguf-q` pour comparer Q4, Q6 et Q8 ou `gcsa cua gguf bf16` pour BF16.
-
-Chaque dépôt GGUF dédié contient le modèle à une seule précision. Conservez tous les fragments et le projecteur visuel fourni dans le même dossier. Si vous utilisez un fichier MTP séparé, prenez celui de la même précision dans le dépôt d’origine.
-
 Choisissez un environnement qui prend explicitement en charge l’architecture et le format retenu. Consultez la licence de la fiche, puis évaluez la qualité des réponses et les garde-fous pour votre usage. La modification des poids peut changer les refus. Les fichiers sont hébergés sur Hugging Face.
 
 ## Télécharger une variante par répertoire
 
-Prévisualisez les fichiers avec `--dry-run`. Répétez `--include` pour chaque filtre ou indiquez les noms exacts des fichiers. Pour une variante à la racine, excluez seulement les autres répertoires de quantification. Conservez le code, le tokenizer, le processeur, les fragments référencés par l’index et leurs sous-répertoires. Qwen4 utilise `tokenizer-compat/` et `tiktoken.model`. Pour LFM3 BF16 ou MLX 4 bits à la racine, excluez uniquement les autres variantes. Après avoir vérifié la liste, retirez `--dry-run` pour télécharger les fichiers.
+Prévisualisez les fichiers avec `--dry-run`. Répétez `--include` pour chaque filtre ou indiquez les noms exacts des fichiers. Pour une variante à la racine, excluez seulement les autres répertoires de quantification. Conservez le code, le tokenizer, le processeur, les fragments référencés par l’index et leurs sous-répertoires. La version native de Qwen4 au format Safetensors utilise `tokenizer-compat/` et `tiktoken.model`. Pour LFM3 BF16 ou MLX 4 bits à la racine, excluez uniquement les autres variantes. Après avoir vérifié la liste, retirez `--dry-run` pour télécharger les fichiers.
+
+Chaque dépôt GGUF dédié contient le modèle à une seule précision. Conservez tous les fragments et le projecteur visuel fourni dans le même dossier. Si vous utilisez un fichier MTP séparé, prenez celui de la même précision dans le dépôt d’origine.
 
 Pour Flash-Next GGUF, un seul fichier principal par précision suffit à générer du texte. Pour utiliser MTP, ajoutez le `mtp-*.gguf` correspondant du dossier de même précision dans le dépôt d’origine. Le `MTP/` facultatif de MLX se trouve à la racine du dépôt d’origine avec un index et 14 fragments. Pour Qwen3.8-27B GGUF, prenez le projecteur de la quantification choisie. Le MTP BF16 séparé sert au décodage spéculatif. En INT4, INT8, FP8 et FP4 natifs, conservez les poids MTP référencés par l’index. Les poids d’origine d’Inkling comprennent aussi `mtp.safetensors`.
 
@@ -83,7 +75,7 @@ Les résultats concernent uniquement la configuration indiquée. Ils peuvent var
 
 La racine du dépôt Hy4 contient les poids mixtes FP8/BF16. Pour NVFP4, prenez tout `NVFP4/`, y compris les fragments référencés par l’index. Pour MLX, choisissez tout `4bit/` ou `8bit/` avec les quatre fichiers `engram-*.bin` (61,47 GiB au total), `hy4_mlx/`, `dfly.safetensors`, `dfly_head.safetensors` et `vision.safetensors`. Utilisez un moteur compatible avec Hy4.
 
-Pour Hy4 GGUF, prenez les neuf fragments d’une précision. Pour les images, ajoutez `hy4_trial22_mmproj.gguf` et placez ce projecteur à côté des fragments pour la détection automatique. Le pilote n’a pas testé l’inférence sur images. L’adaptateur PEFT indépendant exige de sélectionner explicitement une base `tencent/Hy4-flash-FP8` compatible.
+Pour Hy4 GGUF, prenez les neuf fragments d’une précision. Pour les images, ajoutez `hy4_trial22_mmproj.gguf` et placez ce projecteur à côté des fragments pour la détection automatique. L’adaptateur PEFT indépendant exige de sélectionner explicitement une base `tencent/Hy4-flash-FP8` compatible.
 
 ```bash
 hf download GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Q4_K_M \
@@ -126,16 +118,16 @@ Les résultats concernent uniquement la configuration indiquée. Ils peuvent var
 
 **Conseil d’utilisation** A3B indique que le modèle de langage active environ 3 milliards de paramètres par token. Prévoyez aussi de la mémoire pour les poids des autres experts, les plongements de n-grammes et le cache de contexte.
 
-Sur Mac avec puce Apple, sélectionnez le dépôt **MLX 4 bits** dans oMLX (environ **30,41 GiB**). Conservez les 69 fragments, l’index et le tokenizer natif. Vérifiez d’abord la prise en charge de Qwen4.
+La version **MLX 4 bits** occupe environ **30,88 GiB**. Conservez les 69 fragments du modèle principal, l’index et les poids Lightning MTP du fichier `model-mtp.safetensors`.
 
 ```bash
 hf download GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit \
   --local-dir ./models/qwen4-mlx-4bit
 ```
 
-Le téléchargeur intégré à oMLX 0.8.6rc2 a récupéré la liste exacte des fichiers MLX 4 bits du dépôt d’origine. Les empreintes et l’index ont été vérifiés, puis oMLX a détecté le modèle. Le seul essai de génération a donné `5` pour `2+3`. Aucun test d’image ni benchmark n’a été réalisé. oMLX bloque par défaut le code personnalisé. Pour Qwen4, nous avons activé `trust_remote_code` uniquement dans un processus isolé. Vérifiez le code avant d’activer cette option et réservez-la aux modèles de confiance.
+Qwen4 MLX utilise par défaut le tokenizer rapide de Hugging Face. Conservez `tokenizer.json` et le modèle de conversation `chat_template.jinja`. Gardez le réglage `trust_remote_code=False`.
 
-Pour les autres moteurs, prévisualisez le téléchargement avec les commandes suivantes. Retirez `--dry-run` uniquement de la commande retenue.
+Les commandes suivantes affichent les fichiers des autres formats. Retirez `--dry-run` uniquement de la commande du format choisi.
 
 Le dépôt Safetensors d’origine contient le FP8 à la racine et les formats INT4, INT8 et NVFP4 dans des dossiers distincts. Le dossier INT4 occupe environ **42,29 GiB**.
 
@@ -282,16 +274,12 @@ hf download GCSA-AiLab/cua-s1-4b-0.2-MLX-4bit \
   --local-dir ./models/cua-s1-mlx-4bit
 ```
 
-Le téléchargeur intégré à oMLX 0.8.6rc2 a récupéré la liste exacte des fichiers MLX 4 bits du dépôt d’origine. Les empreintes et l’index ont été vérifiés, puis oMLX a détecté le modèle. Le seul essai de génération a donné `5` pour `2+3`. Aucun test d’image ni benchmark n’a été réalisé.
-
 Pour les captures d’écran au format GGUF, placez Q4_K_M et le projecteur F16 dans le même dossier, soit **3,18 GiB** au total.
 
 ```bash
 hf download GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q4_K_M \
   --local-dir ./models/cua-s1-gguf
 ```
-
-Le téléchargeur d’oMLX 0.8.6rc2 a récupéré le Q4_K_M et le projecteur F16 par nom de fichier dans le dépôt d’origine. Les empreintes et l’association automatique des fichiers ont été vérifiées. L’inférence exige un moteur compatible. Faute de Splash sur la machine de test, aucune inférence GGUF n’a été effectuée.
 
 <a id="lfm3-vl"></a>
 

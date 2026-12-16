@@ -4,8 +4,6 @@
 
 [← ガイド](README.ja.md)
 
-oMLX でリポジトリ ID 全体を検索し、名前の末尾の形式と精度を確認してください。Cua-S1 は MLX が 3 種類、GGUF が 4 種類あり、精度ごとに専用のリポジトリがあります。元のリポジトリは出典の確認用です。一括ダウンロードすると複数のバージョンが含まれます。
-
 MLX は精度別のリポジトリを、GGUF は精度を一つ選んでください。分割ファイルと対応する画像プロジェクターはまとめて保存します。独立した MTP、アダプター、ネイティブ形式、Hy4 MLX は元のガイドを参照してください。容量は掲載した依存ファイルを含み、任意の独立 MTP を除きます。ダウンロードの確認は推論の動作保証ではありません。
 
 表は元のモデルの仕様です。1B は 10 億パラメータで、活性化数は 1 トークンあたりの値です。実際に扱えるトークン数と入力形式は、ファイル、実行環境、メモリによって異なります。
@@ -29,9 +27,9 @@ MLX は精度別のリポジトリを、GGUF は精度を一つ選んでくだ�
 
 | バージョン | 元のリポジトリ · ファイル数 | 元のリポジトリ · GiB | 専用ダウンロード先 |
 |---|---:|---:|---|
-| 4bit | 93 | 30.414 | [Qwen4-35B-A3B-Uncensored-MLX-4bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit/blob/main/docs/ja.md) |
-| 6bit | 120 | 43.255 | [Qwen4-35B-A3B-Uncensored-MLX-6bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-6bit/blob/main/docs/ja.md) |
-| 8bit | 190 | 56.097 | [Qwen4-35B-A3B-Uncensored-MLX-8bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-8bit/blob/main/docs/ja.md) |
+| 4bit | 89 | 30.885 | [Qwen4-35B-A3B-Uncensored-MLX-4bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit/blob/main/docs/ja.md) |
+| 6bit | 116 | 43.913 | [Qwen4-35B-A3B-Uncensored-MLX-6bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-6bit/blob/main/docs/ja.md) |
+| 8bit | 186 | 56.942 | [Qwen4-35B-A3B-Uncensored-MLX-8bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-8bit/blob/main/docs/ja.md) |
 
 [元のリポジトリ](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX) · [ガイド](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX/blob/main/docs/ja.md)
 

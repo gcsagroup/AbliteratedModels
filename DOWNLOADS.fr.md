@@ -4,8 +4,6 @@
 
 [← Guide](README.fr.md)
 
-Dans oMLX, recherchez l’identifiant complet du dépôt et vérifiez le format et la précision à la fin du nom. Cua-S1 dispose de trois dépôts MLX et de quatre dépôts GGUF. Les dépôts d’origine servent de référence. Leur téléchargement intégral récupère plusieurs versions.
-
 Choisissez un dépôt MLX ou une précision GGUF. Gardez tous les fragments et le projecteur associé ensemble. Consultez le guide d’origine pour les fichiers MTP séparés, les adaptateurs, les formats natifs et Hy4 MLX. Les tailles incluent les dépendances indiquées et excluent les fichiers MTP facultatifs. La vérification du téléchargement ne garantit pas la compatibilité en inférence.
 
 Ces données concernent les modèles d’origine. B désigne un milliard de paramètres. Le nombre de paramètres actifs est indiqué par jeton. La longueur de contexte en jetons et les entrées utilisables dépendent de la variante, du moteur et de la mémoire.
@@ -29,9 +27,9 @@ Ces données concernent les modèles d’origine. B désigne un milliard de para
 
 | Version | Dépôt d’origine · Fichiers | Dépôt d’origine · GiB | Accès directs |
 |---|---:|---:|---|
-| 4bit | 93 | 30.414 | [Qwen4-35B-A3B-Uncensored-MLX-4bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit/blob/main/docs/fr.md) |
-| 6bit | 120 | 43.255 | [Qwen4-35B-A3B-Uncensored-MLX-6bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-6bit/blob/main/docs/fr.md) |
-| 8bit | 190 | 56.097 | [Qwen4-35B-A3B-Uncensored-MLX-8bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-8bit/blob/main/docs/fr.md) |
+| 4bit | 89 | 30.885 | [Qwen4-35B-A3B-Uncensored-MLX-4bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit/blob/main/docs/fr.md) |
+| 6bit | 116 | 43.913 | [Qwen4-35B-A3B-Uncensored-MLX-6bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-6bit/blob/main/docs/fr.md) |
+| 8bit | 186 | 56.942 | [Qwen4-35B-A3B-Uncensored-MLX-8bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-8bit/blob/main/docs/fr.md) |
 
 [Dépôt d’origine](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX) · [Guide](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX/blob/main/docs/fr.md)
 

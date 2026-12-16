@@ -4,8 +4,6 @@
 
 [← 指南](README.zh-CN.md)
 
-在 oMLX 中搜索完整仓库 ID，核对名称末尾的格式和精度。Cua-S1 有 3 个 MLX 独立仓、4 个 GGUF 独立仓。原合集只作来源参考，整仓下载会取回多个版本。
-
 MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹配的视觉投影。独立 MTP、适配器、原生格式和 Hy4 MLX 请按原仓指南下载。容量已计入列出的依赖，不含可选的独立 MTP。下载验证不代表推理兼容。
 
 下表以原版模型为准。B 表示十亿参数，激活量按每个词元计算。上下文以词元为单位，实际可用长度和输入类型取决于下载版本、运行环境和内存。
@@ -29,9 +27,9 @@ MLX 选择一个精度仓，GGUF 选择一个档位，保留全部分卷和匹�
 
 | 版本 | 原仓 · 文件数 | 原仓 · GiB | 独立下载入口 |
 |---|---:|---:|---|
-| 4bit | 93 | 30.414 | [Qwen4-35B-A3B-Uncensored-MLX-4bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit/blob/main/docs/zh-CN.md) |
-| 6bit | 120 | 43.255 | [Qwen4-35B-A3B-Uncensored-MLX-6bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-6bit/blob/main/docs/zh-CN.md) |
-| 8bit | 190 | 56.097 | [Qwen4-35B-A3B-Uncensored-MLX-8bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-8bit/blob/main/docs/zh-CN.md) |
+| 4bit | 89 | 30.885 | [Qwen4-35B-A3B-Uncensored-MLX-4bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit/blob/main/docs/zh-CN.md) |
+| 6bit | 116 | 43.913 | [Qwen4-35B-A3B-Uncensored-MLX-6bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-6bit/blob/main/docs/zh-CN.md) |
+| 8bit | 186 | 56.942 | [Qwen4-35B-A3B-Uncensored-MLX-8bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-8bit/blob/main/docs/zh-CN.md) |
 
 [原仓](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX) · [指南](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX/blob/main/README_zh.md)
 

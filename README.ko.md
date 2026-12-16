@@ -5,8 +5,6 @@
 <!-- gcsa-index -->
 **[버전별 다운로드 · 101](DOWNLOADS.ko.md)**
 
-oMLX에서 전체 저장소 ID로 검색하고 이름 끝의 형식과 정밀도를 확인하세요. Cua-S1은 MLX 3개와 GGUF 4개의 정밀도별 저장소를 제공합니다. 원본 저장소는 출처를 확인할 때 참고하세요. 전체를 받으면 여러 버전이 함께 다운로드됩니다.
-
 ## 모델 목록
 
 원본 모델 기준입니다. 1B는 매개변수 10억 개이며 활성 수는 토큰당 수치입니다. 컨텍스트 단위는 토큰입니다. 실제 길이와 입력 유형은 파일, 실행 환경, 메모리에 따라 달라집니다.
@@ -29,19 +27,13 @@ oMLX에서 전체 저장소 ID로 검색하고 이름 끝의 형식과 정밀도
 
 <a id="pilot-downloads"></a>
 
-## oMLX 선택 예시
-
-[Qwen4 MLX 4-bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit/blob/main/docs/ko.md) · [Cua-S1 MLX 4-bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-4bit/blob/main/docs/ko.md) · [Cua-S1 GGUF Q4_K_M](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q4_K_M/blob/main/docs/ko.md)
-
-GGUF 검색 결과에는 이전 모음 저장소도 포함됩니다. oMLX에서 Q4_K_M을 찾으려면 `gcsa cua q4`, Q4, Q6, Q8을 비교하려면 `gcsa cua gguf-q`, BF16을 찾으려면 `gcsa cua gguf bf16`을 검색하세요.
-
-각 GGUF 전용 저장소에는 한 가지 정밀도의 모델만 있습니다. 모든 분할 파일과 포함된 비전 프로젝터를 한 폴더에 저장하세요. 선택 사항인 별도 MTP 파일은 원본 저장소에서 같은 정밀도로 받으세요.
-
 모델 아키텍처와 선택한 형식을 명시적으로 지원하는 런타임을 사용하세요. 모델 카드의 라이선스를 확인하고 사용 목적에 맞게 출력 품질과 안전장치를 평가하세요. 가중치 변경은 응답 거부 동작에 영향을 줄 수 있습니다. 모델 파일은 Hugging Face에서 다운로드합니다.
 
 ## 디렉터리마다 한 버전 받기
 
-먼저 `--dry-run`으로 확인하세요. 패턴마다 `--include`를 따로 쓰거나 정확한 파일명을 나열하세요. 최상위 버전은 다른 양자화 디렉터리만 제외하고 모델 코드, 토크나이저, 프로세서, 인덱스가 참조하는 분할 파일과 필요한 하위 디렉터리를 보관하세요. Qwen4에는 `tokenizer-compat/`와 `tiktoken.model`이 필요합니다. LFM3의 최상위 BF16 또는 MLX 4비트 버전을 받을 때는 다른 버전의 하위 디렉터리만 제외합니다. 미리 보기에 필요한 파일만 표시되면 `--dry-run`을 빼고 내려받으세요.
+먼저 `--dry-run`으로 확인하세요. 패턴마다 `--include`를 따로 쓰거나 정확한 파일명을 나열하세요. 최상위 버전은 다른 양자화 디렉터리만 제외하고 모델 코드, 토크나이저, 프로세서, 인덱스가 참조하는 분할 파일과 필요한 하위 디렉터리를 보관하세요. Qwen4 기본 Safetensors 버전에는 `tokenizer-compat/`와 `tiktoken.model`이 필요합니다. LFM3의 최상위 BF16 또는 MLX 4비트 버전을 받을 때는 다른 버전의 하위 디렉터리만 제외합니다. 미리 보기에 필요한 파일만 표시되면 `--dry-run`을 빼고 내려받으세요.
+
+각 GGUF 전용 저장소에는 한 가지 정밀도의 모델만 있습니다. 모든 분할 파일과 포함된 비전 프로젝터를 한 폴더에 저장하세요. 선택 사항인 별도 MTP 파일은 원본 저장소에서 같은 정밀도로 받으세요.
 
 Flash-Next GGUF는 정밀도마다 주 파일이 하나이므로 텍스트 생성에는 그 파일만 받으면 됩니다. MTP를 쓰려면 원본 저장소의 해당 정밀도 폴더에서 `mtp-*.gguf`를 추가하세요. MLX의 선택 사항인 `MTP/`는 원본 저장소의 최상위에 있고 인덱스와 분할 파일 14개가 들어 있습니다. Qwen3.8-27B GGUF는 정밀도에 맞는 시각 프로젝터를 사용하고 추측 디코딩 시에만 독립 BF16 MTP를 추가합니다. 네이티브 INT4, INT8, FP8, FP4에서는 인덱스가 참조하는 MTP 가중치가 필요합니다. Inkling 원본에는 별도 `mtp.safetensors`도 포함됩니다.
 
@@ -83,7 +75,7 @@ Flash-Next GGUF는 정밀도마다 주 파일이 하나이므로 텍스트 생�
 
 Hy4 원본 저장소의 최상위 디렉터리에는 FP8/BF16 혼합 가중치가 있습니다. NVFP4는 `NVFP4/` 전체를 받고 인덱스가 참조하는 모든 분할 파일을 보관하세요. MLX는 `4bit/` 또는 `8bit/` 전체를 선택하고 `engram-*.bin` 4개(총 61.47 GiB), `hy4_mlx/`, `dfly.safetensors`, `dfly_head.safetensors`, `vision.safetensors`를 포함하세요. Hy4를 지원하는 런타임이 필요합니다.
 
-Hy4 GGUF는 한 정밀도의 분할 파일 9개를 모두 선택합니다. 이미지에는 `hy4_trial22_mmproj.gguf`도 필요합니다. 자동 연결하려면 프로젝터와 분할 파일을 같은 로컬 디렉터리에 두세요. 이번 검증에는 이미지 추론이 포함되지 않았습니다. 독립 PEFT LoRA에는 호환되는 `tencent/Hy4-flash-FP8` 기반 모델을 명시해야 합니다.
+Hy4 GGUF는 한 정밀도의 분할 파일 9개를 모두 선택합니다. 이미지에는 `hy4_trial22_mmproj.gguf`도 필요합니다. 자동 연결하려면 프로젝터와 분할 파일을 같은 로컬 디렉터리에 두세요. 독립 PEFT LoRA에는 호환되는 `tencent/Hy4-flash-FP8` 기반 모델을 명시해야 합니다.
 
 ```bash
 hf download GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Q4_K_M \
@@ -126,16 +118,16 @@ Qwen4-35B-A3B는 긴 문서 분석, 코딩, 여러 단계의 작업을 위한 �
 
 **사용 시 참고 사항** A3B는 언어 모델이 토큰당 약 30억 개의 매개변수를 활성화한다는 뜻입니다. 메모리를 계산할 때는 나머지 전문가 가중치, n-gram 임베딩, 문맥 캐시도 포함하세요.
 
-Apple Silicon Mac의 oMLX에서는 **MLX 4비트** 전용 저장소를 선택하세요. 약 **30.41 GiB**이며 분할 파일 69개와 인덱스, 기본 토크나이저를 함께 저장해야 합니다. 실행 환경에서 Qwen4를 지원하는지 먼저 확인하세요.
+**MLX 4비트** 버전은 약 **30.88 GiB**입니다. 기본 모델의 분할 파일 69개와 인덱스, Lightning MTP 가중치 파일 `model-mtp.safetensors`를 함께 보관하세요.
 
 ```bash
 hf download GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit \
   --local-dir ./models/qwen4-mlx-4bit
 ```
 
-oMLX 0.8.6rc2 내장 다운로더에서 원본 저장소의 파일 목록을 정확히 지정해 MLX 4비트 버전을 받았습니다. 해시와 인덱스 확인을 통과했고 oMLX가 모델을 인식했습니다. 텍스트 추론에서는 `2+3`만 입력해 `5`를 확인했습니다. 벤치마크와 이미지 테스트는 진행하지 않았습니다. oMLX는 기본적으로 사용자 지정 코드 로드를 차단합니다. Qwen4 테스트에서는 격리된 프로세스에서만 `trust_remote_code`를 켰습니다. 코드를 검토한 뒤 신뢰할 수 있는 모델에만 이 옵션을 사용하세요.
+Qwen4 MLX는 기본적으로 Hugging Face의 빠른 토크나이저를 사용합니다. `tokenizer.json`과 대화 템플릿 `chat_template.jinja`를 함께 보관하고 `trust_remote_code=False` 설정을 유지하세요.
 
-다른 실행 환경에서는 아래 명령으로 다운로드 대상을 미리 확인하세요. 선택한 명령에서만 `--dry-run`을 제거하세요.
+아래 명령으로 다른 형식의 파일 목록을 미리 확인하세요. 선택한 형식의 명령에서만 `--dry-run`을 제거하세요.
 
 기존 Safetensors 저장소의 루트에는 FP8이 있고 INT4, INT8, NVFP4는 각각 별도 폴더에 있습니다. INT4는 약 **42.29 GiB**입니다.
 
@@ -282,16 +274,12 @@ hf download GCSA-AiLab/cua-s1-4b-0.2-MLX-4bit \
   --local-dir ./models/cua-s1-mlx-4bit
 ```
 
-oMLX 0.8.6rc2 내장 다운로더에서 원본 저장소의 파일 목록을 정확히 지정해 MLX 4비트 버전을 받았습니다. 해시와 인덱스 확인을 통과했고 oMLX가 모델을 인식했습니다. 텍스트 추론에서는 `2+3`만 입력해 `5`를 확인했습니다. 벤치마크와 이미지 테스트는 진행하지 않았습니다.
-
 GGUF로 스크린샷을 처리하려면 Q4_K_M과 F16 비전 프로젝터를 같은 폴더에 저장하세요. 두 파일을 합하면 **3.18 GiB**입니다.
 
 ```bash
 hf download GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q4_K_M \
   --local-dir ./models/cua-s1-gguf
 ```
-
-oMLX 0.8.6rc2 내장 다운로더에서 파일명을 지정해 원본 저장소의 Q4_K_M과 F16 비전 프로젝터를 받았습니다. 해시 검증과 스캔 시 자동 연결을 확인했습니다. 추론에는 호환 백엔드가 필요합니다. 테스트 기기에 Splash가 없어 GGUF 추론은 하지 않았습니다.
 
 <a id="lfm3-vl"></a>
 

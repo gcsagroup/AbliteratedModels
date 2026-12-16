@@ -5,8 +5,6 @@
 <!-- gcsa-index -->
 **[按版本下载 · 101](DOWNLOADS.zh-CN.md)**
 
-在 oMLX 中搜索完整仓库 ID，核对名称末尾的格式和精度。Cua-S1 有 3 个 MLX 独立仓、4 个 GGUF 独立仓。原合集只作来源参考，整仓下载会取回多个版本。
-
 ## 模型选择
 
 下表以原版模型为准。B 表示十亿参数，激活量按每个词元计算。上下文以词元为单位，实际可用长度和输入类型取决于下载版本、运行环境和内存。
@@ -29,14 +27,6 @@
 
 <a id="pilot-downloads"></a>
 
-## oMLX 选档示例
-
-[Qwen4 MLX 4-bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit/blob/main/docs/zh-CN.md) · [Cua-S1 MLX 4-bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-4bit/blob/main/docs/zh-CN.md) · [Cua-S1 GGUF Q4_K_M](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q4_K_M/blob/main/docs/zh-CN.md)
-
-GGUF 搜索结果里也有旧合集。在 oMLX 中搜 `gcsa cua q4` 可直达 Q4_K_M，搜 `gcsa cua gguf-q` 可对比 Q4、Q6、Q8 三档，搜 `gcsa cua gguf bf16` 可找到 BF16。
-
-每个 GGUF 独立仓只含一种主模型精度。请将全部分卷和随附的视觉投影放在同一目录。可选的独立 MTP 文件从原仓对应精度目录另取。
-
 ## 下载前准备
 
 示例使用 macOS/Linux 终端。请在本文档仓库之外新建下载目录，并安装 [HF CLI](https://huggingface.co/docs/huggingface_hub/guides/cli)：
@@ -55,7 +45,9 @@ python -m pip install -U huggingface_hub
 
 ## 每个目录只下载一个版本
 
-先加 `--dry-run` 预览。多个筛选规则分别使用 `--include`，或直接列出准确文件名。选仓根版本时只排除其他量化目录，保留模型代码、分词器、处理器、索引引用的分片及所需子目录。Qwen4 须保留 `tokenizer-compat/` 和 `tiktoken.model`。LFM3 的 BF16 或 MLX 4 位根版本只排除其他档位子目录。 预览与所需文件一致后，去掉 `--dry-run` 再执行下载。
+先加 `--dry-run` 预览。多个筛选规则分别使用 `--include`，或直接列出准确文件名。选仓根版本时只排除其他量化目录，保留模型代码、分词器、处理器、索引引用的分片及所需子目录。Qwen4 原生 Safetensors 版须保留 `tokenizer-compat/` 和 `tiktoken.model`。LFM3 的 BF16 或 MLX 4 位根版本只排除其他档位子目录。 预览与所需文件一致后，去掉 `--dry-run` 再执行下载。
+
+每个 GGUF 独立仓只含一种主模型精度。请将全部分卷和随附的视觉投影放在同一目录。可选的独立 MTP 文件从原仓对应精度目录另取。
 
 Flash-Next GGUF 每档只有一个主文件，文本解码下载该文件即可。可选 MTP 取原仓对应精度目录中的 `mtp-*.gguf`。MLX 的可选 `MTP/` 位于原仓根目录，含索引和 14 个分片。Qwen3.8-27B GGUF 的视觉投影必须与档位匹配，独立 BF16 MTP 仅在启用推测解码时另取。原生 INT4、INT8、FP8、FP4 均需保留索引引用的 MTP 权重。Inkling 源权重还需保留单独的 `mtp.safetensors`。
 
@@ -97,7 +89,7 @@ Flash-Next GGUF 每档只有一个主文件，文本解码下载该文件即可�
 
 Hy4 原仓根目录提供 FP8/BF16 混合权重。选 NVFP4 时下载完整 `NVFP4/`，保留索引引用的所有分片。MLX 选择整个 `4bit/` 或 `8bit/`，包括四个 `engram-*.bin`（合计 61.47 GiB）、`hy4_mlx/`、`dfly.safetensors`、`dfly_head.safetensors` 和 `vision.safetensors`，并使用支持 Hy4 的运行时。
 
-Hy4 GGUF 每档九个分卷。处理图像还需 `hy4_trial22_mmproj.gguf`，本地自动配对时把投影与主文件放在同一目录。本轮未测试图像推理。独立 PEFT LoRA 需要显式指定兼容的 `tencent/Hy4-flash-FP8` 基座。
+Hy4 GGUF 每档九个分卷。处理图像还需 `hy4_trial22_mmproj.gguf`，本地自动配对时把投影与主文件放在同一目录。独立 PEFT LoRA 需要显式指定兼容的 `tencent/Hy4-flash-FP8` 基座。
 
 ```bash
 hf download GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Q4_K_M \
@@ -140,16 +132,16 @@ Qwen4-35B-A3B 是面向长文档、编程和多步任务的视觉语言模型。
 
 **使用提示**　A3B 表示语言模型每个词元约激活 30 亿参数。估算内存时还要计入其余专家权重、n-gram 嵌入和上下文缓存。
 
-在 Apple 芯片的 Mac 上使用 oMLX 时，选择独立的 **MLX 4 位**仓库，约 **30.41 GiB**。请保留全部 69 个分片、索引和原生分词器文件，先确认运行端支持 Qwen4。
+**MLX 4 位**版约 **30.88 GiB**。保留全部 69 个主模型分片、索引和 Lightning MTP 权重 `model-mtp.safetensors`。
 
 ```bash
 hf download GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit \
   --local-dir ./models/qwen4-mlx-4bit
 ```
 
-本次用 oMLX 0.8.6rc2 自带下载器按原仓精确文件清单下载了 MLX 4 位版。哈希与索引核验通过，oMLX 能识别模型。仅用 `2+3` 测试文本推理，得到 `5`。未做基准评测或图像测试。 oMLX 默认拒绝加载自定义代码。Qwen4 测试仅在隔离进程中启用 `trust_remote_code`。请先核对代码，只对可信模型开启此选项。
+Qwen4 MLX 默认使用 Hugging Face 快速分词器。请保留 `tokenizer.json` 和对话模板 `chat_template.jinja`，保持 `trust_remote_code=False`。
 
-使用其他运行端时，可先用以下命令预览下载内容。只在选定的命令中去掉 `--dry-run`。
+以下命令用于预览其他格式的下载清单。确认所需文件后，只在选定的命令中去掉 `--dry-run`。
 
 原生 Safetensors 仓的根目录为 FP8，另有独立的 INT4、INT8 和 NVFP4 目录。INT4 目录约 **42.29 GiB**。
 
@@ -296,16 +288,12 @@ hf download GCSA-AiLab/cua-s1-4b-0.2-MLX-4bit \
   --local-dir ./models/cua-s1-mlx-4bit
 ```
 
-本次用 oMLX 0.8.6rc2 自带下载器按原仓精确文件清单下载了 MLX 4 位版。哈希与索引核验通过，oMLX 能识别模型。仅用 `2+3` 测试文本推理，得到 `5`。未做基准评测或图像测试。
-
 用 GGUF 读取截图时，选择 Q4_K_M 和配套的 F16 视觉投影，共 **3.18 GiB**。两个文件放在同一目录。
 
 ```bash
 hf download GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q4_K_M \
   --local-dir ./models/cua-s1-gguf
 ```
-
-本次用 oMLX 0.8.6rc2 自带下载器按文件名从原仓下载 Q4_K_M 和 F16 视觉投影。哈希校验和扫描配对均通过。推理需要兼容的运行后端。测试机未安装 Splash，未运行 GGUF 推理。
 
 <a id="lfm3-vl"></a>
 
@@ -895,8 +883,6 @@ curl --fail-with-body http://127.0.0.1:8000/v1/chat/completions \
 | LFM3-1.7B / LFM3-VL-2B | LFM Open License v1.0 |
 
 目录中的 HF 链接是模型介绍、格式详情和使用前提的来源。使用前请阅读各模型卡及 [Flash-Next 基础模型许可证](https://huggingface.co/Qwen/Qwen3.8-Flash-Next/blob/main/LICENSE)；本文档不改变任何权重的授权条款。请选择明确支持该架构和格式的运行时，查看对应模型卡的许可证，并按实际任务验证输出质量与安全保护。权重改动可能影响拒答行为。模型文件从 Hugging Face 下载。
-
-本文验证的是下载文件选择。两项文本生成测试使用原仓 MLX 4 位权重，本轮未做视觉、性能或 GGUF 推理评测。
 
 <a id="hy4-lora"></a>
 
