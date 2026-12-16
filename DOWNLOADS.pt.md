@@ -4,6 +4,8 @@
 
 [← Guia](README.pt.md)
 
+No oMLX, pesquise o identificador completo do repositório e confirme o formato e a precisão no fim do nome. O Cua-S1 tem três repositórios MLX e quatro GGUF. Use as coleções originais como referência. A transferência integral inclui várias versões.
+
 Escolha um repositório MLX ou uma precisão GGUF. Mantenha todos os fragmentos e o projetor correspondente juntos. Consulte o guia original para MTP separado, adaptadores, formatos nativos e Hy4 MLX. Os tamanhos incluem as dependências indicadas e excluem o MTP separado opcional. A verificação do download não garante a compatibilidade de inferência.
 
 ## Qwen4-35B-A3B-Uncensored
@@ -19,23 +21,23 @@ Escolha um repositório MLX ou uma precisão GGUF. Mantenha todos os fragmentos 
 
 ## Qwen4-35B-A3B-Uncensored-MLX
 
-[Repositório original](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX) · [Guia](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX/blob/main/docs/pt.md)
-
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
 | 4bit | 93 | 30.414 | [Qwen4-35B-A3B-Uncensored-MLX-4bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit/blob/main/docs/pt.md) |
 | 6bit | 120 | 43.255 | [Qwen4-35B-A3B-Uncensored-MLX-6bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-6bit/blob/main/docs/pt.md) |
 | 8bit | 190 | 56.097 | [Qwen4-35B-A3B-Uncensored-MLX-8bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-8bit/blob/main/docs/pt.md) |
 
-## Qwen4-35B-A3B-Uncensored-GGUF
+[Repositório original](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX) · [Guia](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX/blob/main/docs/pt.md)
 
-[Repositório original](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF) · [Guia](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF/blob/main/docs/pt.md)
+## Qwen4-35B-A3B-Uncensored-GGUF
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
-| Q4_K_M | 22 | 32.644 | [Qwen4-35B-A3B-Uncensored-GGUF-oMLX](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-oMLX/blob/main/docs/pt.md) |
-| Q6_K | 22 | 39.089 | [Qwen4-35B-A3B-Uncensored-GGUF-oMLX](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-oMLX/blob/main/docs/pt.md) |
-| Q8_0 | 22 | 46.355 | [Qwen4-35B-A3B-Uncensored-GGUF-oMLX](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-oMLX/blob/main/docs/pt.md) |
+| Q4_K_M | 22 | 32.644 | [Qwen4-35B-A3B-Uncensored-GGUF-Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q4_K_M/blob/main/docs/pt.md) |
+| Q6_K | 22 | 39.089 | [Qwen4-35B-A3B-Uncensored-GGUF-Q6_K](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q6_K/blob/main/docs/pt.md) |
+| Q8_0 | 22 | 46.355 | [Qwen4-35B-A3B-Uncensored-GGUF-Q8_0](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q8_0/blob/main/docs/pt.md) |
+
+[Repositório original](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF) · [Guia](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF/blob/main/docs/pt.md)
 
 ## Hy4-Flash-Uncensored-MLX
 
@@ -48,12 +50,12 @@ Escolha um repositório MLX ou uma precisão GGUF. Mantenha todos os fragmentos 
 
 ## Hy4-Flash-Uncensored-GGUF
 
-[Repositório original](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF) · [Guia](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF/blob/main/docs/pt.md)
-
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
-| Q4_K_M | 10 | 151.336 | [Hy4-Flash-Uncensored-GGUF-oMLX](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-oMLX/blob/main/docs/pt.md) |
-| Q8_0 | 10 | 217.803 | [Hy4-Flash-Uncensored-GGUF-oMLX](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-oMLX/blob/main/docs/pt.md) |
+| Q4_K_M | 10 | 151.336 | [Hy4-Flash-Uncensored-GGUF-Q4_K_M](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Q4_K_M/blob/main/docs/pt.md) |
+| Q8_0 | 10 | 217.803 | [Hy4-Flash-Uncensored-GGUF-Q8_0](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Q8_0/blob/main/docs/pt.md) |
+
+[Repositório original](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF) · [Guia](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF/blob/main/docs/pt.md)
 
 ## Hy4-Flash-Uncensored
 
@@ -74,23 +76,23 @@ Escolha um repositório MLX ou uma precisão GGUF. Mantenha todos os fragmentos 
 
 ## Inkling-2-Mini-Uncensored-MLX
 
-[Repositório original](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX) · [Guia](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX/blob/main/docs/pt.md)
-
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
 | 4bit | 13 | 16.105 | [Inkling-2-Mini-Uncensored-MLX-4bit](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-4bit/blob/main/docs/pt.md) |
 | 6bit | 13 | 16.471 | [Inkling-2-Mini-Uncensored-MLX-6bit](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-6bit/blob/main/docs/pt.md) |
 | fp8-mxfp8 | 13 | 16.791 | [Inkling-2-Mini-Uncensored-MLX-fp8-mxfp8](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-fp8-mxfp8/blob/main/docs/pt.md) |
 
-## Inkling-2-Mini-Uncensored-GGUF
+[Repositório original](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX) · [Guia](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX/blob/main/docs/pt.md)
 
-[Repositório original](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF) · [Guia](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF/blob/main/docs/pt.md)
+## Inkling-2-Mini-Uncensored-GGUF
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
-| Q4_K_M | 2 | 16.875 | [Guia](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF/blob/main/docs/pt.md) |
-| Q6_K | 2 | 22.474 | [Guia](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF/blob/main/docs/pt.md) |
-| Q8_0 | 2 | 26.507 | [Guia](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF/blob/main/docs/pt.md) |
+| Q4_K_M | 2 | 16.875 | [Inkling-2-Mini-Uncensored-GGUF-Q4_K_M](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q4_K_M/blob/main/docs/pt.md) |
+| Q6_K | 2 | 22.474 | [Inkling-2-Mini-Uncensored-GGUF-Q6_K](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q6_K/blob/main/docs/pt.md) |
+| Q8_0 | 2 | 26.507 | [Inkling-2-Mini-Uncensored-GGUF-Q8_0](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q8_0/blob/main/docs/pt.md) |
+
+[Repositório original](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF) · [Guia](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF/blob/main/docs/pt.md)
 
 ## Inkling-2-Mini-Uncensored
 
@@ -100,20 +102,20 @@ Escolha um repositório MLX ou uma precisão GGUF. Mantenha todos os fragmentos 
 |---|---:|---:|---|
 | NVFP4 | 23 | 18.802 | [Guia](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/docs/pt.md) |
 
-## cua-s1-4b-0.2-GGUF-MLX
-
-[Repositório original](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX) · [Guia](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX/blob/main/docs/pt.md)
+## Cua-S1 4B 0.2
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
-| HF/merged-bf16 | 17 | 8.483 | [Guia](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX/blob/main/docs/pt.md) |
+| Transformers BF16 | 17 | 8.483 | [HF/merged-bf16](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX/tree/main/HF/merged-bf16) |
 | MLX/4bit | 12 | 2.851 | [cua-s1-4b-0.2-MLX-4bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-4bit/blob/main/docs/pt.md) |
 | MLX/6bit | 12 | 3.830 | [cua-s1-4b-0.2-MLX-6bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-6bit/blob/main/docs/pt.md) |
 | MLX/8bit | 12 | 4.809 | [cua-s1-4b-0.2-MLX-8bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-8bit/blob/main/docs/pt.md) |
-| BF16 | 2 | 8.472 | [cua-s1-4b-0.2-GGUF](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF/blob/main/docs/pt.md) |
-| Q4_K_M | 2 | 3.179 | [cua-s1-4b-0.2-GGUF](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF/blob/main/docs/pt.md) |
-| Q6_K | 2 | 3.852 | [cua-s1-4b-0.2-GGUF](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF/blob/main/docs/pt.md) |
-| Q8_0 | 2 | 4.801 | [cua-s1-4b-0.2-GGUF](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF/blob/main/docs/pt.md) |
+| GGUF BF16 | 2 | 8.472 | [cua-s1-4b-0.2-GGUF-BF16](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-BF16/blob/main/docs/pt.md) |
+| GGUF Q4_K_M | 2 | 3.179 | [cua-s1-4b-0.2-GGUF-Q4_K_M](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q4_K_M/blob/main/docs/pt.md) |
+| GGUF Q6_K | 2 | 3.852 | [cua-s1-4b-0.2-GGUF-Q6_K](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q6_K/blob/main/docs/pt.md) |
+| GGUF Q8_0 | 2 | 4.801 | [cua-s1-4b-0.2-GGUF-Q8_0](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q8_0/blob/main/docs/pt.md) |
+
+[Repositório original](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX) · [Guia](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX/blob/main/docs/pt.md)
 
 ## Qwen3.8-27B-CyberSecurity-LoRA
 
@@ -125,14 +127,14 @@ Escolha um repositório MLX ou uma precisão GGUF. Mantenha todos os fragmentos 
 
 ## LFM3-1.7B-Uncensored-MLX
 
-[Repositório original](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX) · [Guia](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX/blob/main/docs/pt.md)
-
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
 | 6bit | 8 | 1.325 | [LFM3-1.7B-Uncensored-MLX-6bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-6bit/blob/main/docs/pt.md) |
 | 8bit | 8 | 1.728 | [LFM3-1.7B-Uncensored-MLX-8bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-8bit/blob/main/docs/pt.md) |
 | BF16 | 8 | 3.237 | [LFM3-1.7B-Uncensored-MLX-BF16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-BF16/blob/main/docs/pt.md) |
 | 4bit | 19 | 0.923 | [LFM3-1.7B-Uncensored-MLX-4bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-4bit/blob/main/docs/pt.md) |
+
+[Repositório original](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX) · [Guia](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX/blob/main/docs/pt.md)
 
 ## LFM3-1.7B-Uncensored
 
@@ -148,29 +150,27 @@ Escolha um repositório MLX ou uma precisão GGUF. Mantenha todos os fragmentos 
 
 ## LFM3-1.7B-Uncensored-GGUF
 
-[Repositório original](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF) · [Guia](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF/blob/main/docs/pt.md)
-
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
-| BF16 | 1 | 3.229 | [Guia](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF/blob/main/docs/pt.md) |
-| F16 | 1 | 3.229 | [Guia](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF/blob/main/docs/pt.md) |
-| Q4_K_M | 1 | 1.024 | [Guia](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF/blob/main/docs/pt.md) |
-| Q6_K | 1 | 1.330 | [Guia](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF/blob/main/docs/pt.md) |
-| Q8_0 | 1 | 1.719 | [Guia](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF/blob/main/docs/pt.md) |
+| BF16 | 1 | 3.229 | [LFM3-1.7B-Uncensored-GGUF-BF16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-BF16/blob/main/docs/pt.md) |
+| F16 | 1 | 3.229 | [LFM3-1.7B-Uncensored-GGUF-F16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-F16/blob/main/docs/pt.md) |
+| Q4_K_M | 1 | 1.024 | [LFM3-1.7B-Uncensored-GGUF-Q4_K_M](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q4_K_M/blob/main/docs/pt.md) |
+| Q6_K | 1 | 1.330 | [LFM3-1.7B-Uncensored-GGUF-Q6_K](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q6_K/blob/main/docs/pt.md) |
+| Q8_0 | 1 | 1.719 | [LFM3-1.7B-Uncensored-GGUF-Q8_0](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q8_0/blob/main/docs/pt.md) |
+
+[Repositório original](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF) · [Guia](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF/blob/main/docs/pt.md)
 
 ## GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF
 
-[Repositório original](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF) · [Guia](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF/blob/main/docs/pt.md)
-
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
-| Q4 | 1 | 127.659 | [GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-oMLX](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-oMLX/blob/main/docs/pt.md) |
-| Q6 | 1 | 218.759 | [GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-oMLX](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-oMLX/blob/main/docs/pt.md) |
-| Q8_0 | 1 | 310.318 | [GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-oMLX](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-oMLX/blob/main/docs/pt.md) |
+| Q4 | 1 | 127.659 | [GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q4](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q4/blob/main/docs/pt.md) |
+| Q6 | 1 | 218.759 | [GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q6](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q6/blob/main/docs/pt.md) |
+| Q8_0 | 1 | 310.318 | [GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q8_0](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q8_0/blob/main/docs/pt.md) |
+
+[Repositório original](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF) · [Guia](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF/blob/main/docs/pt.md)
 
 ## LFM3-VL-2B-Uncensored-MLX
-
-[Repositório original](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX) · [Guia](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX/blob/main/docs/pt.md)
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
@@ -178,6 +178,8 @@ Escolha um repositório MLX ou uma precisão GGUF. Mantenha todos os fragmentos 
 | 8bit | 8 | 2.081 | [LFM3-VL-2B-Uncensored-MLX-8bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-8bit/blob/main/docs/pt.md) |
 | BF16 | 8 | 3.590 | [LFM3-VL-2B-Uncensored-MLX-BF16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-BF16/blob/main/docs/pt.md) |
 | 4bit | 19 | 1.276 | [LFM3-VL-2B-Uncensored-MLX-4bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-4bit/blob/main/docs/pt.md) |
+
+[Repositório original](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX) · [Guia](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX/blob/main/docs/pt.md)
 
 ## LFM3-VL-2B-Uncensored
 
@@ -193,25 +195,25 @@ Escolha um repositório MLX ou uma precisão GGUF. Mantenha todos os fragmentos 
 
 ## LFM3-VL-2B-Uncensored-GGUF
 
-[Repositório original](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF) · [Guia](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF/blob/main/docs/pt.md)
-
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
-| BF16 | 2 | 3.582 | [Guia](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF/blob/main/docs/pt.md) |
-| F16 | 2 | 3.582 | [Guia](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF/blob/main/docs/pt.md) |
-| Q4_K_M | 2 | 1.377 | [Guia](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF/blob/main/docs/pt.md) |
-| Q6_K | 2 | 1.683 | [Guia](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF/blob/main/docs/pt.md) |
-| Q8_0 | 2 | 2.072 | [Guia](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF/blob/main/docs/pt.md) |
+| BF16 | 2 | 3.582 | [LFM3-VL-2B-Uncensored-GGUF-BF16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-BF16/blob/main/docs/pt.md) |
+| F16 | 2 | 3.582 | [LFM3-VL-2B-Uncensored-GGUF-F16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-F16/blob/main/docs/pt.md) |
+| Q4_K_M | 2 | 1.377 | [LFM3-VL-2B-Uncensored-GGUF-Q4_K_M](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q4_K_M/blob/main/docs/pt.md) |
+| Q6_K | 2 | 1.683 | [LFM3-VL-2B-Uncensored-GGUF-Q6_K](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q6_K/blob/main/docs/pt.md) |
+| Q8_0 | 2 | 2.072 | [LFM3-VL-2B-Uncensored-GGUF-Q8_0](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q8_0/blob/main/docs/pt.md) |
+
+[Repositório original](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF) · [Guia](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF/blob/main/docs/pt.md)
 
 ## Spark-X2.5-4B-Abliterixed-MLX
-
-[Repositório original](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX) · [Guia](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX/blob/main/docs/pt.md)
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
 | 4bit | 16 | 2.613 | [Spark-X2.5-4B-Abliterixed-MLX-4bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-4bit/blob/main/docs/pt.md) |
 | 6bit | 16 | 3.493 | [Spark-X2.5-4B-Abliterixed-MLX-6bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-6bit/blob/main/docs/pt.md) |
 | 8bit | 16 | 4.372 | [Spark-X2.5-4B-Abliterixed-MLX-8bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-8bit/blob/main/docs/pt.md) |
+
+[Repositório original](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX) · [Guia](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX/blob/main/docs/pt.md)
 
 ## Spark-X2.5-4B-Abliterixed
 
@@ -225,27 +227,25 @@ Escolha um repositório MLX ou uma precisão GGUF. Mantenha todos os fragmentos 
 
 ## Qwen3.8-Flash-Next-FP8-Abliterated-MLX
 
-[Repositório original](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX) · [Guia](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX/blob/main/docs/pt.md)
-
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
 | 4bit | 286 | 162.139 | [Qwen3.8-Flash-Next-FP8-Abliterated-MLX-4bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-4bit/blob/main/docs/pt.md) |
 | 6bit | 285 | 191.401 | [Qwen3.8-Flash-Next-FP8-Abliterated-MLX-6bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-6bit/blob/main/docs/pt.md) |
 | 8bit | 286 | 220.662 | [Qwen3.8-Flash-Next-FP8-Abliterated-MLX-8bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-8bit/blob/main/docs/pt.md) |
 
-## Qwen3.8-Flash-Next-FP8-Abliterated-GGUF
+[Repositório original](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX) · [Guia](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX/blob/main/docs/pt.md)
 
-[Repositório original](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF) · [Guia](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF/blob/main/docs/pt.md)
+## Qwen3.8-Flash-Next-FP8-Abliterated-GGUF
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
-| Q4_K_M | 1 | 110.946 | [Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-oMLX](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-oMLX/blob/main/docs/pt.md) |
-| Q6_K | 1 | 156.105 | [Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-oMLX](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-oMLX/blob/main/docs/pt.md) |
-| Q8_0 | 1 | 175.281 | [Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-oMLX](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-oMLX/blob/main/docs/pt.md) |
+| Q4_K_M | 1 | 110.946 | [Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q4_K_M/blob/main/docs/pt.md) |
+| Q6_K | 1 | 156.105 | [Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q6_K](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q6_K/blob/main/docs/pt.md) |
+| Q8_0 | 1 | 175.281 | [Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q8_0](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q8_0/blob/main/docs/pt.md) |
+
+[Repositório original](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF) · [Guia](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF/blob/main/docs/pt.md)
 
 ## Qwen3.8-27B-Abliterated-MTP-MLX
-
-[Repositório original](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX) · [Guia](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX/blob/main/docs/pt.md)
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
@@ -253,9 +253,9 @@ Escolha um repositório MLX ou uma precisão GGUF. Mantenha todos os fragmentos 
 | 6bit | 16 | 21.554 | [Qwen3.8-27B-Abliterated-MTP-MLX-6bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-6bit/blob/main/docs/pt.md) |
 | 8bit | 17 | 27.914 | [Qwen3.8-27B-Abliterated-MTP-MLX-8bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-8bit/blob/main/docs/pt.md) |
 
-## Qwen3.8-27B-Abliterated-MTP-GGUF
+[Repositório original](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX) · [Guia](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX/blob/main/docs/pt.md)
 
-[Repositório original](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF) · [Guia](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF/blob/main/docs/pt.md)
+## Qwen3.8-27B-Abliterated-MTP-GGUF
 
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
@@ -263,6 +263,8 @@ Escolha um repositório MLX ou uma precisão GGUF. Mantenha todos os fragmentos 
 | Q4_K_S | 2 | 14.985 | [Qwen3.8-27B-Abliterated-MTP-GGUF-Q4_K_S](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q4_K_S/blob/main/docs/pt.md) |
 | Q6_K | 2 | 21.142 | [Qwen3.8-27B-Abliterated-MTP-GGUF-Q6_K](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q6_K/blob/main/docs/pt.md) |
 | Q8_0 | 2 | 27.218 | [Qwen3.8-27B-Abliterated-MTP-GGUF-Q8_0](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q8_0/blob/main/docs/pt.md) |
+
+[Repositório original](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF) · [Guia](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF/blob/main/docs/pt.md)
 
 ## Qwen3.8-27B-Abliterated-MTP
 
@@ -278,12 +280,12 @@ Escolha um repositório MLX ou uma precisão GGUF. Mantenha todos os fragmentos 
 
 ## GLM-5.3-Flash-Uncensored-MLX
 
-[Repositório original](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX) · [Guia](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX/blob/main/docs/pt.md)
-
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
 | 4bit | 77 | 160.848 | [GLM-5.3-Flash-Uncensored-MLX-4bit](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-4bit/blob/main/docs/pt.md) |
 | 8bit | 77 | 309.855 | [GLM-5.3-Flash-Uncensored-MLX-8bit](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-8bit/blob/main/docs/pt.md) |
+
+[Repositório original](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX) · [Guia](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX/blob/main/docs/pt.md)
 
 ## GLM-5.3-Flash-Uncensored
 
@@ -323,10 +325,10 @@ Escolha um repositório MLX ou uma precisão GGUF. Mantenha todos os fragmentos 
 
 ## Spark-X2.5-4B-Abliterixed-GGUF
 
-[Repositório original](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF) · [Guia](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF/blob/main/docs/pt.md)
-
 | Versão | Repositório original · Arquivos | Repositório original · GiB | Downloads diretos |
 |---|---:|---:|---|
-| Q4_K_M | 1 | 2.422 | [Spark-X2.5-4B-Abliterixed-GGUF-oMLX](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-oMLX/blob/main/docs/pt.md) |
-| Q6_K | 1 | 3.147 | [Spark-X2.5-4B-Abliterixed-GGUF-oMLX](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-oMLX/blob/main/docs/pt.md) |
-| Q8_0 | 1 | 4.075 | [Spark-X2.5-4B-Abliterixed-GGUF-oMLX](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-oMLX/blob/main/docs/pt.md) |
+| Q4_K_M | 1 | 2.422 | [Spark-X2.5-4B-Abliterixed-GGUF-Q4_K_M](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q4_K_M/blob/main/docs/pt.md) |
+| Q6_K | 1 | 3.147 | [Spark-X2.5-4B-Abliterixed-GGUF-Q6_K](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q6_K/blob/main/docs/pt.md) |
+| Q8_0 | 1 | 4.075 | [Spark-X2.5-4B-Abliterixed-GGUF-Q8_0](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q8_0/blob/main/docs/pt.md) |
+
+[Repositório original](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF) · [Guia](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF/blob/main/docs/pt.md)

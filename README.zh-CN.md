@@ -5,32 +5,34 @@
 <!-- gcsa-index -->
 **[按版本下载 · 101](DOWNLOADS.zh-CN.md)**
 
-主目录收录 32 个公开原仓。下方另列本轮验证的三个独立下载入口。
+在 oMLX 中搜索完整仓库 ID，核对名称末尾的格式和精度。Cua-S1 有 3 个 MLX 独立仓、4 个 GGUF 独立仓。原合集只作来源参考，整仓下载会取回多个版本。
 
 ## 模型选择
 
-| 模型 | 简介 | Hugging Face 使用说明 |
+| 模型 | 简介 | 精度与格式 |
 | --- | --- | --- |
-| [Qwen4-35B-A3B](#qwen4) | 基于 Qwen4-35B-A3B-FP8 的合并模型 | [Safetensors](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/blob/main/README.md) · [GGUF](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF/blob/main/README_zh.md) · [MLX](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX/blob/main/README_zh.md) |
-| [Hy4 Flash](#hy4) | 由腾讯 Hy4 Flash 合并导出的模型 | [Safetensors](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored/blob/main/README.md) · [GGUF](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF/blob/main/README_zh.md) · [MLX](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX/blob/main/README_zh.md) · [PEFT LoRA](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/README.md) |
-| [Inkling 2 Mini](#inkling) | 稀疏混合专家模型，支持文本和图像输入 | [Safetensors](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/README.zh-CN.md) · [GGUF](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF/blob/main/README.zh-CN.md) · [MLX](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX/blob/main/README.zh-CN.md) |
-| [LFM3-1.7B](#lfm3-text) | 1.7B 文本生成模型 | [BF16 / FP8 / Int8 / Int4 / NVFP4](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/README_zh-CN.md) · [GGUF](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF/blob/main/README_zh-CN.md) · [MLX](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX/blob/main/README_zh-CN.md) |
-| [Cua-S1 4B 0.2](#cua-s1) | 已合并 Cua-S1 多模态适配器的 Qwen3.5-4B | [BF16 / GGUF / MLX](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX/blob/main/docs/zh-CN.md) |
-| [LFM3-VL-2B](#lfm3-vl) | 支持图像和文本输入 | [BF16 / FP8 / Int8 / Int4 / NVFP4](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/README_zh-CN.md) · [GGUF](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF/blob/main/README_zh-CN.md) · [MLX](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX/blob/main/README_zh-CN.md) |
-| [Qwen3.8-27B](#qwen27) | 27B 视觉语言模型，可选 MTP | [Safetensors](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/zh-CN.md) · [GGUF](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF/blob/main/docs/zh-CN.md) · [MLX](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX/blob/main/docs/zh-CN.md) |
+| [Qwen4-35B-A3B](#qwen4) | 基于 Qwen4-35B-A3B-FP8 的合并模型 | [Safetensors](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/blob/main/README.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q4_K_M/blob/main/docs/zh-CN.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q6_K/blob/main/docs/zh-CN.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q8_0/blob/main/docs/zh-CN.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit/blob/main/docs/zh-CN.md) · [6bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-6bit/blob/main/docs/zh-CN.md) · [8bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-8bit/blob/main/docs/zh-CN.md) |
+| [Hy4 Flash](#hy4) | 由腾讯 Hy4 Flash 合并导出的模型 | [Safetensors](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored/blob/main/README.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Q4_K_M/blob/main/docs/zh-CN.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Q8_0/blob/main/docs/zh-CN.md)<br>[MLX](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX/blob/main/README_zh.md)<br>[PEFT LoRA](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/README.md) |
+| [Inkling 2 Mini](#inkling) | 稀疏混合专家模型，支持文本和图像输入 | [Safetensors](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/README.zh-CN.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q4_K_M/blob/main/docs/zh-CN.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q6_K/blob/main/docs/zh-CN.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q8_0/blob/main/docs/zh-CN.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-4bit/blob/main/docs/zh-CN.md) · [6bit](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-6bit/blob/main/docs/zh-CN.md) · [fp8-mxfp8](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-fp8-mxfp8/blob/main/docs/zh-CN.md) |
+| [LFM3-1.7B](#lfm3-text) | 1.7B 文本生成模型 | [BF16 / FP8 / Int8 / Int4 / NVFP4](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/README_zh-CN.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q4_K_M/blob/main/docs/zh-CN.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q6_K/blob/main/docs/zh-CN.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q8_0/blob/main/docs/zh-CN.md) · [F16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-F16/blob/main/docs/zh-CN.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-BF16/blob/main/docs/zh-CN.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-4bit/blob/main/docs/zh-CN.md) · [6bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-6bit/blob/main/docs/zh-CN.md) · [8bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-8bit/blob/main/docs/zh-CN.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-BF16/blob/main/docs/zh-CN.md) |
+| [Cua-S1 4B 0.2](#cua-s1) | 已合并 Cua-S1 多模态适配器的 Qwen3.5-4B | **MLX** [4bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-4bit/blob/main/docs/zh-CN.md) · [6bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-6bit/blob/main/docs/zh-CN.md) · [8bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-8bit/blob/main/docs/zh-CN.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q4_K_M/blob/main/docs/zh-CN.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q6_K/blob/main/docs/zh-CN.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q8_0/blob/main/docs/zh-CN.md) · [BF16](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-BF16/blob/main/docs/zh-CN.md)<br>[Transformers BF16](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX/tree/main/HF/merged-bf16) |
+| [LFM3-VL-2B](#lfm3-vl) | 支持图像和文本输入 | [BF16 / FP8 / Int8 / Int4 / NVFP4](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/README_zh-CN.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q4_K_M/blob/main/docs/zh-CN.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q6_K/blob/main/docs/zh-CN.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q8_0/blob/main/docs/zh-CN.md) · [F16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-F16/blob/main/docs/zh-CN.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-BF16/blob/main/docs/zh-CN.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-4bit/blob/main/docs/zh-CN.md) · [6bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-6bit/blob/main/docs/zh-CN.md) · [8bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-8bit/blob/main/docs/zh-CN.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-BF16/blob/main/docs/zh-CN.md) |
+| [Qwen3.8-27B](#qwen27) | 27B 视觉语言模型，可选 MTP | [Safetensors](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/zh-CN.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q4_K_M/blob/main/docs/zh-CN.md) · [Q4_K_S](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q4_K_S/blob/main/docs/zh-CN.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q6_K/blob/main/docs/zh-CN.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q8_0/blob/main/docs/zh-CN.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-4bit/blob/main/docs/zh-CN.md) · [6bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-6bit/blob/main/docs/zh-CN.md) · [8bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-8bit/blob/main/docs/zh-CN.md) |
 | Qwen3.8-27B CyberSecurity LoRA | 适用于兼容 Qwen3.8-27B 基座的 PEFT 适配器 | [PEFT LoRA](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.zh-CN.md) |
-| [Qwen3.8-Flash-Next](#flash) | 基于 FP8 多模态 MoE 的实验版本 | [GGUF](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF/blob/main/docs/zh-CN.md) · [MLX](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX/blob/main/docs/zh-CN.md) |
-| [GLM-5.3-Flash Uncensored](#glm-full) | 已合并 LoRA v2 的完整模型 | [FP8 / NVFP4](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored/blob/main/docs/zh-CN.md) · [GGUF](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF/blob/main/docs/zh-CN.md) · [MLX](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX/blob/main/docs/zh-CN.md) |
-| [GLM-5.3-Flash LoRA](#glm) | 秩 1 独立适配器，需兼容基础模型 | [PEFT](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/zh-CN.md) · [GGUF](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF/blob/main/docs/zh-CN.md) · [MLX](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX/blob/main/docs/zh-CN.md) |
-| [Spark-X2.5-4B](#spark) | 使用自定义架构的 4B 文本生成模型 | [Safetensors](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/zh-CN.md) · [GGUF](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF/blob/main/docs/zh-CN.md) · [MLX](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX/blob/main/docs/zh-CN.md) |
+| [Qwen3.8-Flash-Next](#flash) | 基于 FP8 多模态 MoE 的实验版本 | **GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q4_K_M/blob/main/docs/zh-CN.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q6_K/blob/main/docs/zh-CN.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q8_0/blob/main/docs/zh-CN.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-4bit/blob/main/docs/zh-CN.md) · [6bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-6bit/blob/main/docs/zh-CN.md) · [8bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-8bit/blob/main/docs/zh-CN.md) |
+| [GLM-5.3-Flash Uncensored](#glm-full) | 已合并 LoRA v2 的完整模型 | [FP8 / NVFP4](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored/blob/main/docs/zh-CN.md)<br>**GGUF** [Q4](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q4/blob/main/docs/zh-CN.md) · [Q6](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q6/blob/main/docs/zh-CN.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q8_0/blob/main/docs/zh-CN.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-4bit/blob/main/docs/zh-CN.md) · [8bit](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-8bit/blob/main/docs/zh-CN.md) |
+| [GLM-5.3-Flash LoRA](#glm) | 秩 1 独立适配器，需兼容基础模型 | [PEFT](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/zh-CN.md)<br>[GGUF](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF/blob/main/docs/zh-CN.md)<br>[MLX](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX/blob/main/docs/zh-CN.md) |
+| [Spark-X2.5-4B](#spark) | 使用自定义架构的 4B 文本生成模型 | [Safetensors](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/zh-CN.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q4_K_M/blob/main/docs/zh-CN.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q6_K/blob/main/docs/zh-CN.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q8_0/blob/main/docs/zh-CN.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-4bit/blob/main/docs/zh-CN.md) · [6bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-6bit/blob/main/docs/zh-CN.md) · [8bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-8bit/blob/main/docs/zh-CN.md) |
 
 <a id="pilot-downloads"></a>
 
-## 独立下载试点
+## oMLX 选档示例
 
-[Qwen4 MLX 4-bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit/blob/main/docs/zh-CN.md) · [Cua-S1 MLX 4-bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-4bit/blob/main/docs/zh-CN.md) · [Cua-S1 GGUF](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF/blob/main/docs/zh-CN.md)
+[Qwen4 MLX 4-bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit/blob/main/docs/zh-CN.md) · [Cua-S1 MLX 4-bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-4bit/blob/main/docs/zh-CN.md) · [Cua-S1 GGUF Q4_K_M](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q4_K_M/blob/main/docs/zh-CN.md)
 
-oMLX 0.8.6rc2 已核验三个试点入口的文件并识别模型。Qwen4 复用了 68 个已核验分片，另取剩余一个分片及配套文件。Cua-S1 的两次下载均从空目录开始。使用 Cua-S1 GGUF 时，选择一个主文件和共享的 F16 视觉投影。
+GGUF 搜索结果里也有旧合集。在 oMLX 中搜 `gcsa cua q4` 可直达 Q4_K_M，搜 `gcsa cua gguf-q` 可对比 Q4、Q6、Q8 三档，搜 `gcsa cua gguf bf16` 可找到 BF16。
+
+每个 GGUF 独立仓只含一种主模型精度。请将全部分卷和随附的视觉投影放在同一目录。可选的独立 MTP 文件从原仓对应精度目录另取。
 
 ## 下载前准备
 
@@ -52,7 +54,7 @@ python -m pip install -U huggingface_hub
 
 先加 `--dry-run` 预览。多个筛选规则分别使用 `--include`，或直接列出准确文件名。选仓根版本时只排除其他量化目录，保留模型代码、分词器、处理器、索引引用的分片及所需子目录。Qwen4 须保留 `tokenizer-compat/` 和 `tiktoken.model`。LFM3 的 BF16 或 MLX 4 位根版本只排除其他档位子目录。 预览与所需文件一致后，去掉 `--dry-run` 再执行下载。
 
-Flash-Next GGUF 每档只有一个主文件，文本解码下载该文件即可。可选 MTP 取同目录配套的 `mtp-*.gguf`。MLX 的可选 `MTP/` 位于仓根，含索引和 14 个分片。Qwen3.8-27B GGUF 的视觉投影必须与档位匹配，独立 BF16 MTP 仅在启用推测解码时另取。原生 INT4、INT8、FP8、FP4 均需保留索引引用的 MTP 权重。Inkling 源权重还需保留单独的 `mtp.safetensors`。
+Flash-Next GGUF 每档只有一个主文件，文本解码下载该文件即可。可选 MTP 取原仓对应精度目录中的 `mtp-*.gguf`。MLX 的可选 `MTP/` 位于原仓根目录，含索引和 14 个分片。Qwen3.8-27B GGUF 的视觉投影必须与档位匹配，独立 BF16 MTP 仅在启用推测解码时另取。原生 INT4、INT8、FP8、FP4 均需保留索引引用的 MTP 权重。Inkling 源权重还需保留单独的 `mtp.safetensors`。
 
 <a id="hy4"></a>
 
@@ -60,12 +62,10 @@ Flash-Next GGUF 每档只有一个主文件，文本解码下载该文件即可�
 
 Hy4 原仓根目录提供 FP8/BF16 混合权重。选 NVFP4 时下载完整 `NVFP4/`，保留索引引用的所有分片。MLX 选择整个 `4bit/` 或 `8bit/`，包括四个 `engram-*.bin`（合计 61.47 GiB）、`hy4_mlx/`、`dfly.safetensors`、`dfly_head.safetensors` 和 `vision.safetensors`，并使用支持 Hy4 的运行时。
 
-Hy4 GGUF 每档九个分卷。处理图像还需 `mmproj/hy4_trial22_mmproj.gguf`，本地自动配对时把投影与主文件放在同一目录。本轮未测试图像推理。独立 PEFT LoRA 需要显式指定兼容的 `tencent/Hy4-flash-FP8` 基座。
+Hy4 GGUF 每档九个分卷。处理图像还需 `hy4_trial22_mmproj.gguf`，本地自动配对时把投影与主文件放在同一目录。本轮未测试图像推理。独立 PEFT LoRA 需要显式指定兼容的 `tencent/Hy4-flash-FP8` 基座。
 
 ```bash
-hf download GCSA-AiLab/Hy4-Flash-Uncensored-GGUF \
-  --include "Q4_K_M/*.gguf" \
-  --include "mmproj/hy4_trial22_mmproj.gguf" \
+hf download GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Q4_K_M \
   --local-dir ./models/hy4-gguf --dry-run
 ```
 
@@ -73,7 +73,7 @@ hf download GCSA-AiLab/Hy4-Flash-Uncensored-GGUF \
 
 ## Qwen4-35B-A3B Uncensored
 
-在 Apple 芯片的 Mac 上使用 oMLX 时，选择独立的 **MLX 4 位**仓库，约 **30.41 GiB**。请保留全部 69 个分片、索引和原生分词器文件，先确认运行端支持 Qwen4。原 MLX 合集仍提供 6 位和 8 位版本。
+在 Apple 芯片的 Mac 上使用 oMLX 时，选择独立的 **MLX 4 位**仓库，约 **30.41 GiB**。请保留全部 69 个分片、索引和原生分词器文件，先确认运行端支持 Qwen4。
 
 ```bash
 hf download GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit \
@@ -92,12 +92,10 @@ hf download GCSA-AiLab/Qwen4-35B-A3B-Uncensored \
   --local-dir ./models/qwen4-int4 --dry-run
 ```
 
-GGUF 的 Q4_K_M 需要全部 21 个分卷，共 **32.07 GiB**。使用支持 `qwen4exp`、原生分词器、PLE IQ4_NL 和 HC 的版本，加载第一个分卷。处理图片时另取 `mmproj/` 中约 0.57 GiB 的视觉投影。MTP 文件可选。 使用 oMLX 自动配对 GGUF 时，把选好的投影文件放到本地主分卷所在目录。
+Q4_K_M 独立仓包含 21 个分卷和视觉投影，共 **32.64 GiB**。使用支持 `qwen4exp`、原生分词器、PLE IQ4_NL 和 HC 的构建加载第一卷。MTP 可选。
 
 ```bash
-hf download GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF \
-  --include "Q4_K_M/*.gguf" \
-  --include "mmproj/mmproj-Qwen4-35B-A3B-Uncensored-Q8_0.gguf" \
+hf download GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q4_K_M \
   --local-dir ./models/qwen4-gguf --dry-run
 ```
 
@@ -108,9 +106,7 @@ hf download GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF \
 Inkling 接受文本和图像输入，生成文本。使用 llama.cpp 处理图像时，需要支持 `inkling2_loop` 和 `inkling2v` 的版本。下例下载 Q4_K_M 模型和配套的 BF16 视觉投影文件。MLX 仓库的 `4bit/`、`6bit/`、`fp8-mxfp8/` 各有一个完整版本，专家权重保留源模型的混合精度。
 
 ```bash
-hf download GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF \
-  Inkling-2-Mini-Uncensored-Q4_K_M.gguf \
-  mmproj-Inkling-2-Mini-BF16.gguf \
+hf download GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q4_K_M \
   --local-dir ./models/inkling-gguf
 ```
 
@@ -121,8 +117,7 @@ hf download GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF \
 这是文本生成模型。在支持 LFM3 的 llama.cpp 中加载一个 GGUF 文件即可，下例选择 Q4_K_M。Safetensors 仓库提供 BF16 和多种压缩格式，MLX 仓库根目录提供 4 位权重。
 
 ```bash
-hf download GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF \
-  LFM3-Q4_K_M.gguf \
+hf download GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q4_K_M \
   --local-dir ./models/lfm3-text-gguf
 ```
 
@@ -130,9 +125,11 @@ hf download GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF \
 
 ## Cua-S1 4B 0.2
 
-GCSA-AiLab 将 Cua-S1 的多模态 LoRA 合并到 Qwen3.5-4B，再导出各个格式。Transformers 完整模型位于 `HF/merged-bf16/`，MLX 版本位于 `MLX/4bit/`、`MLX/6bit/` 和 `MLX/8bit/`。用 llama.cpp 读取截图时，请同时下载一个语言 GGUF 和由同一组合并视觉权重导出的投影文件。
+GCSA-AiLab 将 Cua-S1 的多模态 LoRA 合并到 Qwen3.5-4B，再导出各个格式。 [Transformers BF16](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX/tree/main/HF/merged-bf16)
 
-在 oMLX 中，按需要选择下方两个独立仓库之一。原合集继续提供三种格式。
+**MLX** [4bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-4bit/blob/main/docs/zh-CN.md) · [6bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-6bit/blob/main/docs/zh-CN.md) · [8bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-8bit/blob/main/docs/zh-CN.md)
+
+**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q4_K_M/blob/main/docs/zh-CN.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q6_K/blob/main/docs/zh-CN.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q8_0/blob/main/docs/zh-CN.md) · [BF16](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-BF16/blob/main/docs/zh-CN.md)
 
 MLX 4 位版约 **2.85 GiB**，含处理器文件和 BF16 视觉组件。
 
@@ -146,9 +143,7 @@ hf download GCSA-AiLab/cua-s1-4b-0.2-MLX-4bit \
 用 GGUF 读取截图时，选择 Q4_K_M 和配套的 F16 视觉投影，共 **3.18 GiB**。两个文件放在同一目录。
 
 ```bash
-hf download GCSA-AiLab/cua-s1-4b-0.2-GGUF \
-  cua-s1-4b-0.2-multimodal-Q4_K_M.gguf \
-  mmproj-cua-s1-4b-0.2-multimodal-F16.gguf \
+hf download GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q4_K_M \
   --local-dir ./models/cua-s1-gguf
 ```
 
@@ -163,8 +158,7 @@ hf download GCSA-AiLab/cua-s1-4b-0.2-GGUF \
 在 llama.cpp 中处理图像，需要同时加载一个语言 GGUF 和 `mmproj-LFM3-VL-F16.gguf`，并使用支持 LFM3-VL 图像输入的构建。以下示例下载 Q4_K_M 和配套视觉文件：
 
 ```bash
-hf download GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF \
-  LFM3-VL-Q4_K_M.gguf mmproj-LFM3-VL-F16.gguf \
+hf download GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q4_K_M \
   --local-dir ./models/lfm3-vl-gguf
 ```
 
@@ -205,21 +199,19 @@ vllm serve ./models/qwen27/INT4 \
 ### GGUF / llama.cpp
 
 ```bash
-hf download GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF \
-  Q4_K_M/Qwen3.8-27B-Q4_K_M.gguf \
-  Q4_K_M/mmproj-Qwen3.8-27B-Q4_K_M.gguf \
+hf download GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q4_K_M \
   --local-dir ./models/qwen27-gguf
 ```
 
 ```bash
 llama-server \
-  --model ./models/qwen27-gguf/Q4_K_M/Qwen3.8-27B-Q4_K_M.gguf \
+  --model ./models/qwen27-gguf/Qwen3.8-27B-Q4_K_M.gguf \
   --alias gcsa-qwen27 \
   --ctx-size 4096 \
   --host 127.0.0.1 --port 8000
 ```
 
-启用可选 MTP 前，请从同一仓库的对应量化目录另取该文件。
+可选的 MTP 文件从原仓对应精度目录另取。核对预览后移除 `--dry-run` 再下载。
 
 ```bash
 hf download GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF \
@@ -227,14 +219,13 @@ hf download GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF \
   --local-dir ./models/qwen27-gguf --dry-run
 ```
 
-图像输入需添加 `--mmproj ./models/qwen27-gguf/Q4_K_M/mmproj-Qwen3.8-27B-Q4_K_M.gguf`。兼容构建上启用 MTP 时，添加 `-md ./models/qwen27-gguf/Q4_K_M/mtp-Qwen3.8-27B-BF16.gguf --spec-type draft-mtp --spec-draft-n-max 3`。配套文件应来自同一版本目录。
+图像输入需添加 `--mmproj ./models/qwen27-gguf/mmproj-Qwen3.8-27B-Q4_K_M.gguf`。兼容构建上启用 MTP 时，添加 `-md ./models/qwen27-gguf/Q4_K_M/mtp-Qwen3.8-27B-BF16.gguf --spec-type draft-mtp --spec-draft-n-max 3`。请使用同一精度的配套文件。
 
 ### MLX / Apple silicon
 
 ```bash
-hf download GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX \
-  --include "4bit/*" \
-  --local-dir ./models/qwen27-mlx
+hf download GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-4bit \
+  --local-dir ./models/qwen27-mlx/4bit
 ```
 
 ```bash
@@ -276,20 +267,19 @@ mlx_vlm.generate \
 以下使用当前 HF 文件清单中的单个主模型 GGUF 文件名。请先用兼容构建验证纯文本解码。
 
 ```bash
-hf download GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF \
-  Q4_KM/Qwen3.8-Flash-Next-Abliterix-Direct-Q4_K_M.gguf \
+hf download GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q4_K_M \
   --local-dir ./models/flash-gguf
 ```
 
 ```bash
 llama-server \
-  --model ./models/flash-gguf/Q4_KM/Qwen3.8-Flash-Next-Abliterix-Direct-Q4_K_M.gguf \
+  --model ./models/flash-gguf/Qwen3.8-Flash-Next-Abliterix-Direct-Q4_K_M.gguf \
   --alias gcsa-flash \
   --ctx-size 4096 \
   --host 127.0.0.1 --port 8000
 ```
 
-启用可选 MTP 前，请从同一仓库的对应量化目录另取该文件。
+可选的 MTP 文件从原仓对应精度目录另取。核对预览后移除 `--dry-run` 再下载。
 
 ```bash
 hf download GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF \
@@ -302,9 +292,8 @@ MTP 还要求构建支持 `draft-mtp`：添加 `-md ./models/flash-gguf/Q4_KM/mt
 ### MLX
 
 ```bash
-hf download GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX \
-  --include "4bit/*" \
-  --local-dir ./models/flash-mlx
+hf download GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-4bit \
+  --local-dir ./models/flash-mlx/4bit
 ```
 
 安装明确支持 `qwen4_exp` 的构建后，可先使用以下文本生成示例：
@@ -317,7 +306,7 @@ mlx_vlm.generate \
   --max-tokens 256
 ```
 
-独立 MTP 文件当前位于仓库根目录 `MTP/`，不是 `6bit/MTP/`。这些文件用于研究和运行时集成，不会自动加载，不能直接当作可用的 `--draft-model`。采用 MLX 文件格式也不表示通用 mlx-lm 已支持该架构。
+独立 MTP 文件当前位于原仓根目录 `MTP/`，不是 `6bit/MTP/`。这些文件用于研究和运行时集成，不会自动加载，不能直接当作可用的 `--draft-model`。采用 MLX 文件格式也不表示通用 mlx-lm 已支持该架构。
 
 <a id="glm-full"></a>
 
@@ -357,9 +346,8 @@ vllm serve ./models/glm-full/FP8 \
 ### MLX / Apple silicon
 
 ```bash
-hf download GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX \
-  --include "4bit/*" \
-  --local-dir ./models/glm-full-mlx
+hf download GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-4bit \
+  --local-dir ./models/glm-full-mlx/4bit
 ```
 
 MLX-LM 构建明确支持 GLM5-Next 及此量化布局时，直接指定完整模型目录，不传入适配器路径：
@@ -372,13 +360,12 @@ mlx_lm.generate \
   --max-tokens 256
 ```
 
-使用 8-bit 时，下载 `8bit/*` 并加载 `./models/glm-full-mlx/8bit`。这些文件采用 group size 128，词嵌入和 LM head 保留 BF16，affine scale/bias 使用 FP16。统一内存需在模型文件体积之外预留运行空间。HF 模型卡说明了加载要求，并未证明所有 mlx-lm 版本都兼容。
+使用 8-bit 时，下载 [MLX 8bit](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-8bit/blob/main/docs/zh-CN.md) 并加载 `./models/glm-full-mlx/8bit`。这些文件采用 group size 128，词嵌入和 LM head 保留 BF16，affine scale/bias 使用 FP16。统一内存需在模型文件体积之外预留运行空间。HF 模型卡说明了加载要求，并未证明所有 mlx-lm 版本都兼容。
 
 ### RCO-GSQ GGUF / llama.cpp
 
 ```bash
-hf download GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF \
-  --include "Q4/GLM-5.3-Flash-Uncensored-GSQ-RCO-Q4.gguf" \
+hf download GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q4 \
   --local-dir ./models/glm-full-gguf
 ```
 
@@ -386,13 +373,13 @@ hf download GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF \
 
 ```bash
 llama-cli \
-  --model ./models/glm-full-gguf/Q4/GLM-5.3-Flash-Uncensored-GSQ-RCO-Q4.gguf \
+  --model ./models/glm-full-gguf/GLM-5.3-Flash-Uncensored-GSQ-RCO-Q4.gguf \
   --ctx-size 4096 \
   --prompt "Explain how rainbows form." \
   --n-predict 256
 ```
 
-使用 [Q6](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF/tree/main/Q6) 或 Q8_0 时，下载 `Q6/GLM-5.3-Flash-Uncensored-GSQ-RCO-Q6.gguf` 或 `Q8/GLM-5.3-Flash-Uncensored-Q8_0.gguf`，再替换为对应的本地路径。不要另外加载 LoRA 适配器。
+使用 [Q6](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q6/blob/main/docs/zh-CN.md) 或 [Q8_0](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q8_0/blob/main/docs/zh-CN.md) 时，下载 `GLM-5.3-Flash-Uncensored-GSQ-RCO-Q6.gguf` 或 `GLM-5.3-Flash-Uncensored-Q8_0.gguf`，再替换为对应的本地路径。不要另外加载 LoRA 适配器。
 
 **Q4 表示体积类别，并非所有张量都是统一 Q4_K 格式。** 其量化分配来自社区的 [GSQ-RCO 复现](https://huggingface.co/pfeifferj/GLM-5.3-Flash-GSQ-RCO-GGUF)，混合使用 `Q2_K`、`Q3_K`、`Q4_K`、`Q8_0`、`BF16` 和 `F32` 张量类型。Q8_0 从合并 v2 后的 FP8 转换；Q4 则把 v2 合并进社区量化分配，并保留各张量选定的类型。当前文件清单没有独立视觉投影器，本示例仅涵盖文本推理。
 
@@ -502,8 +489,7 @@ vllm serve ./models/spark/NVFP4 \
 ### GGUF
 
 ```bash
-hf download GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF \
-  --include "Q4_K_M/*" \
+hf download GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q4_K_M \
   --local-dir ./models/spark-gguf
 ```
 
@@ -511,7 +497,7 @@ hf download GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF \
 
 ```bash
 llama-server \
-  --model ./models/spark-gguf/Q4_K_M/XHToken--Spark-X2.5-4B-Abliterixed-v24-trial3-Q4_K_M.gguf \
+  --model ./models/spark-gguf/XHToken--Spark-X2.5-4B-Abliterixed-v24-trial3-Q4_K_M.gguf \
   --alias gcsa-spark \
   --ctx-size 4096 \
   --host 127.0.0.1 --port 8000
@@ -520,9 +506,8 @@ llama-server \
 ### MLX
 
 ```bash
-hf download GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX \
-  --include "4bit/*" \
-  --local-dir ./models/spark-mlx
+hf download GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-4bit \
+  --local-dir ./models/spark-mlx/4bit
 ```
 
 请通过明确支持 Spark-X2.5 及随附 affine 量化的 MLX 实现加载 `./models/spark-mlx/4bit`。模型卡没有提供经过验证的通用 mlx-lm/MLX-VLM 推理命令，因此这里不承诺统一启动命令。

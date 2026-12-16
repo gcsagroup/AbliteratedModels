@@ -5,32 +5,34 @@
 <!-- gcsa-index -->
 **[バージョン別ダウンロード · 101](DOWNLOADS.ja.md)**
 
-一覧には公開されている元のリポジトリ 32 件を掲載しています。その下に、今回検証した専用ダウンロード先 3 件があります。
+oMLX でリポジトリ ID 全体を検索し、名前の末尾の形式と精度を確認してください。Cua-S1 は MLX が 3 種類、GGUF が 4 種類あり、精度ごとに専用のリポジトリがあります。元のリポジトリは出典の確認用です。一括ダウンロードすると複数のバージョンが含まれます。
 
 ## モデル一覧
 
-| モデル | 概要 | Hugging Face の使用ガイド |
+| モデル | 概要 | 精度と形式 |
 | --- | --- | --- |
-| [Qwen4-35B-A3B](#qwen4) | Qwen4-35B-A3B-FP8 ベースの統合済みモデル | [Safetensors](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/blob/main/docs/ja.md) · [GGUF](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF/blob/main/docs/ja.md) · [MLX](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX/blob/main/docs/ja.md) |
-| [Hy4 Flash](#hy4) | Tencent Hy4 Flash にアダプターを統合したモデル | [Safetensors](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored/blob/main/docs/ja.md) · [GGUF](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF/blob/main/docs/ja.md) · [MLX](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX/blob/main/docs/ja.md) · [PEFT LoRA](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/docs/ja.md) |
-| [Inkling 2 Mini](#inkling) | テキストと画像を入力できる疎な混合エキスパートモデル | [Safetensors](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/docs/ja.md) · [GGUF](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF/blob/main/docs/ja.md) · [MLX](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX/blob/main/docs/ja.md) |
-| [LFM3-1.7B](#lfm3-text) | 1.7B のテキスト生成モデル | [BF16 / FP8 / Int8 / Int4 / NVFP4](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/docs/ja.md) · [GGUF](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF/blob/main/docs/ja.md) · [MLX](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX/blob/main/docs/ja.md) |
-| [Cua-S1 4B 0.2](#cua-s1) | Cua-S1 のマルチモーダルアダプターを統合した Qwen3.5-4B | [BF16 / GGUF / MLX](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX/blob/main/docs/ja.md) |
-| [LFM3-VL-2B](#lfm3-vl) | 画像とテキストを入力可能 | [BF16 / FP8 / Int8 / Int4 / NVFP4](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/docs/ja.md) · [GGUF](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF/blob/main/docs/ja.md) · [MLX](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX/blob/main/docs/ja.md) |
-| Qwen3.8-27B | 27B の視覚言語モデル。MTP は任意 | [Safetensors](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/ja.md) · [GGUF](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF/blob/main/docs/ja.md) · [MLX](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX/blob/main/docs/ja.md) |
+| [Qwen4-35B-A3B](#qwen4) | Qwen4-35B-A3B-FP8 ベースの統合済みモデル | [Safetensors](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored/blob/main/docs/ja.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q4_K_M/blob/main/docs/ja.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q6_K/blob/main/docs/ja.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q8_0/blob/main/docs/ja.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit/blob/main/docs/ja.md) · [6bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-6bit/blob/main/docs/ja.md) · [8bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-8bit/blob/main/docs/ja.md) |
+| [Hy4 Flash](#hy4) | Tencent Hy4 Flash にアダプターを統合したモデル | [Safetensors](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored/blob/main/docs/ja.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Q4_K_M/blob/main/docs/ja.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Q8_0/blob/main/docs/ja.md)<br>[MLX](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX/blob/main/docs/ja.md)<br>[PEFT LoRA](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-LoRA/blob/main/docs/ja.md) |
+| [Inkling 2 Mini](#inkling) | テキストと画像を入力できる疎な混合エキスパートモデル | [Safetensors](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/docs/ja.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q4_K_M/blob/main/docs/ja.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q6_K/blob/main/docs/ja.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q8_0/blob/main/docs/ja.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-4bit/blob/main/docs/ja.md) · [6bit](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-6bit/blob/main/docs/ja.md) · [fp8-mxfp8](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-fp8-mxfp8/blob/main/docs/ja.md) |
+| [LFM3-1.7B](#lfm3-text) | 1.7B のテキスト生成モデル | [BF16 / FP8 / Int8 / Int4 / NVFP4](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored/blob/main/docs/ja.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q4_K_M/blob/main/docs/ja.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q6_K/blob/main/docs/ja.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q8_0/blob/main/docs/ja.md) · [F16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-F16/blob/main/docs/ja.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-BF16/blob/main/docs/ja.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-4bit/blob/main/docs/ja.md) · [6bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-6bit/blob/main/docs/ja.md) · [8bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-8bit/blob/main/docs/ja.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-BF16/blob/main/docs/ja.md) |
+| [Cua-S1 4B 0.2](#cua-s1) | Cua-S1 のマルチモーダルアダプターを統合した Qwen3.5-4B | **MLX** [4bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-4bit/blob/main/docs/ja.md) · [6bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-6bit/blob/main/docs/ja.md) · [8bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-8bit/blob/main/docs/ja.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q4_K_M/blob/main/docs/ja.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q6_K/blob/main/docs/ja.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q8_0/blob/main/docs/ja.md) · [BF16](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-BF16/blob/main/docs/ja.md)<br>[Transformers BF16](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX/tree/main/HF/merged-bf16) |
+| [LFM3-VL-2B](#lfm3-vl) | 画像とテキストを入力可能 | [BF16 / FP8 / Int8 / Int4 / NVFP4](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored/blob/main/docs/ja.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q4_K_M/blob/main/docs/ja.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q6_K/blob/main/docs/ja.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q8_0/blob/main/docs/ja.md) · [F16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-F16/blob/main/docs/ja.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-BF16/blob/main/docs/ja.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-4bit/blob/main/docs/ja.md) · [6bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-6bit/blob/main/docs/ja.md) · [8bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-8bit/blob/main/docs/ja.md) · [BF16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-BF16/blob/main/docs/ja.md) |
+| Qwen3.8-27B | 27B の視覚言語モデル。MTP は任意 | [Safetensors](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/ja.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q4_K_M/blob/main/docs/ja.md) · [Q4_K_S](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q4_K_S/blob/main/docs/ja.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q6_K/blob/main/docs/ja.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q8_0/blob/main/docs/ja.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-4bit/blob/main/docs/ja.md) · [6bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-6bit/blob/main/docs/ja.md) · [8bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-8bit/blob/main/docs/ja.md) |
 | Qwen3.8-27B CyberSecurity LoRA | 互換性のある Qwen3.8-27B ベース用の PEFT アダプター | [PEFT LoRA](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-CyberSecurity-LoRA/blob/main/README.ja.md) |
-| Qwen3.8-Flash-Next | FP8 のマルチモーダル MoE から派生した実験版 | [GGUF](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF/blob/main/docs/ja.md) · [MLX](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX/blob/main/docs/ja.md) |
-| [GLM-5.3-Flash Uncensored](#glm-full) | LoRA v2 を統合済みの完全なモデル | [FP8 / NVFP4](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored/blob/main/docs/ja.md) · [GGUF](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF/blob/main/docs/ja.md) · [MLX](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX/blob/main/docs/ja.md) |
-| GLM-5.3-Flash LoRA | ランク 1 のアダプター。対応ベースモデルが必要 | [PEFT](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/ja.md) · [GGUF](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF/blob/main/docs/ja.md) · [MLX](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX/blob/main/docs/ja.md) |
-| Spark-X2.5-4B | 独自アーキテクチャの 4B テキスト生成モデル | [Safetensors](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/ja.md) · [GGUF](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF/blob/main/docs/ja.md) · [MLX](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX/blob/main/docs/ja.md) |
+| Qwen3.8-Flash-Next | FP8 のマルチモーダル MoE から派生した実験版 | **GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q4_K_M/blob/main/docs/ja.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q6_K/blob/main/docs/ja.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q8_0/blob/main/docs/ja.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-4bit/blob/main/docs/ja.md) · [6bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-6bit/blob/main/docs/ja.md) · [8bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-8bit/blob/main/docs/ja.md) |
+| [GLM-5.3-Flash Uncensored](#glm-full) | LoRA v2 を統合済みの完全なモデル | [FP8 / NVFP4](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored/blob/main/docs/ja.md)<br>**GGUF** [Q4](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q4/blob/main/docs/ja.md) · [Q6](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q6/blob/main/docs/ja.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q8_0/blob/main/docs/ja.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-4bit/blob/main/docs/ja.md) · [8bit](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-8bit/blob/main/docs/ja.md) |
+| GLM-5.3-Flash LoRA | ランク 1 のアダプター。対応ベースモデルが必要 | [PEFT](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA/blob/main/docs/ja.md)<br>[GGUF](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF/blob/main/docs/ja.md)<br>[MLX](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX/blob/main/docs/ja.md) |
+| Spark-X2.5-4B | 独自アーキテクチャの 4B テキスト生成モデル | [Safetensors](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/ja.md)<br>**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q4_K_M/blob/main/docs/ja.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q6_K/blob/main/docs/ja.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q8_0/blob/main/docs/ja.md)<br>**MLX** [4bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-4bit/blob/main/docs/ja.md) · [6bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-6bit/blob/main/docs/ja.md) · [8bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-8bit/blob/main/docs/ja.md) |
 
 <a id="pilot-downloads"></a>
 
-## 検証済みの専用ダウンロード先
+## oMLX での選択例
 
-[Qwen4 MLX 4-bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit/blob/main/docs/ja.md) · [Cua-S1 MLX 4-bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-4bit/blob/main/docs/ja.md) · [Cua-S1 GGUF](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF/blob/main/docs/ja.md)
+[Qwen4 MLX 4-bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit/blob/main/docs/ja.md) · [Cua-S1 MLX 4-bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-4bit/blob/main/docs/ja.md) · [Cua-S1 GGUF Q4_K_M](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q4_K_M/blob/main/docs/ja.md)
 
-oMLX 0.8.6rc2 で専用リポジトリ 3 件のファイルを検証し、モデルを認識できました。Qwen4 では検証済みの分割ファイル 68 個を再利用し、残る 1 個と関連ファイルを取得しました。Cua-S1 は 2 回とも空のディレクトリから開始しました。GGUF ではモデルファイルを一つと、共有の F16 視覚プロジェクターを選びます。
+GGUF の検索結果には従来の複数精度のリポジトリも含まれます。oMLX で Q4_K_M を探すには `gcsa cua q4`、Q4・Q6・Q8 を比較するには `gcsa cua gguf-q`、BF16 を探すには `gcsa cua gguf bf16` と入力します。
+
+GGUF の専用リポジトリは本体の精度ごとに分かれています。分割ファイルと付属の視覚プロジェクターは同じフォルダーに保存してください。別途 MTP が必要な場合は元のリポジトリで同じ精度のものを取得します。
 
 モデルのアーキテクチャと形式の両方に対応する実行環境を選んでください。モデルカードのライセンスを読み、用途に応じて出力品質と安全性を確認してください。重みの変更は応答の拒否動作に影響することがあります。モデルファイルは Hugging Face から取得できます。
 
@@ -38,7 +40,7 @@ oMLX 0.8.6rc2 で専用リポジトリ 3 件のファイルを検証し、モデ
 
 `--dry-run` で選択を確認してください。複数のパターンには一つずつ `--include` を付けるか、正確なファイル名を列挙します。ルートにある版では他の量子化ディレクトリだけを除外し、コード、トークナイザー、プロセッサ、索引が参照するファイル、必要なサブディレクトリを残します。Qwen4 では `tokenizer-compat/` と `tiktoken.model` が必要です。LFM3 の BF16 または MLX 4 ビットのルート版では他の精度のサブディレクトリだけを除外します。 必要なファイルだけが表示されたら、`--dry-run` を外してダウンロードします。
 
-Flash-Next GGUF は各精度に本体ファイルが一つあり、テキスト生成にはそれを取得します。MTP を使う場合は同じディレクトリの `mtp-*.gguf` を追加します。MLX 用の任意の `MTP/` はルートにあり、索引と 14 分割の重みを含みます。Qwen3.8-27B GGUF では精度に対応する視覚プロジェクターを選び、投機的デコーディングには独立した BF16 MTP を追加します。ネイティブ INT4・INT8・FP8・FP4 は索引が参照する MTP 重みが必要です。Inkling の元の重みには独立した `mtp.safetensors` も含まれます。
+Flash-Next GGUF は各精度に本体ファイルが一つあり、テキスト生成にはそれを取得します。MTP を使う場合は元のリポジトリの同じ精度のディレクトリから `mtp-*.gguf` を追加します。MLX 用の任意の `MTP/` は元のリポジトリのルートにあり、索引と 14 分割の重みを含みます。Qwen3.8-27B GGUF では精度に対応する視覚プロジェクターを選び、投機的デコーディングには独立した BF16 MTP を追加します。ネイティブ INT4・INT8・FP8・FP4 は索引が参照する MTP 重みが必要です。Inkling の元の重みには独立した `mtp.safetensors` も含まれます。
 
 <a id="hy4"></a>
 
@@ -46,12 +48,10 @@ Flash-Next GGUF は各精度に本体ファイルが一つあり、テキスト�
 
 Hy4 のルートには FP8/BF16 混合精度の重みがあります。NVFP4 は `NVFP4/` 全体を取得し、インデックスが参照する分割ファイルをすべて残します。MLX は `4bit/` または `8bit/` 全体を選び、4 個の `engram-*.bin`（計 61.47 GiB）、`hy4_mlx/`、`dfly.safetensors`、`dfly_head.safetensors`、`vision.safetensors` を含めてください。Hy4 対応の実行環境が必要です。
 
-Hy4 GGUF は一つの精度の全 9 分割ファイルを選びます。画像には `mmproj/hy4_trial22_mmproj.gguf` も必要です。自動検出にはプロジェクターをローカルの分割ファイルと同じディレクトリに置きます。今回の試験では画像推論を行っていません。独立した PEFT LoRA を使う場合は、互換性のある `tencent/Hy4-flash-FP8` を明示的に指定します。
+Hy4 GGUF は一つの精度の全 9 分割ファイルを選びます。画像には `hy4_trial22_mmproj.gguf` も必要です。自動検出にはプロジェクターをローカルの分割ファイルと同じディレクトリに置きます。今回の試験では画像推論を行っていません。独立した PEFT LoRA を使う場合は、互換性のある `tencent/Hy4-flash-FP8` を明示的に指定します。
 
 ```bash
-hf download GCSA-AiLab/Hy4-Flash-Uncensored-GGUF \
-  --include "Q4_K_M/*.gguf" \
-  --include "mmproj/hy4_trial22_mmproj.gguf" \
+hf download GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Q4_K_M \
   --local-dir ./models/hy4-gguf --dry-run
 ```
 
@@ -59,7 +59,7 @@ hf download GCSA-AiLab/Hy4-Flash-Uncensored-GGUF \
 
 ## Qwen4-35B-A3B Uncensored
 
-Apple シリコン搭載 Mac の oMLX では、専用の **MLX 4 ビット版**（約 **30.41 GiB**）を選びます。69 個すべての分割ファイル、インデックス、ネイティブトークナイザーを一緒に保存してください。実行環境が Qwen4 に対応しているか事前に確認してください。元の MLX リポジトリには 6 ビット版と 8 ビット版もあります。
+Apple シリコン搭載 Mac の oMLX では、専用の **MLX 4 ビット版**（約 **30.41 GiB**）を選びます。69 個すべての分割ファイル、インデックス、ネイティブトークナイザーを一緒に保存してください。実行環境が Qwen4 に対応しているか事前に確認してください。
 
 ```bash
 hf download GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit \
@@ -78,12 +78,10 @@ hf download GCSA-AiLab/Qwen4-35B-A3B-Uncensored \
   --local-dir ./models/qwen4-int4 --dry-run
 ```
 
-GGUF の Q4_K_M は全 21 ファイル（**32.07 GiB**）が必要です。`qwen4exp`、ネイティブトークナイザー、PLE IQ4_NL、HC に対応したビルドで先頭ファイルを読み込みます。画像には `mmproj/` の視覚プロジェクター（0.57 GiB）も取得してください。MTP は任意です。 oMLX で GGUF を自動認識させるには、選んだプロジェクターをローカルの分割ファイルと同じディレクトリに置きます。
+Q4_K_M は全 21 分割と視覚プロジェクターを含めて **32.64 GiB** です。`qwen4exp`、ネイティブトークナイザー、PLE IQ4_NL、HC 対応のビルドで最初のファイルを読み込みます。MTP は任意です。
 
 ```bash
-hf download GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF \
-  --include "Q4_K_M/*.gguf" \
-  --include "mmproj/mmproj-Qwen4-35B-A3B-Uncensored-Q8_0.gguf" \
+hf download GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q4_K_M \
   --local-dir ./models/qwen4-gguf --dry-run
 ```
 
@@ -94,9 +92,7 @@ hf download GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF \
 Inkling はテキストと画像を入力として受け取り、テキストを生成します。llama.cpp で画像を扱うには、`inkling2_loop` と `inkling2v` に対応したビルドを使います。次の例では Q4_K_M と BF16 の視覚プロジェクターを取得します。MLX の `4bit/`、`6bit/`、`fp8-mxfp8/` はそれぞれ完全なモデルで、エキスパートの重みは元の混合精度を保持しています。
 
 ```bash
-hf download GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF \
-  Inkling-2-Mini-Uncensored-Q4_K_M.gguf \
-  mmproj-Inkling-2-Mini-BF16.gguf \
+hf download GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q4_K_M \
   --local-dir ./models/inkling-gguf
 ```
 
@@ -107,8 +103,7 @@ hf download GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF \
 テキスト生成用モデルです。LFM3 に対応した llama.cpp では GGUF ファイルを一つ選びます。次の例は Q4_K_M です。Safetensors 版には BF16 と複数の圧縮形式があり、MLX 版のルートには 4 ビットの重みがあります。
 
 ```bash
-hf download GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF \
-  LFM3-Q4_K_M.gguf \
+hf download GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q4_K_M \
   --local-dir ./models/lfm3-text-gguf
 ```
 
@@ -116,9 +111,11 @@ hf download GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF \
 
 ## Cua-S1 4B 0.2
 
-GCSA-AiLab が Cua-S1 のマルチモーダル LoRA を Qwen3.5-4B に統合し、各形式に変換しました。Transformers 版は `HF/merged-bf16/`、MLX 版は `MLX/4bit/`、`MLX/6bit/`、`MLX/8bit/` にあります。llama.cpp でスクリーンショットを扱うときは、言語モデルの GGUF と、統合済みの視覚重みから変換した専用プロジェクターを一緒に取得します。
+GCSA-AiLab が Cua-S1 のマルチモーダル LoRA を Qwen3.5-4B に統合し、各形式に変換しました。 [Transformers BF16](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX/tree/main/HF/merged-bf16)
 
-oMLX では以下の専用リポジトリのどちらかを選んでください。元のリポジトリからも引き続き 3 形式を取得できます。
+**MLX** [4bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-4bit/blob/main/docs/ja.md) · [6bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-6bit/blob/main/docs/ja.md) · [8bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-8bit/blob/main/docs/ja.md)
+
+**GGUF** [Q4_K_M](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q4_K_M/blob/main/docs/ja.md) · [Q6_K](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q6_K/blob/main/docs/ja.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q8_0/blob/main/docs/ja.md) · [BF16](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-BF16/blob/main/docs/ja.md)
 
 MLX 4 ビット版はプロセッサーと BF16 の視覚部分を含めて約 **2.85 GiB** です。
 
@@ -132,9 +129,7 @@ oMLX 0.8.6rc2 の内蔵ダウンローダーで、元のリポジトリからフ
 GGUF でスクリーンショットを使う場合は、Q4_K_M と F16 視覚プロジェクター（合計 **3.18 GiB**）を同じフォルダーに保存します。
 
 ```bash
-hf download GCSA-AiLab/cua-s1-4b-0.2-GGUF \
-  cua-s1-4b-0.2-multimodal-Q4_K_M.gguf \
-  mmproj-cua-s1-4b-0.2-multimodal-F16.gguf \
+hf download GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q4_K_M \
   --local-dir ./models/cua-s1-gguf
 ```
 
@@ -149,8 +144,7 @@ oMLX 0.8.6rc2 の内蔵ダウンローダーで、元のリポジトリから Q4
 画像を扱うには、LFM3-VL の画像入力に対応する llama.cpp で、言語モデルの GGUF 一つと `mmproj-LFM3-VL-F16.gguf` を一緒に読み込みます。Q4_K_M と対応する視覚ファイルのダウンロード例：
 
 ```bash
-hf download GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF \
-  LFM3-VL-Q4_K_M.gguf mmproj-LFM3-VL-F16.gguf \
+hf download GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q4_K_M \
   --local-dir ./models/lfm3-vl-gguf
 ```
 
@@ -160,6 +154,6 @@ Apple Silicon では LFM3-VL に対応する MLX-VLM を使ってください。
 
 ## GLM-5.3-Flash Uncensored · GGUF
 
-`Q4/` · `Q6/` · `Q8/`
+**GGUF** [Q4](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q4/blob/main/docs/ja.md) · [Q6](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q6/blob/main/docs/ja.md) · [Q8_0](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q8_0/blob/main/docs/ja.md)
 
-[Q6](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF/tree/main/Q6) または Q8_0 を使う場合は `Q6/GLM-5.3-Flash-Uncensored-GSQ-RCO-Q6.gguf` または `Q8/GLM-5.3-Flash-Uncensored-Q8_0.gguf` をダウンロードし、対応するローカルパスを指定してください。別途 LoRA アダプターを読み込む必要はありません。
+[Q6](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q6/blob/main/docs/ja.md) または [Q8_0](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q8_0/blob/main/docs/ja.md) を使う場合は `GLM-5.3-Flash-Uncensored-GSQ-RCO-Q6.gguf` または `GLM-5.3-Flash-Uncensored-Q8_0.gguf` をダウンロードし、対応するローカルパスを指定してください。別途 LoRA アダプターを読み込む必要はありません。

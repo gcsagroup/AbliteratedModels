@@ -4,6 +4,8 @@
 
 [← 指南](README.zh-TW.md)
 
+在 oMLX 中搜尋完整儲存庫 ID，核對名稱末尾的格式與精度。Cua-S1 有 3 個 MLX 獨立儲存庫、4 個 GGUF 獨立儲存庫。原合集僅供查閱來源，整庫下載會取得多個版本。
+
 MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分卷與配對的視覺投影。獨立 MTP、轉接器、原生格式及 Hy4 MLX 請依原始指南下載。容量已計入列出的相依檔案，不含選用的獨立 MTP。下載驗證不代表推論相容。
 
 ## Qwen4-35B-A3B-Uncensored
@@ -19,23 +21,23 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## Qwen4-35B-A3B-Uncensored-MLX
 
-[原始儲存庫](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX) · [指南](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX/blob/main/README_zh_Hant.md)
-
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
 | 4bit | 93 | 30.414 | [Qwen4-35B-A3B-Uncensored-MLX-4bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-4bit/blob/main/docs/zh-TW.md) |
 | 6bit | 120 | 43.255 | [Qwen4-35B-A3B-Uncensored-MLX-6bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-6bit/blob/main/docs/zh-TW.md) |
 | 8bit | 190 | 56.097 | [Qwen4-35B-A3B-Uncensored-MLX-8bit](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-8bit/blob/main/docs/zh-TW.md) |
 
-## Qwen4-35B-A3B-Uncensored-GGUF
+[原始儲存庫](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX) · [指南](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX/blob/main/README_zh_Hant.md)
 
-[原始儲存庫](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF) · [指南](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF/blob/main/README_zh_Hant.md)
+## Qwen4-35B-A3B-Uncensored-GGUF
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
-| Q4_K_M | 22 | 32.644 | [Qwen4-35B-A3B-Uncensored-GGUF-oMLX](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-oMLX/blob/main/docs/zh-TW.md) |
-| Q6_K | 22 | 39.089 | [Qwen4-35B-A3B-Uncensored-GGUF-oMLX](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-oMLX/blob/main/docs/zh-TW.md) |
-| Q8_0 | 22 | 46.355 | [Qwen4-35B-A3B-Uncensored-GGUF-oMLX](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-oMLX/blob/main/docs/zh-TW.md) |
+| Q4_K_M | 22 | 32.644 | [Qwen4-35B-A3B-Uncensored-GGUF-Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q4_K_M/blob/main/docs/zh-TW.md) |
+| Q6_K | 22 | 39.089 | [Qwen4-35B-A3B-Uncensored-GGUF-Q6_K](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q6_K/blob/main/docs/zh-TW.md) |
+| Q8_0 | 22 | 46.355 | [Qwen4-35B-A3B-Uncensored-GGUF-Q8_0](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q8_0/blob/main/docs/zh-TW.md) |
+
+[原始儲存庫](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF) · [指南](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF/blob/main/README_zh_Hant.md)
 
 ## Hy4-Flash-Uncensored-MLX
 
@@ -48,12 +50,12 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## Hy4-Flash-Uncensored-GGUF
 
-[原始儲存庫](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF) · [指南](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF/blob/main/README_zh_Hant.md)
-
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
-| Q4_K_M | 10 | 151.336 | [Hy4-Flash-Uncensored-GGUF-oMLX](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-oMLX/blob/main/docs/zh-TW.md) |
-| Q8_0 | 10 | 217.803 | [Hy4-Flash-Uncensored-GGUF-oMLX](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-oMLX/blob/main/docs/zh-TW.md) |
+| Q4_K_M | 10 | 151.336 | [Hy4-Flash-Uncensored-GGUF-Q4_K_M](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Q4_K_M/blob/main/docs/zh-TW.md) |
+| Q8_0 | 10 | 217.803 | [Hy4-Flash-Uncensored-GGUF-Q8_0](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Q8_0/blob/main/docs/zh-TW.md) |
+
+[原始儲存庫](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF) · [指南](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF/blob/main/README_zh_Hant.md)
 
 ## Hy4-Flash-Uncensored
 
@@ -74,23 +76,23 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## Inkling-2-Mini-Uncensored-MLX
 
-[原始儲存庫](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX) · [指南](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX/blob/main/README.zh-Hant.md)
-
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
 | 4bit | 13 | 16.105 | [Inkling-2-Mini-Uncensored-MLX-4bit](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-4bit/blob/main/docs/zh-TW.md) |
 | 6bit | 13 | 16.471 | [Inkling-2-Mini-Uncensored-MLX-6bit](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-6bit/blob/main/docs/zh-TW.md) |
 | fp8-mxfp8 | 13 | 16.791 | [Inkling-2-Mini-Uncensored-MLX-fp8-mxfp8](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-fp8-mxfp8/blob/main/docs/zh-TW.md) |
 
-## Inkling-2-Mini-Uncensored-GGUF
+[原始儲存庫](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX) · [指南](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX/blob/main/README.zh-Hant.md)
 
-[原始儲存庫](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF) · [指南](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF/blob/main/README.zh-Hant.md)
+## Inkling-2-Mini-Uncensored-GGUF
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
-| Q4_K_M | 2 | 16.875 | [指南](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF/blob/main/README.zh-Hant.md) |
-| Q6_K | 2 | 22.474 | [指南](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF/blob/main/README.zh-Hant.md) |
-| Q8_0 | 2 | 26.507 | [指南](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF/blob/main/README.zh-Hant.md) |
+| Q4_K_M | 2 | 16.875 | [Inkling-2-Mini-Uncensored-GGUF-Q4_K_M](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q4_K_M/blob/main/docs/zh-TW.md) |
+| Q6_K | 2 | 22.474 | [Inkling-2-Mini-Uncensored-GGUF-Q6_K](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q6_K/blob/main/docs/zh-TW.md) |
+| Q8_0 | 2 | 26.507 | [Inkling-2-Mini-Uncensored-GGUF-Q8_0](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Q8_0/blob/main/docs/zh-TW.md) |
+
+[原始儲存庫](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF) · [指南](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF/blob/main/README.zh-Hant.md)
 
 ## Inkling-2-Mini-Uncensored
 
@@ -100,20 +102,20 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 |---|---:|---:|---|
 | NVFP4 | 23 | 18.802 | [指南](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored/blob/main/README.zh-Hant.md) |
 
-## cua-s1-4b-0.2-GGUF-MLX
-
-[原始儲存庫](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX) · [指南](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX/blob/main/docs/zh-TW.md)
+## Cua-S1 4B 0.2
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
-| HF/merged-bf16 | 17 | 8.483 | [指南](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX/blob/main/docs/zh-TW.md) |
+| Transformers BF16 | 17 | 8.483 | [HF/merged-bf16](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX/tree/main/HF/merged-bf16) |
 | MLX/4bit | 12 | 2.851 | [cua-s1-4b-0.2-MLX-4bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-4bit/blob/main/docs/zh-TW.md) |
 | MLX/6bit | 12 | 3.830 | [cua-s1-4b-0.2-MLX-6bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-6bit/blob/main/docs/zh-TW.md) |
 | MLX/8bit | 12 | 4.809 | [cua-s1-4b-0.2-MLX-8bit](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-MLX-8bit/blob/main/docs/zh-TW.md) |
-| BF16 | 2 | 8.472 | [cua-s1-4b-0.2-GGUF](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF/blob/main/docs/zh-TW.md) |
-| Q4_K_M | 2 | 3.179 | [cua-s1-4b-0.2-GGUF](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF/blob/main/docs/zh-TW.md) |
-| Q6_K | 2 | 3.852 | [cua-s1-4b-0.2-GGUF](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF/blob/main/docs/zh-TW.md) |
-| Q8_0 | 2 | 4.801 | [cua-s1-4b-0.2-GGUF](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF/blob/main/docs/zh-TW.md) |
+| GGUF BF16 | 2 | 8.472 | [cua-s1-4b-0.2-GGUF-BF16](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-BF16/blob/main/docs/zh-TW.md) |
+| GGUF Q4_K_M | 2 | 3.179 | [cua-s1-4b-0.2-GGUF-Q4_K_M](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q4_K_M/blob/main/docs/zh-TW.md) |
+| GGUF Q6_K | 2 | 3.852 | [cua-s1-4b-0.2-GGUF-Q6_K](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q6_K/blob/main/docs/zh-TW.md) |
+| GGUF Q8_0 | 2 | 4.801 | [cua-s1-4b-0.2-GGUF-Q8_0](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Q8_0/blob/main/docs/zh-TW.md) |
+
+[原始儲存庫](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX) · [指南](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX/blob/main/docs/zh-TW.md)
 
 ## Qwen3.8-27B-CyberSecurity-LoRA
 
@@ -125,14 +127,14 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## LFM3-1.7B-Uncensored-MLX
 
-[原始儲存庫](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX) · [指南](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX/blob/main/README_zh-Hant.md)
-
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
 | 6bit | 8 | 1.325 | [LFM3-1.7B-Uncensored-MLX-6bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-6bit/blob/main/docs/zh-TW.md) |
 | 8bit | 8 | 1.728 | [LFM3-1.7B-Uncensored-MLX-8bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-8bit/blob/main/docs/zh-TW.md) |
 | BF16 | 8 | 3.237 | [LFM3-1.7B-Uncensored-MLX-BF16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-BF16/blob/main/docs/zh-TW.md) |
 | 4bit | 19 | 0.923 | [LFM3-1.7B-Uncensored-MLX-4bit](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-4bit/blob/main/docs/zh-TW.md) |
+
+[原始儲存庫](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX) · [指南](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX/blob/main/README_zh-Hant.md)
 
 ## LFM3-1.7B-Uncensored
 
@@ -148,29 +150,27 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## LFM3-1.7B-Uncensored-GGUF
 
-[原始儲存庫](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF) · [指南](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF/blob/main/README_zh-Hant.md)
-
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
-| BF16 | 1 | 3.229 | [指南](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF/blob/main/README_zh-Hant.md) |
-| F16 | 1 | 3.229 | [指南](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF/blob/main/README_zh-Hant.md) |
-| Q4_K_M | 1 | 1.024 | [指南](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF/blob/main/README_zh-Hant.md) |
-| Q6_K | 1 | 1.330 | [指南](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF/blob/main/README_zh-Hant.md) |
-| Q8_0 | 1 | 1.719 | [指南](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF/blob/main/README_zh-Hant.md) |
+| BF16 | 1 | 3.229 | [LFM3-1.7B-Uncensored-GGUF-BF16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-BF16/blob/main/docs/zh-TW.md) |
+| F16 | 1 | 3.229 | [LFM3-1.7B-Uncensored-GGUF-F16](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-F16/blob/main/docs/zh-TW.md) |
+| Q4_K_M | 1 | 1.024 | [LFM3-1.7B-Uncensored-GGUF-Q4_K_M](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q4_K_M/blob/main/docs/zh-TW.md) |
+| Q6_K | 1 | 1.330 | [LFM3-1.7B-Uncensored-GGUF-Q6_K](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q6_K/blob/main/docs/zh-TW.md) |
+| Q8_0 | 1 | 1.719 | [LFM3-1.7B-Uncensored-GGUF-Q8_0](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Q8_0/blob/main/docs/zh-TW.md) |
+
+[原始儲存庫](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF) · [指南](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF/blob/main/README_zh-Hant.md)
 
 ## GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF
 
-[原始儲存庫](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF) · [指南](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF/blob/main/docs/zh-TW.md)
-
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
-| Q4 | 1 | 127.659 | [GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-oMLX](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-oMLX/blob/main/docs/zh-TW.md) |
-| Q6 | 1 | 218.759 | [GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-oMLX](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-oMLX/blob/main/docs/zh-TW.md) |
-| Q8_0 | 1 | 310.318 | [GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-oMLX](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-oMLX/blob/main/docs/zh-TW.md) |
+| Q4 | 1 | 127.659 | [GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q4](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q4/blob/main/docs/zh-TW.md) |
+| Q6 | 1 | 218.759 | [GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q6](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q6/blob/main/docs/zh-TW.md) |
+| Q8_0 | 1 | 310.318 | [GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q8_0](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q8_0/blob/main/docs/zh-TW.md) |
+
+[原始儲存庫](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF) · [指南](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF/blob/main/docs/zh-TW.md)
 
 ## LFM3-VL-2B-Uncensored-MLX
-
-[原始儲存庫](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX) · [指南](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX/blob/main/README_zh-Hant.md)
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
@@ -178,6 +178,8 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 | 8bit | 8 | 2.081 | [LFM3-VL-2B-Uncensored-MLX-8bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-8bit/blob/main/docs/zh-TW.md) |
 | BF16 | 8 | 3.590 | [LFM3-VL-2B-Uncensored-MLX-BF16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-BF16/blob/main/docs/zh-TW.md) |
 | 4bit | 19 | 1.276 | [LFM3-VL-2B-Uncensored-MLX-4bit](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-4bit/blob/main/docs/zh-TW.md) |
+
+[原始儲存庫](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX) · [指南](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX/blob/main/README_zh-Hant.md)
 
 ## LFM3-VL-2B-Uncensored
 
@@ -193,25 +195,25 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## LFM3-VL-2B-Uncensored-GGUF
 
-[原始儲存庫](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF) · [指南](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF/blob/main/README_zh-Hant.md)
-
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
-| BF16 | 2 | 3.582 | [指南](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF/blob/main/README_zh-Hant.md) |
-| F16 | 2 | 3.582 | [指南](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF/blob/main/README_zh-Hant.md) |
-| Q4_K_M | 2 | 1.377 | [指南](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF/blob/main/README_zh-Hant.md) |
-| Q6_K | 2 | 1.683 | [指南](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF/blob/main/README_zh-Hant.md) |
-| Q8_0 | 2 | 2.072 | [指南](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF/blob/main/README_zh-Hant.md) |
+| BF16 | 2 | 3.582 | [LFM3-VL-2B-Uncensored-GGUF-BF16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-BF16/blob/main/docs/zh-TW.md) |
+| F16 | 2 | 3.582 | [LFM3-VL-2B-Uncensored-GGUF-F16](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-F16/blob/main/docs/zh-TW.md) |
+| Q4_K_M | 2 | 1.377 | [LFM3-VL-2B-Uncensored-GGUF-Q4_K_M](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q4_K_M/blob/main/docs/zh-TW.md) |
+| Q6_K | 2 | 1.683 | [LFM3-VL-2B-Uncensored-GGUF-Q6_K](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q6_K/blob/main/docs/zh-TW.md) |
+| Q8_0 | 2 | 2.072 | [LFM3-VL-2B-Uncensored-GGUF-Q8_0](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Q8_0/blob/main/docs/zh-TW.md) |
+
+[原始儲存庫](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF) · [指南](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF/blob/main/README_zh-Hant.md)
 
 ## Spark-X2.5-4B-Abliterixed-MLX
-
-[原始儲存庫](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX) · [指南](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX/blob/main/docs/zh-TW.md)
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
 | 4bit | 16 | 2.613 | [Spark-X2.5-4B-Abliterixed-MLX-4bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-4bit/blob/main/docs/zh-TW.md) |
 | 6bit | 16 | 3.493 | [Spark-X2.5-4B-Abliterixed-MLX-6bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-6bit/blob/main/docs/zh-TW.md) |
 | 8bit | 16 | 4.372 | [Spark-X2.5-4B-Abliterixed-MLX-8bit](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-8bit/blob/main/docs/zh-TW.md) |
+
+[原始儲存庫](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX) · [指南](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX/blob/main/docs/zh-TW.md)
 
 ## Spark-X2.5-4B-Abliterixed
 
@@ -225,27 +227,25 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## Qwen3.8-Flash-Next-FP8-Abliterated-MLX
 
-[原始儲存庫](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX) · [指南](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX/blob/main/docs/zh-TW.md)
-
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
 | 4bit | 286 | 162.139 | [Qwen3.8-Flash-Next-FP8-Abliterated-MLX-4bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-4bit/blob/main/docs/zh-TW.md) |
 | 6bit | 285 | 191.401 | [Qwen3.8-Flash-Next-FP8-Abliterated-MLX-6bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-6bit/blob/main/docs/zh-TW.md) |
 | 8bit | 286 | 220.662 | [Qwen3.8-Flash-Next-FP8-Abliterated-MLX-8bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-8bit/blob/main/docs/zh-TW.md) |
 
-## Qwen3.8-Flash-Next-FP8-Abliterated-GGUF
+[原始儲存庫](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX) · [指南](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX/blob/main/docs/zh-TW.md)
 
-[原始儲存庫](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF) · [指南](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF/blob/main/docs/zh-TW.md)
+## Qwen3.8-Flash-Next-FP8-Abliterated-GGUF
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
-| Q4_K_M | 1 | 110.946 | [Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-oMLX](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-oMLX/blob/main/docs/zh-TW.md) |
-| Q6_K | 1 | 156.105 | [Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-oMLX](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-oMLX/blob/main/docs/zh-TW.md) |
-| Q8_0 | 1 | 175.281 | [Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-oMLX](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-oMLX/blob/main/docs/zh-TW.md) |
+| Q4_K_M | 1 | 110.946 | [Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q4_K_M/blob/main/docs/zh-TW.md) |
+| Q6_K | 1 | 156.105 | [Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q6_K](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q6_K/blob/main/docs/zh-TW.md) |
+| Q8_0 | 1 | 175.281 | [Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q8_0](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q8_0/blob/main/docs/zh-TW.md) |
+
+[原始儲存庫](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF) · [指南](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF/blob/main/docs/zh-TW.md)
 
 ## Qwen3.8-27B-Abliterated-MTP-MLX
-
-[原始儲存庫](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX) · [指南](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX/blob/main/docs/zh-TW.md)
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
@@ -253,9 +253,9 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 | 6bit | 16 | 21.554 | [Qwen3.8-27B-Abliterated-MTP-MLX-6bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-6bit/blob/main/docs/zh-TW.md) |
 | 8bit | 17 | 27.914 | [Qwen3.8-27B-Abliterated-MTP-MLX-8bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-8bit/blob/main/docs/zh-TW.md) |
 
-## Qwen3.8-27B-Abliterated-MTP-GGUF
+[原始儲存庫](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX) · [指南](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX/blob/main/docs/zh-TW.md)
 
-[原始儲存庫](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF) · [指南](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF/blob/main/docs/zh-TW.md)
+## Qwen3.8-27B-Abliterated-MTP-GGUF
 
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
@@ -263,6 +263,8 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 | Q4_K_S | 2 | 14.985 | [Qwen3.8-27B-Abliterated-MTP-GGUF-Q4_K_S](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q4_K_S/blob/main/docs/zh-TW.md) |
 | Q6_K | 2 | 21.142 | [Qwen3.8-27B-Abliterated-MTP-GGUF-Q6_K](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q6_K/blob/main/docs/zh-TW.md) |
 | Q8_0 | 2 | 27.218 | [Qwen3.8-27B-Abliterated-MTP-GGUF-Q8_0](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q8_0/blob/main/docs/zh-TW.md) |
+
+[原始儲存庫](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF) · [指南](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF/blob/main/docs/zh-TW.md)
 
 ## Qwen3.8-27B-Abliterated-MTP
 
@@ -278,12 +280,12 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## GLM-5.3-Flash-Uncensored-MLX
 
-[原始儲存庫](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX) · [指南](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX/blob/main/docs/zh-TW.md)
-
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
 | 4bit | 77 | 160.848 | [GLM-5.3-Flash-Uncensored-MLX-4bit](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-4bit/blob/main/docs/zh-TW.md) |
 | 8bit | 77 | 309.855 | [GLM-5.3-Flash-Uncensored-MLX-8bit](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-8bit/blob/main/docs/zh-TW.md) |
+
+[原始儲存庫](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX) · [指南](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX/blob/main/docs/zh-TW.md)
 
 ## GLM-5.3-Flash-Uncensored
 
@@ -323,10 +325,10 @@ MLX 請選擇一個精度的儲存庫，GGUF 選一種精度，保留所有分�
 
 ## Spark-X2.5-4B-Abliterixed-GGUF
 
-[原始儲存庫](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF) · [指南](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF/blob/main/docs/zh-TW.md)
-
 | 版本 | 原始儲存庫 · 檔案數 | 原始儲存庫 · GiB | 獨立下載入口 |
 |---|---:|---:|---|
-| Q4_K_M | 1 | 2.422 | [Spark-X2.5-4B-Abliterixed-GGUF-oMLX](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-oMLX/blob/main/docs/zh-TW.md) |
-| Q6_K | 1 | 3.147 | [Spark-X2.5-4B-Abliterixed-GGUF-oMLX](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-oMLX/blob/main/docs/zh-TW.md) |
-| Q8_0 | 1 | 4.075 | [Spark-X2.5-4B-Abliterixed-GGUF-oMLX](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-oMLX/blob/main/docs/zh-TW.md) |
+| Q4_K_M | 1 | 2.422 | [Spark-X2.5-4B-Abliterixed-GGUF-Q4_K_M](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q4_K_M/blob/main/docs/zh-TW.md) |
+| Q6_K | 1 | 3.147 | [Spark-X2.5-4B-Abliterixed-GGUF-Q6_K](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q6_K/blob/main/docs/zh-TW.md) |
+| Q8_0 | 1 | 4.075 | [Spark-X2.5-4B-Abliterixed-GGUF-Q8_0](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Q8_0/blob/main/docs/zh-TW.md) |
+
+[原始儲存庫](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF) · [指南](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF/blob/main/docs/zh-TW.md)
