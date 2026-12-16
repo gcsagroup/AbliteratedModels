@@ -45,13 +45,13 @@
 
 **35B + 20B n-gram + 2B MTP · 활성 3B · 1,048,576 토큰** · 장문 추론, 이미지·동영상 이해, 코딩 · [기능과 입력 예시](README.ko.md#qwen4) · [평가 기록](README.ko.md#eval-qwen4)
 
-| 버전 | 파일 수 | GiB | 다운로드 |
+| 버전 | 파일 수 | GiB | 전용 다운로드 |
 |---|---:|---:|---|
 | Q4_K_M | 22 | 32.644 | [Qwen4-35B-A3B-Uncensored-GGUF-Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q4_K_M/blob/main/docs/ko.md) |
 | Q6_K | 22 | 39.089 | [Qwen4-35B-A3B-Uncensored-GGUF-Q6_K](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q6_K/blob/main/docs/ko.md) |
 | Q8_0 | 22 | 46.355 | [Qwen4-35B-A3B-Uncensored-GGUF-Q8_0](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q8_0/blob/main/docs/ko.md) |
 
-[원본 저장소](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF) · [안내서](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF/blob/main/docs/ko.md)
+[원본 보관소](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Original-Archive) · [안내서](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Original-Archive/blob/main/docs/ko.md)
 
 <a id="hy4-flash-uncensored-mlx"></a>
 
@@ -295,13 +295,13 @@
 
 **4B · 1,048,576 토큰** · 다국어 텍스트, 번역, 추론, 코딩, 도구 호출 · [기능과 입력 예시](README.ko.md#spark) · [평가 기록](README.ko.md#eval-spark)
 
-| 버전 | 파일 수 | GiB | 다운로드 |
+| 버전 | 파일 수 | GiB | 전용 다운로드 |
 |---|---:|---:|---|
-| BF16 | 14 | 7.669 | [원본 · BF16/](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/tree/main/BF16) |
-| FP8 | 16 | 4.154 | [원본 · FP8/](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/tree/main/FP8) |
-| NVFP4 | 16 | 2.613 | [원본 · NVFP4/](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/tree/main/NVFP4) |
+| BF16 | 8 | 7.669 | [Spark-X2.5-4B-Abliterixed-BF16](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-BF16/blob/main/docs/ko.md) |
+| FP8 | 9 | 4.154 | [Spark-X2.5-4B-Abliterixed-FP8](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-FP8/blob/main/docs/ko.md) |
+| NVFP4 | 9 | 2.613 | [Spark-X2.5-4B-Abliterixed-NVFP4](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-NVFP4/blob/main/docs/ko.md) |
 
-[원본 저장소](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed) · [안내서](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/ko.md)
+[원본 보관소](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-Archive) · [안내서](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-Archive/blob/main/docs/ko.md)
 
 <a id="qwen38-flash-next-fp8-abliterated-mlx"></a>
 
@@ -309,13 +309,13 @@
 
 **125B + 51B n-gram + 4B MTP · 활성 6B · 262,144 토큰** · 장문 및 여러 파일의 코드 분석, 다단계 추론, 도구 호출 · [기능과 입력 예시](README.ko.md#flash) · [평가 기록](README.ko.md#eval-flash)
 
-| 버전 | 파일 수 | GiB | 다운로드 |
+| 버전 | 파일 수 | GiB | 전용 다운로드 |
 |---|---:|---:|---|
 | 4bit | 285 | 162.139 | [Qwen3.8-Flash-Next-FP8-Abliterated-MLX-4bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-4bit/blob/main/docs/ko.md) |
 | 6bit | 285 | 191.401 | [Qwen3.8-Flash-Next-FP8-Abliterated-MLX-6bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-6bit/blob/main/docs/ko.md) |
 | 8bit | 285 | 220.662 | [Qwen3.8-Flash-Next-FP8-Abliterated-MLX-8bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-8bit/blob/main/docs/ko.md) |
 
-[원본 저장소](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX) · [안내서](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX/blob/main/docs/ko.md)
+[원본 보관소](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-Archive) · [안내서](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-Archive/blob/main/docs/ko.md)
 
 <a id="qwen38-flash-next-fp8-abliterated-gguf"></a>
 
@@ -323,13 +323,13 @@
 
 **125B + 51B n-gram + 4B MTP · 활성 6B · 262,144 토큰** · 장문 및 여러 파일의 코드 분석, 다단계 추론, 도구 호출 · [기능과 입력 예시](README.ko.md#flash) · [평가 기록](README.ko.md#eval-flash)
 
-| 버전 | 파일 수 | GiB | 다운로드 |
+| 버전 | 파일 수 | GiB | 전용 다운로드 |
 |---|---:|---:|---|
 | Q4_K_M | 1 | 110.946 | [Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q4_K_M/blob/main/docs/ko.md) |
 | Q6_K | 1 | 156.105 | [Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q6_K](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q6_K/blob/main/docs/ko.md) |
 | Q8_0 | 1 | 175.281 | [Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q8_0](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q8_0/blob/main/docs/ko.md) |
 
-[원본 저장소](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF) · [안내서](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF/blob/main/docs/ko.md)
+[원본 보관소](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Original-Archive) · [안내서](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Original-Archive/blob/main/docs/ko.md)
 
 <a id="qwen38-27b-abliterated-mtp-mlx"></a>
 
@@ -351,14 +351,14 @@
 
 **27B · 262,144 토큰** · 차트·영상 추론, 코드 생성, 다단계 도구 사용 · [기능과 입력 예시](README.ko.md#qwen27) · [평가 기록](README.ko.md#eval-qwen27)
 
-| 버전 | 파일 수 | GiB | 다운로드 |
+| 버전 | 파일 수 | GiB | 전용 다운로드 |
 |---|---:|---:|---|
 | Q4_K_M | 2 | 15.897 | [Qwen3.8-27B-Abliterated-MTP-GGUF-Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q4_K_M/blob/main/docs/ko.md) |
 | Q4_K_S | 2 | 14.985 | [Qwen3.8-27B-Abliterated-MTP-GGUF-Q4_K_S](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q4_K_S/blob/main/docs/ko.md) |
 | Q6_K | 2 | 21.142 | [Qwen3.8-27B-Abliterated-MTP-GGUF-Q6_K](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q6_K/blob/main/docs/ko.md) |
 | Q8_0 | 2 | 27.218 | [Qwen3.8-27B-Abliterated-MTP-GGUF-Q8_0](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q8_0/blob/main/docs/ko.md) |
 
-[원본 저장소](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF) · [안내서](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF/blob/main/docs/ko.md)
+[원본 보관소](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Archive) · [안내서](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Archive/blob/main/docs/ko.md)
 
 <a id="qwen38-27b-abliterated-mtp"></a>
 
@@ -369,9 +369,9 @@
 | 버전 | 파일 수 | GiB | 다운로드 |
 |---|---:|---:|---|
 | BF16 | 63 | 50.975 | [원본 · BF16/](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/tree/main/BF16) |
-| FP4 | 64 | 19.166 | [원본 · FP4/](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/tree/main/FP4) |
+| FP4 | 64 | 19.166 | [Qwen3.8-27B-Abliterated-MTP-FP4](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-FP4/blob/main/docs/ko.md) |
 | FP8 | 64 | 29.095 | [원본 · FP8/](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/tree/main/FP8) |
-| INT4 | 64 | 18.103 | [원본 · INT4/](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/tree/main/INT4) |
+| INT4 | 64 | 18.103 | [Qwen3.8-27B-Abliterated-MTP-INT4](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-INT4/blob/main/docs/ko.md) |
 | INT8 | 64 | 29.095 | [원본 · INT8/](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/tree/main/INT8) |
 
 [원본 저장소](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP) · [안내서](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/ko.md)
@@ -455,14 +455,14 @@
 
 MTP는 호환되는 주 모델과 함께 추측 디코딩에 사용합니다. Flash-Next GGUF는 주 모델과 같은 정밀도를 선택하세요. MLX 분할 파일 14개와 인덱스는 원래 정밀도를 유지한 통합 연구용 자료로, `--draft-model`에 직접 지정할 수 없습니다. Qwen3.8-27B GGUF 네 버전은 같은 BF16 MTP를 공유합니다.
 
-| 버전 | 파일 수 | GiB | 다운로드 |
+| 버전 | 파일 수 | GiB | 전용 다운로드 |
 |---|---:|---:|---|
-| Qwen4-35B-A3B · GGUF Q8_0 | 1 | 1.880 | [원본 · mtp/](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF/tree/main/mtp) |
+| Qwen4-35B-A3B · GGUF Q8_0 | 1 | 1.880 | [Qwen4-35B-A3B-Uncensored-GGUF-MTP-Q8_0](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-MTP-Q8_0/blob/main/docs/ko.md) |
 | Qwen3.8-27B · GGUF BF16 | 1 | 5.538 | [Qwen3.8-27B-Abliterated-MTP-GGUF-BF16](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-BF16/blob/main/docs/ko.md) |
-| Qwen3.8-Flash-Next · GGUF Q4_K_M | 1 | 2.597 | [원본 · Q4_KM/](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF/tree/main/Q4_KM) |
-| Qwen3.8-Flash-Next · GGUF Q6_K | 1 | 3.175 | [원본 · Q6_K/](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF/tree/main/Q6_K) |
-| Qwen3.8-Flash-Next · GGUF Q8_0 | 1 | 3.858 | [원본 · Q8/](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF/tree/main/Q8) |
-| Qwen3.8-Flash-Next · MLX | 15 | 2.513 | [원본 · MTP/](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX/tree/main/MTP) |
+| Qwen3.8-Flash-Next · GGUF Q4_K_M | 1 | 2.597 | [Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-MTP-Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-MTP-Q4_K_M/blob/main/docs/ko.md) |
+| Qwen3.8-Flash-Next · GGUF Q6_K | 1 | 3.175 | [Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-MTP-Q6_K](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-MTP-Q6_K/blob/main/docs/ko.md) |
+| Qwen3.8-Flash-Next · GGUF Q8_0 | 1 | 3.858 | [Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-MTP-Q8_0](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-MTP-Q8_0/blob/main/docs/ko.md) |
+| Qwen3.8-Flash-Next · MLX | 15 | 2.513 | [Qwen3.8-Flash-Next-FP8-Abliterated-MLX-MTP](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-MTP/blob/main/docs/ko.md) |
 
 <a id="gguf-archives"></a>
 
@@ -471,15 +471,15 @@ MTP는 호환되는 주 모델과 함께 추측 디코딩에 사용합니다. Fl
 
 공개 보관소에는 이전 파일과 평가 결과가 남아 있습니다. 전체를 다운로드하면 여러 정밀도의 파일을 받게 됩니다. 한 버전만 필요하면 위 표에서 전용 저장소를 선택하세요.
 
-- **Qwen4-35B-A3B**　[GGUF · 이전 버전](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Archive/blob/main/docs/ko.md) · [MLX](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-Archive/blob/main/docs/ko.md)
+- **Qwen4-35B-A3B**　[GGUF](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Original-Archive/blob/main/docs/ko.md) · [GGUF · 이전 버전](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Archive/blob/main/docs/ko.md) · [MLX](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-Archive/blob/main/docs/ko.md)
 - **Hy4 Flash**　[GGUF](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Original-Archive/blob/main/docs/ko.md) · [GGUF · 이전 버전](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Archive/blob/main/docs/ko.md) · [MLX](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX-Archive/blob/main/docs/ko.md)
 - **Inkling 2 Mini**　[GGUF](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Archive/blob/main/docs/ko.md) · [MLX](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-Archive/blob/main/docs/ko.md)
 - **LFM3-1.7B**　[GGUF](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Archive/blob/main/docs/ko.md) · [MLX](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-Archive/blob/main/docs/ko.md) · [Safetensors](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-Archive/blob/main/docs/ko.md)
 - **Cua-S1 4B 0.2**　[GGUF](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Archive/blob/main/docs/ko.md) · [GGUF + MLX + BF16](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX-Archive/blob/main/docs/ko.md)
 - **LFM3-VL-2B**　[GGUF](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Archive/blob/main/docs/ko.md) · [MLX](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-Archive/blob/main/docs/ko.md) · [Safetensors](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-Archive/blob/main/docs/ko.md)
-- **Qwen3.8-27B**　[MLX](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-Archive/blob/main/docs/ko.md)
-- **Qwen3.8-Flash-Next**　[GGUF · 이전 버전](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Archive/blob/main/docs/ko.md)
+- **Qwen3.8-27B**　[GGUF](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Archive/blob/main/docs/ko.md) · [MLX](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-Archive/blob/main/docs/ko.md)
+- **Qwen3.8-Flash-Next**　[GGUF](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Original-Archive/blob/main/docs/ko.md) · [GGUF · 이전 버전](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Archive/blob/main/docs/ko.md) · [MLX](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-Archive/blob/main/docs/ko.md)
 - **GLM-5.3-Flash**　[GGUF](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Original-Archive/blob/main/docs/ko.md) · [GGUF · 이전 버전](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Archive/blob/main/docs/ko.md) · [MLX](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-Archive/blob/main/docs/ko.md) · [Safetensors](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-Archive/blob/main/docs/ko.md)
-- **Spark-X2.5-4B**　[GGUF](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Original-Archive/blob/main/docs/ko.md) · [GGUF · 이전 버전](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Archive/blob/main/docs/ko.md) · [MLX](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-Archive/blob/main/docs/ko.md)
+- **Spark-X2.5-4B**　[GGUF](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Original-Archive/blob/main/docs/ko.md) · [GGUF · 이전 버전](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Archive/blob/main/docs/ko.md) · [MLX](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-Archive/blob/main/docs/ko.md) · [Safetensors](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-Archive/blob/main/docs/ko.md)
 
 </details>

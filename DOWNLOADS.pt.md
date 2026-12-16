@@ -45,13 +45,13 @@ Os dados são do modelo original. B indica um bilhão de parâmetros. A contagem
 
 **35B + 20B n-gram + 2B MTP · ativos 3B · 1,048,576 tokens** · Raciocínio sobre textos longos, imagens, vídeos e programação · [Recursos e exemplos](README.pt.md#qwen4) · [Avaliações](README.pt.md#eval-qwen4)
 
-| Versão | Arquivos | GiB | Download |
+| Versão | Arquivos | GiB | Downloads diretos |
 |---|---:|---:|---|
 | Q4_K_M | 22 | 32.644 | [Qwen4-35B-A3B-Uncensored-GGUF-Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q4_K_M/blob/main/docs/pt.md) |
 | Q6_K | 22 | 39.089 | [Qwen4-35B-A3B-Uncensored-GGUF-Q6_K](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q6_K/blob/main/docs/pt.md) |
 | Q8_0 | 22 | 46.355 | [Qwen4-35B-A3B-Uncensored-GGUF-Q8_0](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Q8_0/blob/main/docs/pt.md) |
 
-[Repositório original](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF) · [Guia](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF/blob/main/docs/pt.md)
+[Arquivo do repositório original](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Original-Archive) · [Guia](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Original-Archive/blob/main/docs/pt.md)
 
 <a id="hy4-flash-uncensored-mlx"></a>
 
@@ -295,13 +295,13 @@ Os dados são do modelo original. B indica um bilhão de parâmetros. A contagem
 
 **4B · 1,048,576 tokens** · Texto multilíngue, tradução, raciocínio, código e ferramentas · [Recursos e exemplos](README.pt.md#spark) · [Avaliações](README.pt.md#eval-spark)
 
-| Versão | Arquivos | GiB | Download |
+| Versão | Arquivos | GiB | Downloads diretos |
 |---|---:|---:|---|
-| BF16 | 14 | 7.669 | [Origem · BF16/](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/tree/main/BF16) |
-| FP8 | 16 | 4.154 | [Origem · FP8/](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/tree/main/FP8) |
-| NVFP4 | 16 | 2.613 | [Origem · NVFP4/](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/tree/main/NVFP4) |
+| BF16 | 8 | 7.669 | [Spark-X2.5-4B-Abliterixed-BF16](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-BF16/blob/main/docs/pt.md) |
+| FP8 | 9 | 4.154 | [Spark-X2.5-4B-Abliterixed-FP8](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-FP8/blob/main/docs/pt.md) |
+| NVFP4 | 9 | 2.613 | [Spark-X2.5-4B-Abliterixed-NVFP4](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-NVFP4/blob/main/docs/pt.md) |
 
-[Repositório original](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed) · [Guia](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed/blob/main/docs/pt.md)
+[Arquivo do repositório original](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-Archive) · [Guia](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-Archive/blob/main/docs/pt.md)
 
 <a id="qwen38-flash-next-fp8-abliterated-mlx"></a>
 
@@ -309,13 +309,13 @@ Os dados são do modelo original. B indica um bilhão de parâmetros. A contagem
 
 **125B + 51B n-gram + 4B MTP · ativos 6B · 262,144 tokens** · Textos longos, análise de código em vários arquivos, raciocínio e ferramentas · [Recursos e exemplos](README.pt.md#flash) · [Avaliações](README.pt.md#eval-flash)
 
-| Versão | Arquivos | GiB | Download |
+| Versão | Arquivos | GiB | Downloads diretos |
 |---|---:|---:|---|
 | 4bit | 285 | 162.139 | [Qwen3.8-Flash-Next-FP8-Abliterated-MLX-4bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-4bit/blob/main/docs/pt.md) |
 | 6bit | 285 | 191.401 | [Qwen3.8-Flash-Next-FP8-Abliterated-MLX-6bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-6bit/blob/main/docs/pt.md) |
 | 8bit | 285 | 220.662 | [Qwen3.8-Flash-Next-FP8-Abliterated-MLX-8bit](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-8bit/blob/main/docs/pt.md) |
 
-[Repositório original](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX) · [Guia](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX/blob/main/docs/pt.md)
+[Arquivo do repositório original](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-Archive) · [Guia](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-Archive/blob/main/docs/pt.md)
 
 <a id="qwen38-flash-next-fp8-abliterated-gguf"></a>
 
@@ -323,13 +323,13 @@ Os dados são do modelo original. B indica um bilhão de parâmetros. A contagem
 
 **125B + 51B n-gram + 4B MTP · ativos 6B · 262,144 tokens** · Textos longos, análise de código em vários arquivos, raciocínio e ferramentas · [Recursos e exemplos](README.pt.md#flash) · [Avaliações](README.pt.md#eval-flash)
 
-| Versão | Arquivos | GiB | Download |
+| Versão | Arquivos | GiB | Downloads diretos |
 |---|---:|---:|---|
 | Q4_K_M | 1 | 110.946 | [Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q4_K_M/blob/main/docs/pt.md) |
 | Q6_K | 1 | 156.105 | [Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q6_K](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q6_K/blob/main/docs/pt.md) |
 | Q8_0 | 1 | 175.281 | [Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q8_0](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Q8_0/blob/main/docs/pt.md) |
 
-[Repositório original](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF) · [Guia](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF/blob/main/docs/pt.md)
+[Arquivo do repositório original](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Original-Archive) · [Guia](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Original-Archive/blob/main/docs/pt.md)
 
 <a id="qwen38-27b-abliterated-mtp-mlx"></a>
 
@@ -351,14 +351,14 @@ Os dados são do modelo original. B indica um bilhão de parâmetros. A contagem
 
 **27B · 262,144 tokens** · Análise de gráficos e vídeos, geração de código e uso de ferramentas em etapas · [Recursos e exemplos](README.pt.md#qwen27) · [Avaliações](README.pt.md#eval-qwen27)
 
-| Versão | Arquivos | GiB | Download |
+| Versão | Arquivos | GiB | Downloads diretos |
 |---|---:|---:|---|
 | Q4_K_M | 2 | 15.897 | [Qwen3.8-27B-Abliterated-MTP-GGUF-Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q4_K_M/blob/main/docs/pt.md) |
 | Q4_K_S | 2 | 14.985 | [Qwen3.8-27B-Abliterated-MTP-GGUF-Q4_K_S](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q4_K_S/blob/main/docs/pt.md) |
 | Q6_K | 2 | 21.142 | [Qwen3.8-27B-Abliterated-MTP-GGUF-Q6_K](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q6_K/blob/main/docs/pt.md) |
 | Q8_0 | 2 | 27.218 | [Qwen3.8-27B-Abliterated-MTP-GGUF-Q8_0](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Q8_0/blob/main/docs/pt.md) |
 
-[Repositório original](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF) · [Guia](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF/blob/main/docs/pt.md)
+[Arquivo do repositório original](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Archive) · [Guia](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Archive/blob/main/docs/pt.md)
 
 <a id="qwen38-27b-abliterated-mtp"></a>
 
@@ -369,9 +369,9 @@ Os dados são do modelo original. B indica um bilhão de parâmetros. A contagem
 | Versão | Arquivos | GiB | Download |
 |---|---:|---:|---|
 | BF16 | 63 | 50.975 | [Origem · BF16/](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/tree/main/BF16) |
-| FP4 | 64 | 19.166 | [Origem · FP4/](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/tree/main/FP4) |
+| FP4 | 64 | 19.166 | [Qwen3.8-27B-Abliterated-MTP-FP4](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-FP4/blob/main/docs/pt.md) |
 | FP8 | 64 | 29.095 | [Origem · FP8/](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/tree/main/FP8) |
-| INT4 | 64 | 18.103 | [Origem · INT4/](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/tree/main/INT4) |
+| INT4 | 64 | 18.103 | [Qwen3.8-27B-Abliterated-MTP-INT4](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-INT4/blob/main/docs/pt.md) |
 | INT8 | 64 | 29.095 | [Origem · INT8/](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/tree/main/INT8) |
 
 [Repositório original](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP) · [Guia](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP/blob/main/docs/pt.md)
@@ -455,14 +455,14 @@ Os dados são do modelo original. B indica um bilhão de parâmetros. A contagem
 
 O MTP permite decodificação especulativa com um modelo principal compatível. Para Flash-Next GGUF, use a mesma precisão do modelo principal. Os 14 fragmentos MLX e o índice mantêm a precisão de origem para estudos de integração e não podem ser usados diretamente com `--draft-model`. As quatro versões GGUF do Qwen3.8-27B compartilham o mesmo MTP BF16.
 
-| Versão | Arquivos | GiB | Download |
+| Versão | Arquivos | GiB | Downloads diretos |
 |---|---:|---:|---|
-| Qwen4-35B-A3B · GGUF Q8_0 | 1 | 1.880 | [Origem · mtp/](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF/tree/main/mtp) |
+| Qwen4-35B-A3B · GGUF Q8_0 | 1 | 1.880 | [Qwen4-35B-A3B-Uncensored-GGUF-MTP-Q8_0](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-MTP-Q8_0/blob/main/docs/pt.md) |
 | Qwen3.8-27B · GGUF BF16 | 1 | 5.538 | [Qwen3.8-27B-Abliterated-MTP-GGUF-BF16](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-BF16/blob/main/docs/pt.md) |
-| Qwen3.8-Flash-Next · GGUF Q4_K_M | 1 | 2.597 | [Origem · Q4_KM/](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF/tree/main/Q4_KM) |
-| Qwen3.8-Flash-Next · GGUF Q6_K | 1 | 3.175 | [Origem · Q6_K/](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF/tree/main/Q6_K) |
-| Qwen3.8-Flash-Next · GGUF Q8_0 | 1 | 3.858 | [Origem · Q8/](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF/tree/main/Q8) |
-| Qwen3.8-Flash-Next · MLX | 15 | 2.513 | [Origem · MTP/](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX/tree/main/MTP) |
+| Qwen3.8-Flash-Next · GGUF Q4_K_M | 1 | 2.597 | [Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-MTP-Q4_K_M](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-MTP-Q4_K_M/blob/main/docs/pt.md) |
+| Qwen3.8-Flash-Next · GGUF Q6_K | 1 | 3.175 | [Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-MTP-Q6_K](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-MTP-Q6_K/blob/main/docs/pt.md) |
+| Qwen3.8-Flash-Next · GGUF Q8_0 | 1 | 3.858 | [Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-MTP-Q8_0](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-MTP-Q8_0/blob/main/docs/pt.md) |
+| Qwen3.8-Flash-Next · MLX | 15 | 2.513 | [Qwen3.8-Flash-Next-FP8-Abliterated-MLX-MTP](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-MTP/blob/main/docs/pt.md) |
 
 <a id="gguf-archives"></a>
 
@@ -471,15 +471,15 @@ O MTP permite decodificação especulativa com um modelo principal compatível. 
 
 Estas coleções públicas preservam arquivos anteriores e avaliações. O download completo inclui várias precisões. Para baixar uma única versão, escolha o repositório dedicado acima.
 
-- **Qwen4-35B-A3B**　[GGUF · coleção anterior](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Archive/blob/main/docs/pt.md) · [MLX](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-Archive/blob/main/docs/pt.md)
+- **Qwen4-35B-A3B**　[GGUF](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Original-Archive/blob/main/docs/pt.md) · [GGUF · coleção anterior](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF-Archive/blob/main/docs/pt.md) · [MLX](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-MLX-Archive/blob/main/docs/pt.md)
 - **Hy4 Flash**　[GGUF](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Original-Archive/blob/main/docs/pt.md) · [GGUF · coleção anterior](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-GGUF-Archive/blob/main/docs/pt.md) · [MLX](https://huggingface.co/GCSA-AiLab/Hy4-Flash-Uncensored-MLX-Archive/blob/main/docs/pt.md)
 - **Inkling 2 Mini**　[GGUF](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-GGUF-Archive/blob/main/docs/pt.md) · [MLX](https://huggingface.co/GCSA-AiLab/Inkling-2-Mini-Uncensored-MLX-Archive/blob/main/docs/pt.md)
 - **LFM3-1.7B**　[GGUF](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-GGUF-Archive/blob/main/docs/pt.md) · [MLX](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-MLX-Archive/blob/main/docs/pt.md) · [Safetensors](https://huggingface.co/GCSA-AiLab/LFM3-1.7B-Uncensored-Archive/blob/main/docs/pt.md)
 - **Cua-S1 4B 0.2**　[GGUF](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-Archive/blob/main/docs/pt.md) · [GGUF + MLX + BF16](https://huggingface.co/GCSA-AiLab/cua-s1-4b-0.2-GGUF-MLX-Archive/blob/main/docs/pt.md)
 - **LFM3-VL-2B**　[GGUF](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-GGUF-Archive/blob/main/docs/pt.md) · [MLX](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-MLX-Archive/blob/main/docs/pt.md) · [Safetensors](https://huggingface.co/GCSA-AiLab/LFM3-VL-2B-Uncensored-Archive/blob/main/docs/pt.md)
-- **Qwen3.8-27B**　[MLX](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-Archive/blob/main/docs/pt.md)
-- **Qwen3.8-Flash-Next**　[GGUF · coleção anterior](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Archive/blob/main/docs/pt.md)
+- **Qwen3.8-27B**　[GGUF](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Archive/blob/main/docs/pt.md) · [MLX](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-MLX-Archive/blob/main/docs/pt.md)
+- **Qwen3.8-Flash-Next**　[GGUF](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Original-Archive/blob/main/docs/pt.md) · [GGUF · coleção anterior](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF-Archive/blob/main/docs/pt.md) · [MLX](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-MLX-Archive/blob/main/docs/pt.md)
 - **GLM-5.3-Flash**　[GGUF](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Original-Archive/blob/main/docs/pt.md) · [GGUF · coleção anterior](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Archive/blob/main/docs/pt.md) · [MLX](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-Archive/blob/main/docs/pt.md) · [Safetensors](https://huggingface.co/GCSA-AiLab/GLM-5.3-Flash-Uncensored-Archive/blob/main/docs/pt.md)
-- **Spark-X2.5-4B**　[GGUF](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Original-Archive/blob/main/docs/pt.md) · [GGUF · coleção anterior](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Archive/blob/main/docs/pt.md) · [MLX](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-Archive/blob/main/docs/pt.md)
+- **Spark-X2.5-4B**　[GGUF](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Original-Archive/blob/main/docs/pt.md) · [GGUF · coleção anterior](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-GGUF-Archive/blob/main/docs/pt.md) · [MLX](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-MLX-Archive/blob/main/docs/pt.md) · [Safetensors](https://huggingface.co/GCSA-AiLab/Spark-X2.5-4B-Abliterixed-Archive/blob/main/docs/pt.md)
 
 </details>
