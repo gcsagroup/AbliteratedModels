@@ -458,7 +458,7 @@ MTP는 호환되는 주 모델과 함께 추측 디코딩에 사용합니다. Fl
 | 버전 | 파일 수 | GiB | 다운로드 |
 |---|---:|---:|---|
 | Qwen4-35B-A3B · GGUF Q8_0 | 1 | 1.880 | [원본 · mtp/](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF/tree/main/mtp) |
-| Qwen3.8-27B · GGUF BF16 | 1 | 5.538 | [원본 · Q4_K_M/](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF/tree/main/Q4_K_M) |
+| Qwen3.8-27B · GGUF BF16 | 1 | 5.538 | [Qwen3.8-27B-Abliterated-MTP-GGUF-BF16](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-BF16/blob/main/docs/ko.md) |
 | Qwen3.8-Flash-Next · GGUF Q4_K_M | 1 | 2.597 | [원본 · Q4_KM/](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF/tree/main/Q4_KM) |
 | Qwen3.8-Flash-Next · GGUF Q6_K | 1 | 3.175 | [원본 · Q6_K/](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF/tree/main/Q6_K) |
 | Qwen3.8-Flash-Next · GGUF Q8_0 | 1 | 3.858 | [원본 · Q8/](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF/tree/main/Q8) |

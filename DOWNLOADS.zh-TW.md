@@ -458,7 +458,7 @@ MTP 用於推測解碼，須搭配相容的主模型。Flash-Next GGUF 請依主
 | 版本 | 檔案數 | GiB | 下載入口 |
 |---|---:|---:|---|
 | Qwen4-35B-A3B · GGUF Q8_0 | 1 | 1.880 | [原始儲存庫 · mtp/](https://huggingface.co/GCSA-AiLab/Qwen4-35B-A3B-Uncensored-GGUF/tree/main/mtp) |
-| Qwen3.8-27B · GGUF BF16 | 1 | 5.538 | [原始儲存庫 · Q4_K_M/](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF/tree/main/Q4_K_M) |
+| Qwen3.8-27B · GGUF BF16 | 1 | 5.538 | [Qwen3.8-27B-Abliterated-MTP-GGUF-BF16](https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-BF16/blob/main/docs/zh-TW.md) |
 | Qwen3.8-Flash-Next · GGUF Q4_K_M | 1 | 2.597 | [原始儲存庫 · Q4_KM/](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF/tree/main/Q4_KM) |
 | Qwen3.8-Flash-Next · GGUF Q6_K | 1 | 3.175 | [原始儲存庫 · Q6_K/](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF/tree/main/Q6_K) |
 | Qwen3.8-Flash-Next · GGUF Q8_0 | 1 | 3.858 | [原始儲存庫 · Q8/](https://huggingface.co/GCSA-AiLab/Qwen3.8-Flash-Next-FP8-Abliterated-GGUF/tree/main/Q8) |
